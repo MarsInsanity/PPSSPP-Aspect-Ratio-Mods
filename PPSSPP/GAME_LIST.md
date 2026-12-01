@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **131**
+Total games: **132**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -33,6 +33,7 @@ Total games: **131**
 | Bomberman | [`ULUS10121`](ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
+| Brothers in Arms: D-Day | [`ULUS10193`](ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Burnout Dominator | [`ULUS10236`](ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
 | Buzz! Master Quiz | [`UCUS98729`](UCUS98729.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cabela's African Safari | [`ULUS10175`](ULUS10175.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | HUD is drawn in 3D, so its outer edges are cropped |
