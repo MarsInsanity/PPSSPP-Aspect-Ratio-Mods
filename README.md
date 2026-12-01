@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **121**
+Total games: **122**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -73,6 +73,7 @@ Total games: **121**
 | Death Jr. | [`ULUS10027`](PPSSPP/ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](PPSSPP/ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Digimon World Re:Digitize | [`NPJH50588`](PPSSPP/NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
+| Disney-Pixar Cars 2 | [`UCUS98766`](PPSSPP/UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](PPSSPP/ULUS10566.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia Final Fantasy | [`ULUS10437`](PPSSPP/ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](PPSSPP/ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
