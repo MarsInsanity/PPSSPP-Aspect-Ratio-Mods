@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **191**
+Total games: **192**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -132,6 +132,7 @@ Total games: **191**
 | FIFA Soccer 08 | [`ULUS10293`](PPSSPP/ULUS10293.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 09 | [`ULUS10369`](PPSSPP/ULUS10369.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 10 | [`ULUS10464`](PPSSPP/ULUS10464.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| FIFA Soccer 11 | [`ULUS10550`](PPSSPP/ULUS10550.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Street 2 | [`ULUS10067`](PPSSPP/ULUS10067.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fight Night Round 3 | [`ULUS10066`](PPSSPP/ULUS10066.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
