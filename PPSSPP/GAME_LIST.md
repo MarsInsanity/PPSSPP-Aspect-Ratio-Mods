@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **171**
+Total games: **172**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -83,6 +83,7 @@ Total games: **171**
 | Dragonball: Evolution | [`ULUS10415`](ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dungeon Siege: Throne of Agony | [`ULUS10177`](ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer | [`ULUS10011`](ULUS10011.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
