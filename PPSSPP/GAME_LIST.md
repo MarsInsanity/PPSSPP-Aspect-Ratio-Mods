@@ -32,7 +32,7 @@ Total games: **121**
 | Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
 | Burnout Dominator | [`ULUS10236`](ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
-| Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | — | ✅ | ✅ | — |  |  |
+| Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | — | ✅ | ✅ | — |  |  |
