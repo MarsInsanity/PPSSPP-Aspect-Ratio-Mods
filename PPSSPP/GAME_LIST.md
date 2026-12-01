@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **225**
+Total games: **226**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -138,6 +138,7 @@ Total games: **225**
 | Gretzky NHL 06 | [`UCUS98627`](UCUS98627.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gun | [`ULES00484`](ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Gurumin: A Monstrous Adventure | [`ULUS10228`](ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hard Rock Casino | [`ULUS10181`](ULUS10181.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee | [`UCUS98614`](UCUS98614.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
