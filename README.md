@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **156**
+Total games: **157**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -97,6 +97,7 @@ Total games: **156**
 | Death Jr. 2: Root of Evil | [`ULUS10157`](PPSSPP/ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Def Jam: Fight for NY - The Takeover | [`ULUS10100`](PPSSPP/ULUS10100.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Digimon World Re:Digitize | [`NPJH50588`](PPSSPP/NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
+| DiRT 2 | [`ULUS10471`](PPSSPP/ULUS10471.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](PPSSPP/ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disgaea: Afternoon of Darkness | [`ULUS10308`](PPSSPP/ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney TRON: Evolution | [`ULUS10548`](PPSSPP/ULUS10548.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
