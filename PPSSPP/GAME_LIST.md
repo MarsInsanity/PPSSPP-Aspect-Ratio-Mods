@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **154**
+Total games: **155**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -76,6 +76,7 @@ Total games: **154**
 | Dissidia Final Fantasy | [`ULUS10437`](ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragon Ball Z: Shin Budokai | [`ULUS10081`](ULUS10081.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragon Ball Z: Shin Budokai - Another Road | [`ULUS10234`](ULUS10234.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dragon Ball Z: Tenkaichi Tag Team | [`ULUS10537`](ULUS10537.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragonball: Evolution | [`ULUS10415`](ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

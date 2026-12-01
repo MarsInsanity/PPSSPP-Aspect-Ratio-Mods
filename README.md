@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **154**
+Total games: **155**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -107,6 +107,7 @@ Total games: **154**
 | Dissidia Final Fantasy | [`ULUS10437`](PPSSPP/ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragon Ball Z: Shin Budokai | [`ULUS10081`](PPSSPP/ULUS10081.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragon Ball Z: Shin Budokai - Another Road | [`ULUS10234`](PPSSPP/ULUS10234.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dragon Ball Z: Tenkaichi Tag Team | [`ULUS10537`](PPSSPP/ULUS10537.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragonball: Evolution | [`ULUS10415`](PPSSPP/ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](PPSSPP/ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
