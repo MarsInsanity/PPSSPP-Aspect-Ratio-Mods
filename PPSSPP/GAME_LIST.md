@@ -31,7 +31,7 @@ Total games: **103**
 | Driver 76 | [`ULUS10235`](ULUS10235.ini) | — | ✅ | ✅ | — |  |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | — | ✅ | ✅ | — |  |  |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
-| G-Force | [`ULUS10439`](ULUS10439.ini) | — | ✅ | ✅ | — |  |  |
+| G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Ghostbusters: The Video Game | [`ULUS10486`](ULUS10486.ini) | — | ✅ | ✅ | — |  |  |
 | Gitaroo Man Lives! | [`ULUS10207`](ULUS10207.ini) | — | ✅ | ✅ | — |  |  |
 | Gladiator Begins | [`ULUS10528`](ULUS10528.ini) | — | ✅ | ✅ | — |  |  |
