@@ -24,7 +24,7 @@ Total games: **103**
 | Daxter | [`UCUS98618`](UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Death Jr. | [`ULUS10027`](ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
-| Death Jr. 2: Root of Evil | [`ULUS10157`](ULUS10157.ini) | — | ✅ | ✅ | — |  |  |
+| Death Jr. 2: Root of Evil | [`ULUS10157`](ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Digimon World Re:Digitize | [`NPJH50588`](NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](ULUS10566.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia Final Fantasy | [`ULUS10437`](ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
