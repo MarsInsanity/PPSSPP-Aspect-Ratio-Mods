@@ -2,6 +2,10 @@
  "UCUS98603": {
   "status": "ok"
  },
+ "UCUS98617": {
+  "note": "Only menus were reached in testing",
+  "status": "partial"
+ },
  "UCUS98618": {
   "status": "ok"
  },
