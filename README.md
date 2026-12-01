@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **234**
+Total games: **235**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -205,6 +205,7 @@ Total games: **234**
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
 | MediEvil Resurrection | [`UCUS98620`](PPSSPP/UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Metal Gear Ac!d | [`ULUS10006`](PPSSPP/ULUS10006.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Solid Peace Walker | [`ULUS10509`](PPSSPP/ULUS10509.ini) | — | ✅ | ✅ | — |  |  |
 | Metal Gear Solid Portable OPS | [`ULUS10202`](PPSSPP/ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
 | MLB | [`UCUS98605`](PPSSPP/UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
