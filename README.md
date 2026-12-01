@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **245**
+Total games: **246**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -213,6 +213,7 @@ Total games: **245**
 | Metal Gear Solid Portable OPS | [`ULUS10202`](PPSSPP/ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
 | Metal Gear Solid: Digital Graphic Novel | [`ULUS10108`](PPSSPP/ULUS10108.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Miami Vice: The Game | [`ULUS10109`](PPSSPP/ULUS10109.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Micro Machines V4 | [`ULUS10129`](PPSSPP/ULUS10129.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club 3: DUB Edition | [`ULUS10021`](PPSSPP/ULUS10021.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB | [`UCUS98605`](PPSSPP/UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 06: The Show | [`UCUS98624`](PPSSPP/UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
