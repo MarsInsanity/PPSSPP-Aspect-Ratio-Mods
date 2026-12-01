@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **107**
+Total games: **108**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -43,6 +43,7 @@ Total games: **107**
 | Alien Syndrome | [`ULUS10245`](PPSSPP/ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | — | ✅ | ✅ | — |  |  |
+| BattleZone | [`ULUS10156`](PPSSPP/ULUS10156.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](PPSSPP/ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
 | Ben 10: Alien Force | [`ULUS10387`](PPSSPP/ULUS10387.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10: Protector of Earth | [`ULUS10307`](PPSSPP/ULUS10307.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
