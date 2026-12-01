@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **133**
+Total games: **134**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -83,6 +83,7 @@ Total games: **133**
 | Digimon World Re:Digitize | [`NPJH50588`](PPSSPP/NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | Disney-Pixar Cars | [`ULUS10073`](PPSSPP/ULUS10073.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars 2 | [`UCUS98766`](PPSSPP/UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Disney-Pixar Ratatouille | [`ULUS10247`](PPSSPP/ULUS10247.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](PPSSPP/ULUS10566.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia Final Fantasy | [`ULUS10437`](PPSSPP/ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragon Ball Z: Shin Budokai | [`ULUS10081`](PPSSPP/ULUS10081.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
