@@ -79,7 +79,7 @@ Total games: **121**
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | — | ✅ | ✅ | — |  |  |
 | Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | G-Force | [`ULUS10439`](PPSSPP/ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
-| Ghostbusters: The Video Game | [`ULUS10486`](PPSSPP/ULUS10486.ini) | — | ✅ | ✅ | — |  |  |
+| Ghostbusters: The Video Game | [`ULUS10486`](PPSSPP/ULUS10486.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gitaroo Man Lives! | [`ULUS10207`](PPSSPP/ULUS10207.ini) | — | ✅ | ✅ | — |  |  |
 | Gladiator Begins | [`ULUS10528`](PPSSPP/ULUS10528.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GOD Eater 2 | [`NPJH50832`](PPSSPP/NPJH50832.ini) | — | ✅ | ✅ | — |  |  |
