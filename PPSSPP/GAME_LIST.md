@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **110**
+Total games: **111**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -11,6 +11,7 @@ Total games: **110**
 | 7th Dragon 2020 | [`NPJH50459`](NPJH50459.ini) | — | ✅ | ✅ | — |  |  |
 | After Burner: Black Falcon | [`ULUS10244`](ULUS10244.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Alien Syndrome | [`ULUS10245`](ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Aliens vs. Predator: Requiem | [`ULUS10327`](ULUS10327.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Archer Maclean's Mercury | [`ULUS10017`](ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](ULES01367.ini) | — | ✅ | ✅ | — |  |  |
