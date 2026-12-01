@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **272**
+Total games: **273**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -221,6 +221,7 @@ Total games: **272**
 | Need for Speed: Carbon - Own the City | [`ULUS10114`](ULUS10114.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Most Wanted - 5-1-0 | [`ULUS10036`](ULUS10036.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: ProStreet | [`ULUS10331`](ULUS10331.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Need for Speed: Undercover | [`ULUS10376`](ULUS10376.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Underground Rivals | [`ULUS10007`](ULUS10007.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | — | ✅ | ✅ | — |  |  |
