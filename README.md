@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **109**
+Total games: **110**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -40,6 +40,7 @@ Total games: **109**
 | 300: March to Glory | [`ULUS10241`](PPSSPP/ULUS10241.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 50 Cent: Bulletproof - G-Unit Edition | [`ULUS10128`](PPSSPP/ULUS10128.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 7th Dragon 2020 | [`NPJH50459`](PPSSPP/NPJH50459.ini) | — | ✅ | ✅ | — |  |  |
+| After Burner: Black Falcon | [`ULUS10244`](PPSSPP/ULUS10244.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Alien Syndrome | [`ULUS10245`](PPSSPP/ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Archer Maclean's Mercury | [`ULUS10017`](PPSSPP/ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
