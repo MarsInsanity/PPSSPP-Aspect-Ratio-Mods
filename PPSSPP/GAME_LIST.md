@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **279**
+Total games: **280**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -180,6 +180,7 @@ Total games: **279**
 | Major League Baseball 2K7 | [`ULUS10229`](ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mana Khemia: Student Alliance | [`ULUS10408`](ULUS10408.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Marvel Super Hero Squad | [`ULUS10485`](ULUS10485.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Trading Card Game | [`ULUS10196`](ULUS10196.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
