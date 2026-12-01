@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **211**
+Total games: **212**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -168,6 +168,7 @@ Total games: **211**
 | Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hot Shots Golf: Open Tee | [`UCUS98614`](PPSSPP/UCUS98614.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](PPSSPP/UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Tennis: Get a Grip | [`UCUS98701`](PPSSPP/UCUS98701.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |

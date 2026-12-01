@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **211**
+Total games: **212**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -137,6 +137,7 @@ Total games: **211**
 | Gun | [`ULES00484`](ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hot Shots Golf: Open Tee | [`UCUS98614`](UCUS98614.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Tennis: Get a Grip | [`UCUS98701`](UCUS98701.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
