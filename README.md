@@ -186,7 +186,7 @@ Total games: **213**
 | LEGO Star Wars II The Original Trilogy | [`ULUS10155`](PPSSPP/ULUS10155.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Star Wars III The Clone Wars | [`ULUS10531`](PPSSPP/ULUS10531.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Lemmings | [`UCUS98647`](PPSSPP/UCUS98647.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| LittleBigPlanet | [`UCUS98744`](PPSSPP/UCUS98744.ini) | — | ✅ | ✅ | — |  |  |
+| LittleBigPlanet | [`UCUS98744`](PPSSPP/UCUS98744.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Arcana | [`ULUS10479`](PPSSPP/ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
