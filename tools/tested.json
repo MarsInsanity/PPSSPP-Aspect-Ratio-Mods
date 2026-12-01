@@ -58,6 +58,10 @@
   "note": "Enable before a race starts; restart the race after switching ratio",
   "status": "ok"
  },
+ "ULUS10155": {
+  "note": "Part of the HUD is drawn in 3D, so its outer edge can be cropped",
+  "status": "partial"
+ },
  "ULUS10156": {
   "status": "ok"
  },

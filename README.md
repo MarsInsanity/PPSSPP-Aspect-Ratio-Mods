@@ -124,7 +124,7 @@ Total games: **147**
 | Lego Indiana Jones 2: The Adventures Continues | [`ULES01370`](PPSSPP/ULES01370.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Indiana Jones: The Original Adventures | [`ULUS10365`](PPSSPP/ULUS10365.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Pirates of The Caribbean The Video Game | [`ULUS10575`](PPSSPP/ULUS10575.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| LEGO Star Wars II The Original Trilogy | [`ULUS10155`](PPSSPP/ULUS10155.ini) | — | ✅ | ✅ | — |  |  |
+| LEGO Star Wars II The Original Trilogy | [`ULUS10155`](PPSSPP/ULUS10155.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Star Wars III The Clone Wars | [`ULUS10531`](PPSSPP/ULUS10531.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | LittleBigPlanet | [`UCUS98744`](PPSSPP/UCUS98744.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
