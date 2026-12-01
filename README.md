@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **230**
+Total games: **231**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -261,6 +261,7 @@ Total games: **230**
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
 | Undead Knights | [`ULUS10453`](PPSSPP/ULUS10453.ini) | — | ✅ | ✅ | — |  |  |
 | White Knight Chronicles Origins | [`UCES01511`](PPSSPP/UCES01511.ini) | — | ✅ | ✅ | — |  |  |
+| WipEout Pure | [`UCUS98612`](PPSSPP/UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WRC | [`ULUS10093`](PPSSPP/ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](PPSSPP/ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Ys Seven | [`ULUS10551`](PPSSPP/ULUS10551.ini) | — | ✅ | ✅ | — |  |  |
