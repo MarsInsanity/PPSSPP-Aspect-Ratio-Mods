@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **275**
+Total games: **276**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -228,6 +228,7 @@ Total games: **275**
 | Miami Vice: The Game | [`ULUS10109`](PPSSPP/ULUS10109.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Micro Machines V4 | [`ULUS10129`](PPSSPP/ULUS10129.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club 3: DUB Edition | [`ULUS10021`](PPSSPP/ULUS10021.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Midnight Club: L.A. Remix | [`ULUS10383`](PPSSPP/ULUS10383.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB | [`UCUS98605`](PPSSPP/UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 06: The Show | [`UCUS98624`](PPSSPP/UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 07: The Show | [`UCUS98667`](PPSSPP/UCUS98667.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
