@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **266**
+Total games: **267**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -238,6 +238,7 @@ Total games: **266**
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](ULUS10432.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
 | Sonic Rivals | [`ULUS10195`](ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Sonic Rivals 2 | [`ULUS10323`](ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | — | ✅ | ✅ | — |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
