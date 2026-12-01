@@ -176,7 +176,7 @@ Total games: **213**
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](ULUS10571.ini) | — | ✅ | ✅ | — |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Nayuta no Kiseki | [`ULJM06113`](ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
-| Need for Speed Shift | [`ULUS10462`](ULUS10462.ini) | — | ✅ | ✅ | — |  |  |
+| Need for Speed Shift | [`ULUS10462`](ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | — | ✅ | ✅ | — |  |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
