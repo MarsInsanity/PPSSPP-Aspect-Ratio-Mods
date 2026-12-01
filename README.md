@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **176**
+Total games: **177**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -113,6 +113,7 @@ Total games: **176**
 | Dragon Ball Z: Tenkaichi Tag Team | [`ULUS10537`](PPSSPP/ULUS10537.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragonball: Evolution | [`ULUS10415`](PPSSPP/ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | DreamWorks Over the Hedge: Hammy Goes Nuts! | [`ULUS10187`](PPSSPP/ULUS10187.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| DreamWorks Shrek: Smash n' Crash Racing | [`ULUS10194`](PPSSPP/ULUS10194.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](PPSSPP/ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Siege: Throne of Agony | [`ULUS10177`](PPSSPP/ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
