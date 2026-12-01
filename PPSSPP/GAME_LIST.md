@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **158**
+Total games: **159**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -93,6 +93,7 @@ Total games: **158**
 | God of War: Chains of Olympus | [`UCUS98653`](UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | God of War: Ghost of Sparta | [`UCUS98737`](UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GODS Eater Burst | [`ULUS10563`](ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
+| Gretzky NHL 06 | [`UCUS98627`](UCUS98627.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gun | [`ULES00484`](ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

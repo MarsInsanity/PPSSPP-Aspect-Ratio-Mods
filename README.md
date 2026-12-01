@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **158**
+Total games: **159**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -124,6 +124,7 @@ Total games: **158**
 | God of War: Chains of Olympus | [`UCUS98653`](PPSSPP/UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | God of War: Ghost of Sparta | [`UCUS98737`](PPSSPP/UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GODS Eater Burst | [`ULUS10563`](PPSSPP/ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
+| Gretzky NHL 06 | [`UCUS98627`](PPSSPP/UCUS98627.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
