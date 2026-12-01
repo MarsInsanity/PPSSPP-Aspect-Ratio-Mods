@@ -34,7 +34,7 @@ Total games: **103**
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Ghostbusters: The Video Game | [`ULUS10486`](ULUS10486.ini) | — | ✅ | ✅ | — |  |  |
 | Gitaroo Man Lives! | [`ULUS10207`](ULUS10207.ini) | — | ✅ | ✅ | — |  |  |
-| Gladiator Begins | [`ULUS10528`](ULUS10528.ini) | — | ✅ | ✅ | — |  |  |
+| Gladiator Begins | [`ULUS10528`](ULUS10528.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GOD Eater 2 | [`NPJH50832`](NPJH50832.ini) | — | ✅ | ✅ | — |  |  |
 | God Eater Burst [JP] | [`NPJH50352`](NPJH50352.ini) | — | ✅ | ✅ | — |  |  |
 | God of War: Chains of Olympus | [`UCUS98653`](UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
