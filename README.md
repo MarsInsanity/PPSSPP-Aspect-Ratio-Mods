@@ -72,7 +72,7 @@ Total games: **251**
 | Brave Story: New Traveler | [`ULUS10279`](PPSSPP/ULUS10279.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brothers in Arms: D-Day | [`ULUS10193`](PPSSPP/ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brunswick Pro Bowling | [`ULUS10283`](PPSSPP/ULUS10283.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Plays with the device held vertically |
-| Burnout Dominator | [`ULUS10236`](PPSSPP/ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
+| Burnout Dominator | [`ULUS10236`](PPSSPP/ULUS10236.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Burnout Legends | [`ULUS10025`](PPSSPP/ULUS10025.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Buzz! Master Quiz | [`UCUS98729`](PPSSPP/UCUS98729.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cabela's African Safari | [`ULUS10175`](PPSSPP/ULUS10175.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | HUD is drawn in 3D, so its outer edges are cropped |
