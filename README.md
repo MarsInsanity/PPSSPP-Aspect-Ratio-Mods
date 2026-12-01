@@ -43,7 +43,7 @@ Total games: **103**
 | BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](PPSSPP/ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
 | BEN 10: Protector of Earth | [`ULUS10307`](PPSSPP/ULUS10307.ini) | — | ✅ | ✅ | — |  |  |
 | Beowulf | [`ULUS10329`](PPSSPP/ULUS10329.ini) | — | ✅ | ✅ | — |  |  |
-| Bomberman | [`ULUS10121`](PPSSPP/ULUS10121.ini) | — | ✅ | ✅ | — |  |  |
+| Bomberman | [`ULUS10121`](PPSSPP/ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bounty Hounds | [`ULUS10161`](PPSSPP/ULUS10161.ini) | — | ✅ | ✅ | — |  |  |
 | Brandish The Dark Revenant | [`NPUH10195`](PPSSPP/NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
 | Burnout Dominator | [`ULUS10236`](PPSSPP/ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
