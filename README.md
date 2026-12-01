@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **207**
+Total games: **208**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -167,6 +167,7 @@ Total games: **207**
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](PPSSPP/UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hot Shots Tennis: Get a Grip | [`UCUS98701`](PPSSPP/UCUS98701.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](PPSSPP/UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jeanne d'Arc | [`UCUS98700`](PPSSPP/UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

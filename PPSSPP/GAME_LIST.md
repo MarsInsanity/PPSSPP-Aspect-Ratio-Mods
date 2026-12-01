@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **207**
+Total games: **208**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -136,6 +136,7 @@ Total games: **207**
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hot Shots Tennis: Get a Grip | [`UCUS98701`](UCUS98701.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jeanne d'Arc | [`UCUS98700`](UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
