@@ -91,7 +91,7 @@ Total games: **147**
 | LEGO Batman: The Videogame | [`ULUS10380`](ULUS10380.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Indiana Jones 2 | [`ULUS10487`](ULUS10487.ini) | — | ✅ | ✅ | — |  |  |
 | Lego Indiana Jones 2: The Adventures Continues | [`ULES01370`](ULES01370.ini) | — | ✅ | ✅ | — |  |  |
-| LEGO Indiana Jones: The Original Adventures | [`ULUS10365`](ULUS10365.ini) | — | ✅ | ✅ | — |  |  |
+| LEGO Indiana Jones: The Original Adventures | [`ULUS10365`](ULUS10365.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Pirates of The Caribbean The Video Game | [`ULUS10575`](ULUS10575.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | LEGO Star Wars II The Original Trilogy | [`ULUS10155`](ULUS10155.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Star Wars III The Clone Wars | [`ULUS10531`](ULUS10531.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
