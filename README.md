@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **143**
+Total games: **144**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -50,6 +50,7 @@ Total games: **143**
 | Armored Core: Formula Front Extreme Battle | [`ULUS10034`](PPSSPP/ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | — | ✅ | ✅ | — |  |  |
+| Assassin's Creed: Bloodlines | [`ULUS10455`](PPSSPP/ULUS10455.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Atari Classics Evolved | [`ULUS10325`](PPSSPP/ULUS10325.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only the 3D menus were reached in testing |
 | ATV Offroad Fury Pro | [`UCUS98648`](PPSSPP/UCUS98648.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ATV Offroad Fury: Blazin' Trails | [`UCUS98603`](PPSSPP/UCUS98603.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
