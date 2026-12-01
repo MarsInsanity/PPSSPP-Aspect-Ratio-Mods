@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **113**
+Total games: **114**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -48,6 +48,7 @@ Total games: **113**
 | Archer Maclean's Mercury | [`ULUS10017`](PPSSPP/ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | — | ✅ | ✅ | — |  |  |
+| Bakugan: Defenders of the Core | [`ULUS10536`](PPSSPP/ULUS10536.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BattleZone | [`ULUS10156`](PPSSPP/ULUS10156.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](PPSSPP/ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
 | Ben 10: Alien Force | [`ULUS10387`](PPSSPP/ULUS10387.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
