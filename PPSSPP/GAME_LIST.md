@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **249**
+Total games: **250**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -179,6 +179,7 @@ Total games: **249**
 | MediEvil Resurrection | [`UCUS98620`](UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mega Man: Maverick Hunter X | [`ULUS10068`](ULUS10068.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Mega Man: Powered Up | [`ULUS10091`](ULUS10091.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
+| Mercury Meltdown | [`ULUS10133`](ULUS10133.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Ac!d | [`ULUS10006`](ULUS10006.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Solid Peace Walker | [`ULUS10509`](ULUS10509.ini) | — | ✅ | ✅ | — |  |  |
 | Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
