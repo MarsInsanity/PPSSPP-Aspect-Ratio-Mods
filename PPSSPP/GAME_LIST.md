@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **167**
+Total games: **168**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -163,6 +163,7 @@ Total games: **167**
 | The Bigs | [`ULUS10284`](ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs 2 | [`ULUS10448`](ULUS10448.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Fast and The Furious | [`ULUS10198`](ULUS10198.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Godfather: Mob Wars | [`ULUS10098`](ULUS10098.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
 | Undead Knights | [`ULUS10453`](ULUS10453.ini) | — | ✅ | ✅ | — |  |  |
