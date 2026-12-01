@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **144**
+Total games: **145**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -20,6 +20,7 @@ Total games: **144**
 | Army of Two: The 40th Day | [`ULUS10472`](ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](ULES01367.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULUS10455`](ULUS10455.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Astro Boy: The Video Game | [`ULUS10454`](ULUS10454.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Atari Classics Evolved | [`ULUS10325`](ULUS10325.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only the 3D menus were reached in testing |
 | ATV Offroad Fury Pro | [`UCUS98648`](UCUS98648.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ATV Offroad Fury: Blazin' Trails | [`UCUS98603`](UCUS98603.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
