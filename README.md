@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **205**
+Total games: **206**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -166,6 +166,7 @@ Total games: **205**
 | Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hot Shots Golf: Open Tee 2 | [`UCUS98693`](PPSSPP/UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](PPSSPP/UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
