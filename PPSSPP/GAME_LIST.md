@@ -116,7 +116,7 @@ Total games: **121**
 | The 3rd Birthday | [`ULUS10567`](ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs | [`ULUS10284`](ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs 2 | [`ULUS10448`](ULUS10448.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| The Fast and The Furious | [`ULUS10198`](ULUS10198.ini) | — | ✅ | ✅ | — |  |  |
+| The Fast and The Furious | [`ULUS10198`](ULUS10198.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
 | Undead Knights | [`ULUS10453`](ULUS10453.ini) | — | ✅ | ✅ | — |  |  |

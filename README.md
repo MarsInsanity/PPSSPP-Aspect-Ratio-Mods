@@ -147,7 +147,7 @@ Total games: **121**
 | The 3rd Birthday | [`ULUS10567`](PPSSPP/ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs | [`ULUS10284`](PPSSPP/ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs 2 | [`ULUS10448`](PPSSPP/ULUS10448.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| The Fast and The Furious | [`ULUS10198`](PPSSPP/ULUS10198.ini) | — | ✅ | ✅ | — |  |  |
+| The Fast and The Furious | [`ULUS10198`](PPSSPP/ULUS10198.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
 | Undead Knights | [`ULUS10453`](PPSSPP/ULUS10453.ini) | — | ✅ | ✅ | — |  |  |
