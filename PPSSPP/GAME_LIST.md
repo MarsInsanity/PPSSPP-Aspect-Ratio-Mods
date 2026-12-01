@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **185**
+Total games: **186**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -115,6 +115,7 @@ Total games: **185**
 | God of War: Chains of Olympus | [`UCUS98653`](UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | God of War: Ghost of Sparta | [`UCUS98737`](UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GODS Eater Burst | [`ULUS10563`](ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
+| Grand Theft Auto: Chinatown Wars | [`ULUS10490`](ULUS10490.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Grand Theft Auto: Liberty City Stories | [`ULUS10041`](ULUS10041.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Grand Theft Auto: Vice City Stories | [`ULUS10160`](ULUS10160.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gretzky NHL 06 | [`UCUS98627`](UCUS98627.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
