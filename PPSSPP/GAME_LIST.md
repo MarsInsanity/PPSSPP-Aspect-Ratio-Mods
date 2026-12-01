@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **150**
+Total games: **151**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -42,6 +42,7 @@ Total games: **150**
 | Buzz! Master Quiz | [`UCUS98729`](UCUS98729.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cabela's African Safari | [`ULUS10175`](ULUS10175.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | HUD is drawn in 3D, so its outer edges are cropped |
 | Cabela's Legendary Adventures | [`ULUS10385`](ULUS10385.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu is drawn in 3D, so its outer edges are cropped |
+| Castlevania: The Dracula X Chronicles | [`ULUS10277`](ULUS10277.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | CID the Dummy | [`ULUS10356`](ULUS10356.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cloudy with a Chance of Meatballs | [`ULUS10444`](ULUS10444.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
