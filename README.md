@@ -99,7 +99,7 @@ Total games: **121**
 | LEGO Indiana Jones: The Original Adventures | [`ULUS10365`](PPSSPP/ULUS10365.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Pirates of The Caribbean The Video Game | [`ULUS10575`](PPSSPP/ULUS10575.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | LEGO Star Wars II The Original Trilogy | [`ULUS10155`](PPSSPP/ULUS10155.ini) | — | ✅ | ✅ | — |  |  |
-| LEGO Star Wars III The Clone Wars | [`ULUS10531`](PPSSPP/ULUS10531.ini) | — | ✅ | ✅ | — |  |  |
+| LEGO Star Wars III The Clone Wars | [`ULUS10531`](PPSSPP/ULUS10531.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | LittleBigPlanet | [`UCUS98744`](PPSSPP/UCUS98744.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Arcana | [`ULUS10479`](PPSSPP/ULUS10479.ini) | — | ✅ | ✅ | — |  |  |
