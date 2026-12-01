@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **212**
+Total games: **213**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -58,6 +58,7 @@ Total games: **212**
 | Crash Tag Team Racing | [`ULUS10044`](ULUS10044.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crash: Mind over Mutant | [`ULUS10377`](ULUS10377.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Crush | [`ULUS10238`](ULUS10238.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cube | [`ULUS10223`](ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dave Mirra BMX Challenge | [`ULUS10204`](ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
