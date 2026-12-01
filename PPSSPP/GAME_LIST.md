@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **282**
+Total games: **283**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -197,6 +197,7 @@ Total games: **282**
 | Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
 | Metal Gear Solid: Digital Graphic Novel | [`ULUS10108`](ULUS10108.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Miami Vice: The Game | [`ULUS10109`](ULUS10109.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Michael Jackson: The Experience | [`ULUS10564`](ULUS10564.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Micro Machines V4 | [`ULUS10129`](ULUS10129.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club 3: DUB Edition | [`ULUS10021`](ULUS10021.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club: L.A. Remix | [`ULUS10383`](ULUS10383.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
