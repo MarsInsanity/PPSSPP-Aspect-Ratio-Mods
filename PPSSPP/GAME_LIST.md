@@ -44,7 +44,7 @@ Total games: **121**
 | Digimon World Re:Digitize | [`NPJH50588`](NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](ULUS10566.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia Final Fantasy | [`ULUS10437`](ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Driver 76 | [`ULUS10235`](ULUS10235.ini) | — | ✅ | ✅ | — |  |  |
+| Driver 76 | [`ULUS10235`](ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | — | ✅ | ✅ | — |  |  |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
