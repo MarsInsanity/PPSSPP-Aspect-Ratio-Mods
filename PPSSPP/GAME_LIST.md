@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **224**
+Total games: **225**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -144,6 +144,7 @@ Total games: **224**
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Tennis: Get a Grip | [`UCUS98701`](UCUS98701.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
+| Innocent Life: A Futuristic Harvest Moon | [`ULUS10219`](ULUS10219.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus and dialog windows are drawn in 3D, so their outer edges are cropped |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jeanne d'Arc | [`UCUS98700`](UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Juiced: Eliminator | [`ULUS10090`](ULUS10090.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

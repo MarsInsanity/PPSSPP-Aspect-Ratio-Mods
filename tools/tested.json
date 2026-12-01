@@ -256,6 +256,10 @@
  "ULUS10218": {
   "status": "ok"
  },
+ "ULUS10219": {
+  "note": "Menus and dialog windows are drawn in 3D, so their outer edges are cropped",
+  "status": "partial"
+ },
  "ULUS10220": {
   "note": "Restart the game after switching ratio",
   "status": "ok"
