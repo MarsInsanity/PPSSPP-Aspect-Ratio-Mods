@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **227**
+Total games: **228**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -185,6 +185,7 @@ Total games: **227**
 | Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](PPSSPP/ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
 | Kingdom of Paradise | [`UCUS98623`](PPSSPP/UCUS98623.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Lara Croft Tomb Raider: Anniversary | [`ULUS10253`](PPSSPP/ULUS10253.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Legend of the Dragon | [`ULUS10250`](PPSSPP/ULUS10250.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | LEGO Batman: The Videogame | [`ULUS10380`](PPSSPP/ULUS10380.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Indiana Jones 2 | [`ULUS10487`](PPSSPP/ULUS10487.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
