@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **262**
+Total games: **263**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -253,6 +253,7 @@ Total games: **262**
 | The Hustle: Detroit Streets | [`ULUS10048`](ULUS10048.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | The Legend of Heroes III: Song of the Ocean | [`ULUS10144`](ULUS10144.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Tactics | [`ULUS10038`](ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Simpsons Game | [`ULUS10295`](ULUS10295.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Sims 2: Pets | [`ULUS10130`](ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
