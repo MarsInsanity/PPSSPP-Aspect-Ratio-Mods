@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **151**
+Total games: **152**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -46,6 +46,7 @@ Total games: **151**
 | After Burner: Black Falcon | [`ULUS10244`](PPSSPP/ULUS10244.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Alien Syndrome | [`ULUS10245`](PPSSPP/ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Aliens vs. Predator: Requiem | [`ULUS10327`](PPSSPP/ULUS10327.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ape Escape Academy | [`UCUS98619`](PPSSPP/UCUS98619.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Archer Maclean's Mercury | [`ULUS10017`](PPSSPP/ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Armored Core: Formula Front Extreme Battle | [`ULUS10034`](PPSSPP/ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
