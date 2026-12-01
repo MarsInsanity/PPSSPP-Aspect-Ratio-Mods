@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **217**
+Total games: **218**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -243,6 +243,7 @@ Total games: **217**
 | The Fast and The Furious | [`ULUS10198`](PPSSPP/ULUS10198.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Godfather: Mob Wars | [`ULUS10098`](PPSSPP/ULUS10098.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | The Golden Compass | [`ULUS10315`](PPSSPP/ULUS10315.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Hustle: Detroit Streets | [`ULUS10048`](PPSSPP/ULUS10048.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | The Lord of the Rings: Tactics | [`ULUS10038`](PPSSPP/ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
