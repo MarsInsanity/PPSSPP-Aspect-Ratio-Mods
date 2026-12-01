@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **196**
+Total games: **197**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -124,6 +124,7 @@ Total games: **196**
 | Dungeons & Dragons: Tactics | [`ULUS10232`](PPSSPP/ULUS10232.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dynasty Warriors: Strikeforce | [`ULUS10416`](PPSSPP/ULUS10416.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](PPSSPP/ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
+| F1 2009 | [`ULUS10449`](PPSSPP/ULUS10449.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Fading Shadows | [`ULUS10344`](PPSSPP/ULUS10344.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Family Guy: Video Game! | [`ULUS10185`](PPSSPP/ULUS10185.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](PPSSPP/UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
