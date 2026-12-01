@@ -249,6 +249,9 @@
   "note": "Only the 3D menus were reached in testing",
   "status": "partial"
  },
+ "ULUS10326": {
+  "status": "ok"
+ },
  "ULUS10327": {
   "status": "ok"
  },
