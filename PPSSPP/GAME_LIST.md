@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **112**
+Total games: **113**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -9,6 +9,7 @@ Total games: **112**
 | 300: March to Glory | [`ULUS10241`](ULUS10241.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 50 Cent: Bulletproof - G-Unit Edition | [`ULUS10128`](ULUS10128.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 7th Dragon 2020 | [`NPJH50459`](NPJH50459.ini) | — | ✅ | ✅ | — |  |  |
+| Ace Combat X: Skies of Deception | [`ULUS10176`](ULUS10176.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Aedis Eclipse: Generation of Chaos | [`ULUS10242`](ULUS10242.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | After Burner: Black Falcon | [`ULUS10244`](ULUS10244.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Alien Syndrome | [`ULUS10245`](ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
