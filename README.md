@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **146**
+Total games: **147**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -86,6 +86,7 @@ Total games: **146**
 | Dave Mirra BMX Challenge | [`ULUS10204`](PPSSPP/ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](PPSSPP/UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead Head Fred | [`ULUS10288`](PPSSPP/ULUS10288.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dead or Alive: Paradise | [`ULUS10521`](PPSSPP/ULUS10521.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](PPSSPP/ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Death Jr. | [`ULUS10027`](PPSSPP/ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](PPSSPP/ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

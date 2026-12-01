@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **146**
+Total games: **147**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -55,6 +55,7 @@ Total games: **146**
 | Dave Mirra BMX Challenge | [`ULUS10204`](ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead Head Fred | [`ULUS10288`](ULUS10288.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dead or Alive: Paradise | [`ULUS10521`](ULUS10521.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Death Jr. | [`ULUS10027`](ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
