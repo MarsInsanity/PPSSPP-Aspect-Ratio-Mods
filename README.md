@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **190**
+Total games: **191**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -125,6 +125,7 @@ Total games: **190**
 | Fading Shadows | [`ULUS10344`](PPSSPP/ULUS10344.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Family Guy: Video Game! | [`ULUS10185`](PPSSPP/ULUS10185.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](PPSSPP/UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Fate-Extra | [`ULUS10576`](PPSSPP/ULUS10576.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer | [`ULUS10011`](PPSSPP/ULUS10011.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 06 | [`ULUS10029`](PPSSPP/ULUS10029.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 07 | [`ULUS10112`](PPSSPP/ULUS10112.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
