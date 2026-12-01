@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **192**
+Total games: **193**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -95,6 +95,7 @@ Total games: **192**
 | Family Guy: Video Game! | [`ULUS10185`](ULUS10185.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fate-Extra | [`ULUS10576`](ULUS10576.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| FIFA 14: Edicion Legado | [`ULUS10655`](ULUS10655.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer | [`ULUS10011`](ULUS10011.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 06 | [`ULUS10029`](ULUS10029.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 07 | [`ULUS10112`](ULUS10112.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
