@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **257**
+Total games: **258**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -206,6 +206,7 @@ Total games: **257**
 | Madden NFL 07 | [`ULUS10117`](PPSSPP/ULUS10117.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](PPSSPP/ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](PPSSPP/ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Marvel Trading Card Game | [`ULUS10196`](PPSSPP/ULUS10196.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
 | Me & My Katamari | [`ULUS10094`](PPSSPP/ULUS10094.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
