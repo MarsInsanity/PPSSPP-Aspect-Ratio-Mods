@@ -102,7 +102,7 @@ Total games: **147**
 | Dragon Ball Z: Shin Budokai - Another Road | [`ULUS10234`](PPSSPP/ULUS10234.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragonball: Evolution | [`ULUS10415`](PPSSPP/ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](PPSSPP/ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | — | ✅ | ✅ | — |  |  |
+| Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | G-Force | [`ULUS10439`](PPSSPP/ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Ghostbusters: The Video Game | [`ULUS10486`](PPSSPP/ULUS10486.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
