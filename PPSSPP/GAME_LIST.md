@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **195**
+Total games: **196**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -109,6 +109,7 @@ Total games: **195**
 | Fight Night Round 3 | [`ULUS10066`](ULUS10066.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | FlatOut: Head On | [`ULUS10328`](ULUS10328.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ford Bold Moves Street Racing | [`ULUS10159`](ULUS10159.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ford Racing: Off Road | [`ULUS10326`](ULUS10326.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Frantix | [`ULUS10039`](ULUS10039.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Full Auto 2: Battlelines | [`ULUS10220`](ULUS10220.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |

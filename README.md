@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **195**
+Total games: **196**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -140,6 +140,7 @@ Total games: **195**
 | Fight Night Round 3 | [`ULUS10066`](PPSSPP/ULUS10066.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | FlatOut: Head On | [`ULUS10328`](PPSSPP/ULUS10328.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ford Bold Moves Street Racing | [`ULUS10159`](PPSSPP/ULUS10159.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ford Racing: Off Road | [`ULUS10326`](PPSSPP/ULUS10326.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Frantix | [`ULUS10039`](PPSSPP/ULUS10039.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Full Auto 2: Battlelines | [`ULUS10220`](PPSSPP/ULUS10220.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
