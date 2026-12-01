@@ -120,7 +120,7 @@ Total games: **147**
 | Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](PPSSPP/ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Batman: The Videogame | [`ULUS10380`](PPSSPP/ULUS10380.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
-| LEGO Indiana Jones 2 | [`ULUS10487`](PPSSPP/ULUS10487.ini) | — | ✅ | ✅ | — |  |  |
+| LEGO Indiana Jones 2 | [`ULUS10487`](PPSSPP/ULUS10487.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Lego Indiana Jones 2: The Adventures Continues | [`ULES01370`](PPSSPP/ULES01370.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Indiana Jones: The Original Adventures | [`ULUS10365`](PPSSPP/ULUS10365.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Pirates of The Caribbean The Video Game | [`ULUS10575`](PPSSPP/ULUS10575.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
