@@ -82,7 +82,7 @@ Total games: **147**
 | Crash: Mind over Mutant | [`ULUS10377`](PPSSPP/ULUS10377.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](PPSSPP/ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cube | [`ULUS10223`](PPSSPP/ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Dante's Inferno | [`ULUS10469`](PPSSPP/ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
+| Dante's Inferno | [`ULUS10469`](PPSSPP/ULUS10469.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dave Mirra BMX Challenge | [`ULUS10204`](PPSSPP/ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](PPSSPP/UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead Head Fred | [`ULUS10288`](PPSSPP/ULUS10288.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

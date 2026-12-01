@@ -51,7 +51,7 @@ Total games: **147**
 | Crash: Mind over Mutant | [`ULUS10377`](ULUS10377.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cube | [`ULUS10223`](ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
+| Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dave Mirra BMX Challenge | [`ULUS10204`](ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead Head Fred | [`ULUS10288`](ULUS10288.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
