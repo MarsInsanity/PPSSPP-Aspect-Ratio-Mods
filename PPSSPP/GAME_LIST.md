@@ -88,7 +88,7 @@ Total games: **147**
 | Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Killzone: Liberation | [`UCUS98646`](UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
-| LEGO Batman: The Videogame | [`ULUS10380`](ULUS10380.ini) | — | ✅ | ✅ | — |  |  |
+| LEGO Batman: The Videogame | [`ULUS10380`](ULUS10380.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
 | LEGO Indiana Jones 2 | [`ULUS10487`](ULUS10487.ini) | — | ✅ | ✅ | — |  |  |
 | Lego Indiana Jones 2: The Adventures Continues | [`ULES01370`](ULES01370.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Indiana Jones: The Original Adventures | [`ULUS10365`](ULUS10365.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Part of the HUD is drawn in 3D, so its outer edge can be cropped |
