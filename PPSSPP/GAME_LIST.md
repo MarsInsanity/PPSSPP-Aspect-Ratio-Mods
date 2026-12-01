@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **138**
+Total games: **139**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -43,6 +43,7 @@ Total games: **138**
 | Coded Arms: Contagion | [`ULUS10184`](ULUS10184.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
+| Crash: Mind over Mutant | [`ULUS10377`](ULUS10377.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cube | [`ULUS10223`](ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
