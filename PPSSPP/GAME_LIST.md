@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **106**
+Total games: **107**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -13,6 +13,7 @@ Total games: **106**
 | Army of Two: The 40th Day | [`ULUS10472`](ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](ULES01367.ini) | — | ✅ | ✅ | — |  |  |
 | BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
+| Ben 10: Alien Force | [`ULUS10387`](ULUS10387.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10: Protector of Earth | [`ULUS10307`](ULUS10307.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Beowulf | [`ULUS10329`](ULUS10329.ini) | — | ✅ | ✅ | — |  |  |
 | Bomberman | [`ULUS10121`](ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
