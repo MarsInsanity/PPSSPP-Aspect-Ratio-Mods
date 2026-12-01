@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **221**
+Total games: **222**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -216,6 +216,7 @@ Total games: **221**
 | The Godfather: Mob Wars | [`ULUS10098`](ULUS10098.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | The Golden Compass | [`ULUS10315`](ULUS10315.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Hustle: Detroit Streets | [`ULUS10048`](ULUS10048.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
+| The Legend of Heroes III: Song of the Ocean | [`ULUS10144`](ULUS10144.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Tactics | [`ULUS10038`](ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | — | ✅ | ✅ | — |  |  |

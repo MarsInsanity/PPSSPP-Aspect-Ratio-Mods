@@ -175,6 +175,9 @@
  "ULUS10128": {
   "status": "ok"
  },
+ "ULUS10144": {
+  "status": "ok"
+ },
  "ULUS10153": {
   "note": "Enable before a race starts; restart the race after switching ratio",
   "status": "ok"
