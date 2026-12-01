@@ -188,6 +188,10 @@
  "ULUS10090": {
   "status": "ok"
  },
+ "ULUS10091": {
+  "note": "Side-scroller: less of the level is visible to the left and right",
+  "status": "ok"
+ },
  "ULUS10098": {
   "note": "Only menus were reached in testing",
   "status": "partial"
