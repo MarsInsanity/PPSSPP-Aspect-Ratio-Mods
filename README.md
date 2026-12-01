@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **184**
+Total games: **185**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -76,6 +76,7 @@ Total games: **184**
 | Cabela's African Safari | [`ULUS10175`](PPSSPP/ULUS10175.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | HUD is drawn in 3D, so its outer edges are cropped |
 | Cabela's Dangerous Hunts: Ultimate Challenge | [`ULUS10106`](PPSSPP/ULUS10106.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus are drawn in 3D, so their outer edges are cropped |
 | Cabela's Legendary Adventures | [`ULUS10385`](PPSSPP/ULUS10385.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu is drawn in 3D, so its outer edges are cropped |
+| Cabela's North American Adventures | [`ULUS10533`](PPSSPP/ULUS10533.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus are drawn in 3D, so their outer edges are cropped |
 | Call of Duty: Roads to Victory | [`ULUS10218`](PPSSPP/ULUS10218.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Castlevania: The Dracula X Chronicles | [`ULUS10277`](PPSSPP/ULUS10277.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Chili Con Carnage | [`ULUS10216`](PPSSPP/ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
