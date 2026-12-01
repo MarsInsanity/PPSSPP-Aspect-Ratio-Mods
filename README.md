@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **160**
+Total games: **161**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -68,6 +68,7 @@ Total games: **160**
 | Bomberman Land | [`ULUS10319`](PPSSPP/ULUS10319.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bounty Hounds | [`ULUS10161`](PPSSPP/ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](PPSSPP/NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
+| Brave Story: New Traveler | [`ULUS10279`](PPSSPP/ULUS10279.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brothers in Arms: D-Day | [`ULUS10193`](PPSSPP/ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brunswick Pro Bowling | [`ULUS10283`](PPSSPP/ULUS10283.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Plays with the device held vertically |
 | Burnout Dominator | [`ULUS10236`](PPSSPP/ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
