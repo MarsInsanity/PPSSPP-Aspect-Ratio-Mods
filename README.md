@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **206**
+Total games: **207**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -169,6 +169,7 @@ Total games: **206**
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](PPSSPP/UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](PPSSPP/UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Jeanne d'Arc | [`UCUS98700`](PPSSPP/UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](PPSSPP/ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
 | Kingdom of Paradise | [`UCUS98623`](PPSSPP/UCUS98623.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
