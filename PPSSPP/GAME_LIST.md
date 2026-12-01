@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **253**
+Total games: **254**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -177,6 +177,7 @@ Total games: **253**
 | Marvel Ultimate Alliance | [`ULUS10167`](ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
 | Me & My Katamari | [`ULUS10094`](ULUS10094.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Medal of Honor: Heroes | [`ULUS10141`](ULUS10141.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MediEvil Resurrection | [`UCUS98620`](UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mega Man: Maverick Hunter X | [`ULUS10068`](ULUS10068.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Mega Man: Powered Up | [`ULUS10091`](ULUS10091.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |

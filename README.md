@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **253**
+Total games: **254**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -208,6 +208,7 @@ Total games: **253**
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
 | Me & My Katamari | [`ULUS10094`](PPSSPP/ULUS10094.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Medal of Honor: Heroes | [`ULUS10141`](PPSSPP/ULUS10141.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MediEvil Resurrection | [`UCUS98620`](PPSSPP/UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mega Man: Maverick Hunter X | [`ULUS10068`](PPSSPP/ULUS10068.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Mega Man: Powered Up | [`ULUS10091`](PPSSPP/ULUS10091.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
