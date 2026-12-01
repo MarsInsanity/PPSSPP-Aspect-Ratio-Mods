@@ -36,7 +36,7 @@ Total games: **121**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
-| 007:From Russia With Love | [`ULUS10080`](PPSSPP/ULUS10080.ini) | — | ✅ | ✅ | — |  |  |
+| 007:From Russia With Love | [`ULUS10080`](PPSSPP/ULUS10080.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 300: March to Glory | [`ULUS10241`](PPSSPP/ULUS10241.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 50 Cent: Bulletproof - G-Unit Edition | [`ULUS10128`](PPSSPP/ULUS10128.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 7th Dragon 2020 | [`NPJH50459`](PPSSPP/NPJH50459.ini) | — | ✅ | ✅ | — |  |  |
