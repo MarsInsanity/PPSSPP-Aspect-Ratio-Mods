@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **232**
+Total games: **233**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -212,6 +212,7 @@ Total games: **232**
 | MLB 08: The Show | [`UCUS98696`](PPSSPP/UCUS98696.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 10: The Show | [`UCUS98742`](PPSSPP/UCUS98742.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 11: The Show | [`UCUS98758`](PPSSPP/UCUS98758.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| ModNation Racers | [`UCUS98741`](PPSSPP/UCUS98741.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom (US) | [`ULUS10084`](PPSSPP/ULUS10084.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](PPSSPP/ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](PPSSPP/ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
