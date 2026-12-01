@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **251**
+Total games: **252**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -231,6 +231,7 @@ Total games: **251**
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](PPSSPP/ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd HD | [`NPJB40001`](PPSSPP/NPJB40001.ini) | — | ✅ | ✅ | — |  |  |
 | MotoGP | [`ULUS10153`](PPSSPP/ULUS10153.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Enable before a race starts; restart the race after switching ratio |
+| MTX Mototrax | [`ULUS10138`](PPSSPP/ULUS10138.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MVP Baseball | [`ULUS10012`](PPSSPP/ULUS10012.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](PPSSPP/ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | — | ✅ | ✅ | — |  |  |
