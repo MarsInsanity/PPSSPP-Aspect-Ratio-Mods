@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **132**
+Total games: **133**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -73,6 +73,7 @@ Total games: **132**
 | Colin McRae Rally 2005 Plus | [`ULES00111`](PPSSPP/ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](PPSSPP/ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](PPSSPP/ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Cube | [`ULUS10223`](PPSSPP/ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dante's Inferno | [`ULUS10469`](PPSSPP/ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
 | Dave Mirra BMX Challenge | [`ULUS10204`](PPSSPP/ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](PPSSPP/UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

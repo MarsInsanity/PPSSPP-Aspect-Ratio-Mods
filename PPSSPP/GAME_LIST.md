@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **132**
+Total games: **133**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -42,6 +42,7 @@ Total games: **132**
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Cube | [`ULUS10223`](ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
 | Dave Mirra BMX Challenge | [`ULUS10204`](ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
