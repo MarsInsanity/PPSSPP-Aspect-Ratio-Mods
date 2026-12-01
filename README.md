@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **108**
+Total games: **109**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -41,6 +41,7 @@ Total games: **108**
 | 50 Cent: Bulletproof - G-Unit Edition | [`ULUS10128`](PPSSPP/ULUS10128.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 7th Dragon 2020 | [`NPJH50459`](PPSSPP/NPJH50459.ini) | — | ✅ | ✅ | — |  |  |
 | Alien Syndrome | [`ULUS10245`](PPSSPP/ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Archer Maclean's Mercury | [`ULUS10017`](PPSSPP/ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | — | ✅ | ✅ | — |  |  |
 | BattleZone | [`ULUS10156`](PPSSPP/ULUS10156.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
