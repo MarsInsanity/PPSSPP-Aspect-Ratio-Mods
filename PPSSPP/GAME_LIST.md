@@ -35,7 +35,7 @@ Total games: **121**
 | Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
-| Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | — | ✅ | ✅ | — |  |  |
+| Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
 | Daxter | [`UCUS98618`](UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
