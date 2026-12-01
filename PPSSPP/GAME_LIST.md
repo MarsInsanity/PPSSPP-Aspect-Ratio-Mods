@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **201**
+Total games: **202**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -155,6 +155,7 @@ Total games: **201**
 | Metal Gear Solid Peace Walker | [`ULUS10509`](ULUS10509.ini) | — | ✅ | ✅ | — |  |  |
 | Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
 | MLB | [`UCUS98605`](UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| MLB 06: The Show | [`UCUS98624`](UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom (US) | [`ULUS10084`](ULUS10084.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
