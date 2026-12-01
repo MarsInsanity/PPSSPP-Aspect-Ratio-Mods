@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **178**
+Total games: **179**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -97,6 +97,7 @@ Total games: **178**
 | Fight Night Round 3 | [`ULUS10066`](ULUS10066.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | Frantix | [`ULUS10039`](ULUS10039.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Full Auto 2: Battlelines | [`ULUS10220`](ULUS10220.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Gangs of London | [`UCUS98617`](UCUS98617.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Ghost in the Shell: Stand Alone Complex | [`ULUS10020`](ULUS10020.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
