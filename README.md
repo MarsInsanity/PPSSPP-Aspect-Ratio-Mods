@@ -128,7 +128,7 @@ Total games: **147**
 | LEGO Star Wars III The Clone Wars | [`ULUS10531`](PPSSPP/ULUS10531.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | LittleBigPlanet | [`UCUS98744`](PPSSPP/UCUS98744.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
-| Lord of Arcana | [`ULUS10479`](PPSSPP/ULUS10479.ini) | — | ✅ | ✅ | — |  |  |
+| Lord of Arcana | [`ULUS10479`](PPSSPP/ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | — | ✅ | ✅ | — |  |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
 | MediEvil Resurrection | [`UCUS98620`](PPSSPP/UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
