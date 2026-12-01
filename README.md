@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **116**
+Total games: **117**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -55,6 +55,7 @@ Total games: **116**
 | BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](PPSSPP/ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
 | Ben 10: Alien Force | [`ULUS10387`](PPSSPP/ULUS10387.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10: Protector of Earth | [`ULUS10307`](PPSSPP/ULUS10307.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ben 10: Ultimate Alien - Cosmic Destruction | [`ULUS10542`](PPSSPP/ULUS10542.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Beowulf | [`ULUS10329`](PPSSPP/ULUS10329.ini) | — | ✅ | ✅ | — |  |  |
 | Bomberman | [`ULUS10121`](PPSSPP/ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bounty Hounds | [`ULUS10161`](PPSSPP/ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
