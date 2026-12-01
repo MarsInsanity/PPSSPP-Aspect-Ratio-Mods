@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **233**
+Total games: **234**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -16,6 +16,7 @@ Total games: **233**
 | Alien Syndrome | [`ULUS10245`](ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Aliens vs. Predator: Requiem | [`ULUS10327`](ULUS10327.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ape Escape Academy | [`UCUS98619`](UCUS98619.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ape Escape: On the Loose | [`UCUS98609`](UCUS98609.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Archer Maclean's Mercury | [`ULUS10017`](ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Armored Core: Formula Front Extreme Battle | [`ULUS10034`](ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
