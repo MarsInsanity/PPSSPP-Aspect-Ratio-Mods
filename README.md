@@ -52,7 +52,7 @@ Total games: **103**
 | Crash of The Titans | [`ULUS10304`](PPSSPP/ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](PPSSPP/ULUS10336.ini) | — | ✅ | ✅ | — |  |  |
 | Dante's Inferno | [`ULUS10469`](PPSSPP/ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
-| Daxter | [`UCUS98618`](PPSSPP/UCUS98618.ini) | — | ✅ | ✅ | — |  |  |
+| Daxter | [`UCUS98618`](PPSSPP/UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](PPSSPP/ULUS10023.ini) | — | ✅ | ✅ | — |  |  |
 | Death Jr. | [`ULUS10027`](PPSSPP/ULUS10027.ini) | — | ✅ | ✅ | — |  |  |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](PPSSPP/ULUS10157.ini) | — | ✅ | ✅ | — |  |  |
