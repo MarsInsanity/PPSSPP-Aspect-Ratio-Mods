@@ -125,7 +125,7 @@ Total games: **121**
 | Phantasy Star Portable 2 | [`ULUS10529`](PPSSPP/ULUS10529.ini) | — | ✅ | ✅ | — |  |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](PPSSPP/NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](PPSSPP/NPUG98775.ini) | — | ✅ | ✅ | — |  |  |
-| Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | — | ✅ | ✅ | — |  |  |
+| Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](PPSSPP/ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | — | ✅ | ✅ | — |  |  |
