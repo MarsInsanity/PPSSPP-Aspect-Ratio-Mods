@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **281**
+Total games: **282**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -200,6 +200,7 @@ Total games: **281**
 | Micro Machines V4 | [`ULUS10129`](ULUS10129.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club 3: DUB Edition | [`ULUS10021`](ULUS10021.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club: L.A. Remix | [`ULUS10383`](ULUS10383.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Mimana: IYAR Chronicle | [`ULUS10492`](ULUS10492.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | MLB | [`UCUS98605`](UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 06: The Show | [`UCUS98624`](UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 07: The Show | [`UCUS98667`](UCUS98667.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

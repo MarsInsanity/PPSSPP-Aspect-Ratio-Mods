@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **281**
+Total games: **282**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -231,6 +231,7 @@ Total games: **281**
 | Micro Machines V4 | [`ULUS10129`](PPSSPP/ULUS10129.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club 3: DUB Edition | [`ULUS10021`](PPSSPP/ULUS10021.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Midnight Club: L.A. Remix | [`ULUS10383`](PPSSPP/ULUS10383.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Mimana: IYAR Chronicle | [`ULUS10492`](PPSSPP/ULUS10492.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | MLB | [`UCUS98605`](PPSSPP/UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 06: The Show | [`UCUS98624`](PPSSPP/UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 07: The Show | [`UCUS98667`](PPSSPP/UCUS98667.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
