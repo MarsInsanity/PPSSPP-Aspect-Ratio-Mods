@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **280**
+Total games: **281**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -208,6 +208,7 @@ Total games: **280**
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](PPSSPP/ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 07 | [`ULUS10117`](PPSSPP/ULUS10117.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 08 | [`ULUS10275`](PPSSPP/ULUS10275.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Madden NFL 10 | [`ULUS10441`](PPSSPP/ULUS10441.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](PPSSPP/ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mana Khemia: Student Alliance | [`ULUS10408`](PPSSPP/ULUS10408.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](PPSSPP/ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
