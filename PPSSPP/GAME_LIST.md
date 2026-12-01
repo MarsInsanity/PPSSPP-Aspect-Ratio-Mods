@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **197**
+Total games: **198**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -86,6 +86,7 @@ Total games: **197**
 | Dragonball: Evolution | [`ULUS10415`](ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | DreamWorks Megamind: The Blue Defender | [`ULUS10520`](ULUS10520.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | DreamWorks Over the Hedge: Hammy Goes Nuts! | [`ULUS10187`](ULUS10187.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| DreamWorks Shrek the Third | [`ULUS10248`](ULUS10248.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | DreamWorks Shrek: Smash n' Crash Racing | [`ULUS10194`](ULUS10194.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
