@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **238**
+Total games: **239**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -202,6 +202,7 @@ Total games: **238**
 | Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Arcana | [`ULUS10479`](PPSSPP/ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](PPSSPP/ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](PPSSPP/ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
 | MediEvil Resurrection | [`UCUS98620`](PPSSPP/UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
