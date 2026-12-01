@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **162**
+Total games: **163**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -119,6 +119,7 @@ Total games: **162**
 | Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | G-Force | [`ULUS10439`](PPSSPP/ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Gangs of London | [`UCUS98617`](PPSSPP/UCUS98617.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
+| Ghost in the Shell: Stand Alone Complex | [`ULUS10020`](PPSSPP/ULUS10020.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ghostbusters: The Video Game | [`ULUS10486`](PPSSPP/ULUS10486.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gitaroo Man Lives! | [`ULUS10207`](PPSSPP/ULUS10207.ini) | — | ✅ | ✅ | — |  |  |
 | Gladiator Begins | [`ULUS10528`](PPSSPP/ULUS10528.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

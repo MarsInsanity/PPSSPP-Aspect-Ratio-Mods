@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **162**
+Total games: **163**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -88,6 +88,7 @@ Total games: **162**
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Gangs of London | [`UCUS98617`](UCUS98617.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
+| Ghost in the Shell: Stand Alone Complex | [`ULUS10020`](ULUS10020.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ghostbusters: The Video Game | [`ULUS10486`](ULUS10486.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gitaroo Man Lives! | [`ULUS10207`](ULUS10207.ini) | — | ✅ | ✅ | — |  |  |
 | Gladiator Begins | [`ULUS10528`](ULUS10528.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
