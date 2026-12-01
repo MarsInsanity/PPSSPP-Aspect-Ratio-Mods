@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **277**
+Total games: **278**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -256,6 +256,7 @@ Total games: **277**
 | Tales of The World Radiany Mythology | [`ULUS10271`](ULUS10271.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 2 | [`ULJS00175`](ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
+| Tekken 6 | [`ULUS10466`](ULUS10466.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tekken: Dark Resurrection | [`ULUS10139`](ULUS10139.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tenchu: Shadow Assassins | [`ULUS10419`](ULUS10419.ini) | — | ✅ | ✅ | — |  |  |
 | The 3rd Birthday | [`ULUS10567`](ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
