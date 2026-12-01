@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **161**
+Total games: **162**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -84,6 +84,7 @@ Total games: **161**
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer | [`ULUS10011`](ULUS10011.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| FIFA Soccer 06 | [`ULUS10029`](ULUS10029.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Gangs of London | [`UCUS98617`](UCUS98617.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
