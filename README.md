@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **194**
+Total games: **195**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -107,6 +107,7 @@ Total games: **194**
 | Disney-Pixar Cars | [`ULUS10073`](PPSSPP/ULUS10073.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars 2 | [`UCUS98766`](PPSSPP/UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Ratatouille | [`ULUS10247`](PPSSPP/ULUS10247.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Disney-Pixar Toy Story 3 | [`ULUS10507`](PPSSPP/ULUS10507.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Up | [`ULUS10430`](PPSSPP/ULUS10430.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](PPSSPP/ULUS10566.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia Final Fantasy | [`ULUS10437`](PPSSPP/ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
