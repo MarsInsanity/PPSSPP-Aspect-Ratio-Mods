@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **170**
+Total games: **171**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -134,6 +134,7 @@ Total games: **170**
 | God of War: Ghost of Sparta | [`UCUS98737`](PPSSPP/UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GODS Eater Burst | [`ULUS10563`](PPSSPP/ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
 | Grand Theft Auto: Liberty City Stories | [`ULUS10041`](PPSSPP/ULUS10041.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Grand Theft Auto: Vice City Stories | [`ULUS10160`](PPSSPP/ULUS10160.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gretzky NHL 06 | [`UCUS98627`](PPSSPP/UCUS98627.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
