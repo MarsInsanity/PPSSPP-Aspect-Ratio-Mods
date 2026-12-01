@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **136**
+Total games: **137**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -52,6 +52,7 @@ Total games: **136**
 | Death Jr. | [`ULUS10027`](ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Digimon World Re:Digitize | [`NPJH50588`](NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
+| Disgaea: Afternoon of Darkness | [`ULUS10308`](ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars | [`ULUS10073`](ULUS10073.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars 2 | [`UCUS98766`](UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Ratatouille | [`ULUS10247`](ULUS10247.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
