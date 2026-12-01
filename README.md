@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **256**
+Total games: **257**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -261,6 +261,7 @@ Total games: **256**
 | Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
+| Sonic Rivals | [`ULUS10195`](PPSSPP/ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](PPSSPP/ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | — | ✅ | ✅ | — |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |

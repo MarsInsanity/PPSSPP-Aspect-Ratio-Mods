@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **256**
+Total games: **257**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -230,6 +230,7 @@ Total games: **256**
 | Secret Agent Clank | [`UCUS98697`](UCUS98697.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](ULUS10432.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
+| Sonic Rivals | [`ULUS10195`](ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | — | ✅ | ✅ | — |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
