@@ -54,7 +54,7 @@ Total games: **103**
 | Dante's Inferno | [`ULUS10469`](PPSSPP/ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
 | Daxter | [`UCUS98618`](PPSSPP/UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](PPSSPP/ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Death Jr. | [`ULUS10027`](PPSSPP/ULUS10027.ini) | — | ✅ | ✅ | — |  |  |
+| Death Jr. | [`ULUS10027`](PPSSPP/ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](PPSSPP/ULUS10157.ini) | — | ✅ | ✅ | — |  |  |
 | Digimon World Re:Digitize | [`NPJH50588`](PPSSPP/NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](PPSSPP/ULUS10566.ini) | — | ✅ | ✅ | — |  |  |
