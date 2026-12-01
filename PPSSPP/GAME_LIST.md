@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **247**
+Total games: **248**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -171,6 +171,7 @@ Total games: **247**
 | Lord of Apocalypse | [`NPJH50503`](NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Arcana | [`ULUS10479`](ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Madden NFL 07 | [`ULUS10117`](ULUS10117.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
