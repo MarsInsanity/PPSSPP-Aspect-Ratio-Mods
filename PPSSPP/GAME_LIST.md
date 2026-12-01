@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **119**
+Total games: **120**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -19,6 +19,7 @@ Total games: **119**
 | Armored Core: Formula Front Extreme Battle | [`ULUS10034`](ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](ULES01367.ini) | — | ✅ | ✅ | — |  |  |
+| B-Boy | [`ULUS10363`](ULUS10363.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bakugan: Defenders of the Core | [`ULUS10536`](ULUS10536.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BattleZone | [`ULUS10156`](ULUS10156.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
