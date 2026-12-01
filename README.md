@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **242**
+Total games: **243**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -205,6 +205,7 @@ Total games: **242**
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](PPSSPP/ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
+| Me & My Katamari | [`ULUS10094`](PPSSPP/ULUS10094.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MediEvil Resurrection | [`UCUS98620`](PPSSPP/UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mega Man: Powered Up | [`ULUS10091`](PPSSPP/ULUS10091.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Metal Gear Ac!d | [`ULUS10006`](PPSSPP/ULUS10006.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
