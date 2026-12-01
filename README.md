@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **213**
+Total games: **214**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -150,6 +150,7 @@ Total games: **213**
 | Frantix | [`ULUS10039`](PPSSPP/ULUS10039.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Full Auto 2: Battlelines | [`ULUS10220`](PPSSPP/ULUS10220.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | G-Force | [`ULUS10439`](PPSSPP/ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
+| G.I. Joe: The Rise of Cobra | [`ULUS10435`](PPSSPP/ULUS10435.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gangs of London | [`UCUS98617`](PPSSPP/UCUS98617.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Ghost in the Shell: Stand Alone Complex | [`ULUS10020`](PPSSPP/ULUS10020.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ghost Rider | [`ULUS10210`](PPSSPP/ULUS10210.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
