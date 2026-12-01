@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **271**
+Total games: **272**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -208,6 +208,7 @@ Total games: **271**
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd HD | [`NPJB40001`](NPJB40001.ini) | — | ✅ | ✅ | — |  |  |
+| Monster Jam: Urban Assault | [`ULUS10379`](ULUS10379.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MotoGP | [`ULUS10153`](ULUS10153.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Enable before a race starts; restart the race after switching ratio |
 | MTX Mototrax | [`ULUS10138`](ULUS10138.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MVP Baseball | [`ULUS10012`](ULUS10012.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

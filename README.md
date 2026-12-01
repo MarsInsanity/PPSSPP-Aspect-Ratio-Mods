@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **271**
+Total games: **272**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -239,6 +239,7 @@ Total games: **271**
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](PPSSPP/ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](PPSSPP/ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd HD | [`NPJB40001`](PPSSPP/NPJB40001.ini) | — | ✅ | ✅ | — |  |  |
+| Monster Jam: Urban Assault | [`ULUS10379`](PPSSPP/ULUS10379.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MotoGP | [`ULUS10153`](PPSSPP/ULUS10153.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Enable before a race starts; restart the race after switching ratio |
 | MTX Mototrax | [`ULUS10138`](PPSSPP/ULUS10138.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MVP Baseball | [`ULUS10012`](PPSSPP/ULUS10012.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
