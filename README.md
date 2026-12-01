@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **260**
+Total games: **261**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -287,6 +287,7 @@ Total games: **260**
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
 | Undead Knights | [`ULUS10453`](PPSSPP/ULUS10453.ini) | — | ✅ | ✅ | — |  |  |
+| Virtua Tennis 3 | [`ULUS10246`](PPSSPP/ULUS10246.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis: World Tour | [`ULUS10037`](PPSSPP/ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | White Knight Chronicles Origins | [`UCES01511`](PPSSPP/UCES01511.ini) | — | ✅ | ✅ | — |  |  |
 | WipEout Pulse | [`UCUS98712`](PPSSPP/UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
