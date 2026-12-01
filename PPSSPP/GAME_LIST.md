@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **130**
+Total games: **131**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -42,6 +42,7 @@ Total games: **130**
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dante's Inferno | [`ULUS10469`](ULUS10469.ini) | — | ✅ | ✅ | — |  |  |
+| Dave Mirra BMX Challenge | [`ULUS10204`](ULUS10204.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Daxter | [`UCUS98618`](UCUS98618.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dead to Rights: Reckoning | [`ULUS10023`](ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Death Jr. | [`ULUS10027`](ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
