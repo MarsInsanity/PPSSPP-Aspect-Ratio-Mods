@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **270**
+Total games: **271**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -83,6 +83,7 @@ Total games: **270**
 | Disney-Pixar Ratatouille | [`ULUS10247`](ULUS10247.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Toy Story 3 | [`ULUS10507`](ULUS10507.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Up | [`ULUS10430`](ULUS10430.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Disney-Pixar WALL-E | [`ULUS10350`](ULUS10350.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia 012 Final Fantasy | [`ULUS10566`](ULUS10566.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dissidia Final Fantasy | [`ULUS10437`](ULUS10437.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dragon Ball Z: Shin Budokai | [`ULUS10081`](ULUS10081.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
