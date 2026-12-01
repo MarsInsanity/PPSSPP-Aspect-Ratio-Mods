@@ -54,7 +54,7 @@ Total games: **121**
 | B-Boy | [`ULUS10363`](PPSSPP/ULUS10363.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bakugan: Defenders of the Core | [`ULUS10536`](PPSSPP/ULUS10536.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BattleZone | [`ULUS10156`](PPSSPP/ULUS10156.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](PPSSPP/ULUS10488.ini) | — | ✅ | ✅ | — |  |  |
+| BEN 10 Alien Force: Vilgax Attacks | [`ULUS10488`](PPSSPP/ULUS10488.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ben 10: Alien Force | [`ULUS10387`](PPSSPP/ULUS10387.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10: Protector of Earth | [`ULUS10307`](PPSSPP/ULUS10307.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ben 10: Ultimate Alien - Cosmic Destruction | [`ULUS10542`](PPSSPP/ULUS10542.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
