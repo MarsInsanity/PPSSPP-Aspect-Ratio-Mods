@@ -138,6 +138,9 @@
  "ULUS10308": {
   "status": "ok"
  },
+ "ULUS10319": {
+  "status": "ok"
+ },
  "ULUS10325": {
   "note": "Only the 3D menus were reached in testing",
   "status": "partial"

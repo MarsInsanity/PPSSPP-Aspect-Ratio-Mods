@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **139**
+Total games: **140**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -62,6 +62,7 @@ Total games: **139**
 | Ben 10: Ultimate Alien - Cosmic Destruction | [`ULUS10542`](PPSSPP/ULUS10542.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Beowulf | [`ULUS10329`](PPSSPP/ULUS10329.ini) | — | ✅ | ✅ | — |  |  |
 | Bomberman | [`ULUS10121`](PPSSPP/ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Bomberman Land | [`ULUS10319`](PPSSPP/ULUS10319.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bounty Hounds | [`ULUS10161`](PPSSPP/ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](PPSSPP/NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
 | Brothers in Arms: D-Day | [`ULUS10193`](PPSSPP/ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
