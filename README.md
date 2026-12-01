@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **169**
+Total games: **170**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -97,6 +97,7 @@ Total games: **169**
 | Death Jr. | [`ULUS10027`](PPSSPP/ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](PPSSPP/ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Def Jam: Fight for NY - The Takeover | [`ULUS10100`](PPSSPP/ULUS10100.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Despicable Me: The Game | [`ULUS10534`](PPSSPP/ULUS10534.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Digimon World Re:Digitize | [`NPJH50588`](PPSSPP/NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | DiRT 2 | [`ULUS10471`](PPSSPP/ULUS10471.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](PPSSPP/ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
