@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **149**
+Total games: **150**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -60,6 +60,7 @@ Total games: **149**
 | Dead to Rights: Reckoning | [`ULUS10023`](ULUS10023.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Death Jr. | [`ULUS10027`](ULUS10027.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu and HUD are drawn in 3D, so their outer edges are cropped |
 | Death Jr. 2: Root of Evil | [`ULUS10157`](ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Def Jam: Fight for NY - The Takeover | [`ULUS10100`](ULUS10100.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Digimon World Re:Digitize | [`NPJH50588`](NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disgaea: Afternoon of Darkness | [`ULUS10308`](ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
