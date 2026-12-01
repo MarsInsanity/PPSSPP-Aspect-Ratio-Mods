@@ -74,7 +74,7 @@ Total games: **121**
 | Lord of Arcana | [`ULUS10479`](ULUS10479.ini) | — | ✅ | ✅ | — |  |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](ULUS10167.ini) | — | ✅ | ✅ | — |  |  |
 | Marvel Ultimate Alliance 2 | [`ULUS10421`](ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
-| MediEvil Resurrection | [`UCUS98620`](UCUS98620.ini) | — | ✅ | ✅ | — |  |  |
+| MediEvil Resurrection | [`UCUS98620`](UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Solid Peace Walker | [`ULUS10509`](ULUS10509.ini) | — | ✅ | ✅ | — |  |  |
 | Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Freedom (US) | [`ULUS10084`](ULUS10084.ini) | — | ✅ | ✅ | — |  |  |
