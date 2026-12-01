@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **115**
+Total games: **116**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -16,6 +16,7 @@ Total games: **115**
 | Alien Syndrome | [`ULUS10245`](ULUS10245.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Aliens vs. Predator: Requiem | [`ULUS10327`](ULUS10327.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Archer Maclean's Mercury | [`ULUS10017`](ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Armored Core: Formula Front Extreme Battle | [`ULUS10034`](ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](ULES01367.ini) | — | ✅ | ✅ | — |  |  |
 | Bakugan: Defenders of the Core | [`ULUS10536`](ULUS10536.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
