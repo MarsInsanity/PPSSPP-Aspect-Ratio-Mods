@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **166**
+Total games: **167**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -113,6 +113,7 @@ Total games: **166**
 | Dragonball: Evolution | [`ULUS10415`](PPSSPP/ULUS10415.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Driver 76 | [`ULUS10235`](PPSSPP/ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Exit | [`ULUS10074`](PPSSPP/ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](PPSSPP/UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer | [`ULUS10011`](PPSSPP/ULUS10011.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 06 | [`ULUS10029`](PPSSPP/ULUS10029.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
