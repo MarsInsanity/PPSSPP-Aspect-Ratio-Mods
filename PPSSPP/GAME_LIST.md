@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **142**
+Total games: **143**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -42,6 +42,7 @@ Total games: **142**
 | Cabela's Legendary Adventures | [`ULUS10385`](ULUS10385.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu is drawn in 3D, so its outer edges are cropped |
 | Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | CID the Dummy | [`ULUS10356`](ULUS10356.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Cloudy with a Chance of Meatballs | [`ULUS10444`](ULUS10444.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Coded Arms: Contagion | [`ULUS10184`](ULUS10184.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
