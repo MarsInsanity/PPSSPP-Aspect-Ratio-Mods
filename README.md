@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **186**
+Total games: **187**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -119,6 +119,7 @@ Total games: **186**
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Siege: Throne of Agony | [`ULUS10177`](PPSSPP/ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeons & Dragons: Tactics | [`ULUS10232`](PPSSPP/ULUS10232.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dynasty Warriors: Strikeforce | [`ULUS10416`](PPSSPP/ULUS10416.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](PPSSPP/ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Fading Shadows | [`ULUS10344`](PPSSPP/ULUS10344.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Family Guy: Video Game! | [`ULUS10185`](PPSSPP/ULUS10185.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

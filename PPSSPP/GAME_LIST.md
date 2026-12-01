@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **186**
+Total games: **187**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -88,6 +88,7 @@ Total games: **186**
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Siege: Throne of Agony | [`ULUS10177`](ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeons & Dragons: Tactics | [`ULUS10232`](ULUS10232.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dynasty Warriors: Strikeforce | [`ULUS10416`](ULUS10416.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Fading Shadows | [`ULUS10344`](ULUS10344.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Family Guy: Video Game! | [`ULUS10185`](ULUS10185.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
