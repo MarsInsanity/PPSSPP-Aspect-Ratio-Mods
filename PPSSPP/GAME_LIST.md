@@ -38,7 +38,7 @@ Total games: **103**
 | GOD Eater 2 | [`NPJH50832`](NPJH50832.ini) | — | ✅ | ✅ | — |  |  |
 | God Eater Burst [JP] | [`NPJH50352`](NPJH50352.ini) | — | ✅ | ✅ | — |  |  |
 | God of War: Chains of Olympus | [`UCUS98653`](UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| God of War: Ghost of Sparta | [`UCUS98737`](UCUS98737.ini) | — | ✅ | ✅ | — |  |  |
+| God of War: Ghost of Sparta | [`UCUS98737`](UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GODS Eater Burst | [`ULUS10563`](ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
 | Gun | [`ULES00484`](ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
