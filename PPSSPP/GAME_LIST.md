@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **122**
+Total games: **123**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -32,6 +32,7 @@ Total games: **122**
 | Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
 | Burnout Dominator | [`ULUS10236`](ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
+| Buzz! Master Quiz | [`UCUS98729`](UCUS98729.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | — | ✅ | ✅ | — |  |  |
 | Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
