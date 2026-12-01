@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **204**
+Total games: **205**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -189,6 +189,7 @@ Total games: **204**
 | Metal Gear Solid Portable OPS | [`ULUS10202`](PPSSPP/ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
 | MLB | [`UCUS98605`](PPSSPP/UCUS98605.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 06: The Show | [`UCUS98624`](PPSSPP/UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| MLB 07: The Show | [`UCUS98667`](PPSSPP/UCUS98667.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom (US) | [`ULUS10084`](PPSSPP/ULUS10084.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](PPSSPP/ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](PPSSPP/ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
