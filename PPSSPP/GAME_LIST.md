@@ -13,7 +13,7 @@ Total games: **103**
 | BEN 10: Protector of Earth | [`ULUS10307`](ULUS10307.ini) | — | ✅ | ✅ | — |  |  |
 | Beowulf | [`ULUS10329`](ULUS10329.ini) | — | ✅ | ✅ | — |  |  |
 | Bomberman | [`ULUS10121`](ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | — | ✅ | ✅ | — |  |  |
+| Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
 | Burnout Dominator | [`ULUS10236`](ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
 | Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | — | ✅ | ✅ | — |  |  |
