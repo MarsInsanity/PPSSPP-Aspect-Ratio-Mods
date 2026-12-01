@@ -75,7 +75,7 @@ Total games: **103**
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
-| Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | — | ✅ | ✅ | — |  |  |
+| Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](PPSSPP/ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Batman: The Videogame | [`ULUS10380`](PPSSPP/ULUS10380.ini) | — | ✅ | ✅ | — |  |  |
 | LEGO Indiana Jones 2 | [`ULUS10487`](PPSSPP/ULUS10487.ini) | — | ✅ | ✅ | — |  |  |
