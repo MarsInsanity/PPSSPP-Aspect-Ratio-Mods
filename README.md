@@ -112,7 +112,7 @@ Total games: **121**
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](PPSSPP/ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](PPSSPP/ULJM05800.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd HD | [`NPJB40001`](PPSSPP/NPJB40001.ini) | — | ✅ | ✅ | — |  |  |
-| MotoGP | [`ULUS10153`](PPSSPP/ULUS10153.ini) | — | ✅ | ✅ | — |  |  |
+| MotoGP | [`ULUS10153`](PPSSPP/ULUS10153.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Enable before a race starts; restart the race after switching ratio |
 | Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](PPSSPP/ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | — | ✅ | ✅ | — |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
