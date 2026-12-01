@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **228**
+Total games: **229**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -171,6 +171,7 @@ Total games: **228**
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gurumin: A Monstrous Adventure | [`ULUS10228`](PPSSPP/ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hard Rock Casino | [`ULUS10181`](PPSSPP/ULUS10181.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Harry Potter and the Order of the Phoenix | [`ULUS10261`](PPSSPP/ULUS10261.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee | [`UCUS98614`](PPSSPP/UCUS98614.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](PPSSPP/UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
