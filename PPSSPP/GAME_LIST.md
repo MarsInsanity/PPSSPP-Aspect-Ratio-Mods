@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **263**
+Total games: **264**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -232,6 +232,7 @@ Total games: **263**
 | Ridge Racer | [`UCES00002`](UCES00002.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer 2 | [`UCES00422`](UCES00422.ini) | — | ✅ | ✅ | — |  |  |
 | Secret Agent Clank | [`UCUS98697`](UCUS98697.ini) | — | ✅ | ✅ | — |  |  |
+| Sega Rally Revo | [`ULUS10311`](ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](ULUS10432.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
 | Sonic Rivals | [`ULUS10195`](ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
