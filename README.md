@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **177**
+Total games: **178**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -117,6 +117,7 @@ Total games: **177**
 | Driver 76 | [`ULUS10235`](PPSSPP/ULUS10235.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Siege: Throne of Agony | [`ULUS10177`](PPSSPP/ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dungeons & Dragons: Tactics | [`ULUS10232`](PPSSPP/ULUS10232.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](PPSSPP/ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Family Guy: Video Game! | [`ULUS10185`](PPSSPP/ULUS10185.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fat Princess: Fistful of Cake | [`UCUS98740`](PPSSPP/UCUS98740.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
