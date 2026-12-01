@@ -128,7 +128,7 @@ Total games: **103**
 | Tales of the World: Radiant Mythology 2 | [`ULJS00175`](PPSSPP/ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](PPSSPP/NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
 | Tenchu: Shadow Assassins | [`ULUS10419`](PPSSPP/ULUS10419.ini) | — | ✅ | ✅ | — |  |  |
-| The 3rd Birthday | [`ULUS10567`](PPSSPP/ULUS10567.ini) | — | ✅ | ✅ | — |  |  |
+| The 3rd Birthday | [`ULUS10567`](PPSSPP/ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Fast and The Furious | [`ULUS10198`](PPSSPP/ULUS10198.ini) | — | ✅ | ✅ | — |  |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
