@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **147**
+Total games: **148**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -93,6 +93,7 @@ Total games: **147**
 | Digimon World Re:Digitize | [`NPJH50588`](PPSSPP/NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](PPSSPP/ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disgaea: Afternoon of Darkness | [`ULUS10308`](PPSSPP/ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Disney TRON: Evolution | [`ULUS10548`](PPSSPP/ULUS10548.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars | [`ULUS10073`](PPSSPP/ULUS10073.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars 2 | [`UCUS98766`](PPSSPP/UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Ratatouille | [`ULUS10247`](PPSSPP/ULUS10247.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
