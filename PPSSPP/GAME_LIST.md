@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **268**
+Total games: **269**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -233,6 +233,7 @@ Total games: **268**
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](ULUS10127.ini) | — | ✅ | ✅ | — |  |  |
 | Resistance:Retribution | [`UCUS98668`](UCUS98668.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`UCES00002`](UCES00002.ini) | — | ✅ | ✅ | — |  |  |
+| Ridge Racer | [`ULUS10001`](ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer 2 | [`UCES00422`](UCES00422.ini) | — | ✅ | ✅ | — |  |  |
 | Secret Agent Clank | [`UCUS98697`](UCUS98697.ini) | — | ✅ | ✅ | — |  |  |
 | Sega Rally Revo | [`ULUS10311`](ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

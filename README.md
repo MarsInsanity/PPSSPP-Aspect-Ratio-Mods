@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **268**
+Total games: **269**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -264,6 +264,7 @@ Total games: **268**
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](PPSSPP/ULUS10127.ini) | — | ✅ | ✅ | — |  |  |
 | Resistance:Retribution | [`UCUS98668`](PPSSPP/UCUS98668.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`UCES00002`](PPSSPP/UCES00002.ini) | — | ✅ | ✅ | — |  |  |
+| Ridge Racer | [`ULUS10001`](PPSSPP/ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer 2 | [`UCES00422`](PPSSPP/UCES00422.ini) | — | ✅ | ✅ | — |  |  |
 | Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | — | ✅ | ✅ | — |  |  |
 | Sega Rally Revo | [`ULUS10311`](PPSSPP/ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
