@@ -277,6 +277,9 @@
   "note": "Part of the HUD is drawn in 3D, so its outer edge can be cropped",
   "status": "partial"
  },
+ "ULUS10369": {
+  "status": "ok"
+ },
  "ULUS10377": {
   "status": "ok"
  },
