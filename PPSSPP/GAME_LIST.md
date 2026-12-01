@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **265**
+Total games: **266**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -175,6 +175,7 @@ Total games: **265**
 | Lord of Arcana | [`ULUS10479`](ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 07 | [`ULUS10117`](ULUS10117.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Madden NFL 08 | [`ULUS10275`](ULUS10275.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Trading Card Game | [`ULUS10196`](ULUS10196.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
