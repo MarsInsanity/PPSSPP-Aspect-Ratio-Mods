@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **252**
+Total games: **253**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -276,6 +276,7 @@ Total games: **252**
 | The Hustle: Detroit Streets | [`ULUS10048`](PPSSPP/ULUS10048.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | The Legend of Heroes III: Song of the Ocean | [`ULUS10144`](PPSSPP/ULUS10144.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Tactics | [`ULUS10038`](PPSSPP/ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Sims 2: Pets | [`ULUS10130`](PPSSPP/ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | — | ✅ | ✅ | — |  |  |
 | Undead Knights | [`ULUS10453`](PPSSPP/ULUS10453.ini) | — | ✅ | ✅ | — |  |  |
