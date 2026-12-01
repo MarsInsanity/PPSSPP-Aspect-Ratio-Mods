@@ -206,6 +206,9 @@
   "note": "Menus are drawn in 3D, so their outer edges are cropped",
   "status": "partial"
  },
+ "ULUS10108": {
+  "status": "ok"
+ },
  "ULUS10112": {
   "status": "ok"
  },
