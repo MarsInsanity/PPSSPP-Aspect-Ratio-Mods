@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **118**
+Total games: **119**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -143,6 +143,7 @@ Total games: **118**
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](PPSSPP/NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
 | Tenchu: Shadow Assassins | [`ULUS10419`](PPSSPP/ULUS10419.ini) | — | ✅ | ✅ | — |  |  |
 | The 3rd Birthday | [`ULUS10567`](PPSSPP/ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Bigs | [`ULUS10284`](PPSSPP/ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs 2 | [`ULUS10448`](PPSSPP/ULUS10448.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Fast and The Furious | [`ULUS10198`](PPSSPP/ULUS10198.ini) | — | ✅ | ✅ | — |  |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
