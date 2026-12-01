@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **235**
+Total games: **236**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -194,6 +194,7 @@ Total games: **235**
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Nayuta no Kiseki | [`ULJM06113`](ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
 | Need for Speed Shift | [`ULUS10462`](ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Need for Speed: Underground Rivals | [`ULUS10007`](ULUS10007.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | — | ✅ | ✅ | — |  |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
