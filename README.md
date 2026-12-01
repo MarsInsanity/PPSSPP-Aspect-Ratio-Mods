@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **248**
+Total games: **249**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -235,6 +235,7 @@ Total games: **248**
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Nayuta no Kiseki | [`ULJM06113`](PPSSPP/ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
 | Need for Speed Shift | [`ULUS10462`](PPSSPP/ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Need for Speed: Carbon - Own the City | [`ULUS10114`](PPSSPP/ULUS10114.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Most Wanted - 5-1-0 | [`ULUS10036`](PPSSPP/ULUS10036.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Underground Rivals | [`ULUS10007`](PPSSPP/ULUS10007.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
