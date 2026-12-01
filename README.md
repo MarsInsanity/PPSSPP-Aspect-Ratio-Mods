@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **261**
+Total games: **262**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -90,6 +90,7 @@ Total games: **261**
 | Crash of The Titans | [`ULUS10304`](PPSSPP/ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
 | Crash Tag Team Racing | [`ULUS10044`](PPSSPP/ULUS10044.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crash: Mind over Mutant | [`ULUS10377`](PPSSPP/ULUS10377.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Crazy Taxi: Fare Wars | [`ULUS10273`](PPSSPP/ULUS10273.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crisis Core Final Fantasy VII | [`ULUS10336`](PPSSPP/ULUS10336.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crush | [`ULUS10238`](PPSSPP/ULUS10238.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cube | [`ULUS10223`](PPSSPP/ULUS10223.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
