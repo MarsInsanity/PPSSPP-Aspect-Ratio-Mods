@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **140**
+Total games: **141**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -39,6 +39,7 @@ Total games: **140**
 | Burnout Dominator | [`ULUS10236`](ULUS10236.ini) | — | ✅ | ✅ | — |  |  |
 | Buzz! Master Quiz | [`UCUS98729`](UCUS98729.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Cabela's African Safari | [`ULUS10175`](ULUS10175.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | HUD is drawn in 3D, so its outer edges are cropped |
+| Cabela's Legendary Adventures | [`ULUS10385`](ULUS10385.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Pause menu is drawn in 3D, so its outer edges are cropped |
 | Chili Con Carnage | [`ULUS10216`](ULUS10216.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | CID the Dummy | [`ULUS10356`](ULUS10356.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Coded Arms: Contagion | [`ULUS10184`](ULUS10184.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
