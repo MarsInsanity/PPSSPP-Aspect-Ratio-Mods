@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **214**
+Total games: **215**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -145,6 +145,7 @@ Total games: **214**
 | Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jeanne d'Arc | [`UCUS98700`](UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Juiced: Eliminator | [`ULUS10090`](ULUS10090.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Killzone: Liberation | [`UCUS98646`](UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
 | Kingdom of Paradise | [`UCUS98623`](UCUS98623.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
