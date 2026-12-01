@@ -119,6 +119,10 @@
  "ULUS10256": {
   "status": "ok"
  },
+ "ULUS10283": {
+  "note": "Plays with the device held vertically",
+  "status": "ok"
+ },
  "ULUS10284": {
   "status": "ok"
  },
