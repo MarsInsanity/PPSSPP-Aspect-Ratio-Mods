@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **163**
+Total games: **164**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -86,6 +86,7 @@ Total games: **163**
 | FIFA Soccer | [`ULUS10011`](ULUS10011.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 06 | [`ULUS10029`](ULUS10029.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
+| Frantix | [`ULUS10039`](ULUS10039.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Gangs of London | [`UCUS98617`](UCUS98617.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Ghost in the Shell: Stand Alone Complex | [`ULUS10020`](ULUS10020.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
