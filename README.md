@@ -73,7 +73,7 @@ Total games: **103**
 | GODS Eater Burst | [`ULUS10563`](PPSSPP/ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
 | Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | — | ✅ | ✅ | — |  |  |
+| Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Killzone: Liberation | [`UCUS98646`](PPSSPP/UCUS98646.ini) | — | ✅ | ✅ | — |  |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](PPSSPP/ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
