@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **313**
+Total games: **314**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -103,6 +103,7 @@ Total games: **313**
 | Dungeon Siege: Throne of Agony | [`ULUS10177`](ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeons & Dragons: Tactics | [`ULUS10232`](ULUS10232.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dynasty Warriors | [`ULUS10004`](ULUS10004.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dynasty Warriors Vol. 2 | [`ULUS10170`](ULUS10170.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dynasty Warriors: Strikeforce | [`ULUS10416`](ULUS10416.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | EyePet | [`UCUS98759`](UCUS98759.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only the intro was reached (the game needs the PSP camera) |
