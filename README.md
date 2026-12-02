@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **381**
+Total games: **382**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -396,6 +396,7 @@ Total games: **381**
 | Tony Hawk's Project 8 | [`ULUS10197`](PPSSPP/ULUS10197.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](PPSSPP/ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
+| UEFA Champions League 2006-2007 | [`ULUS10221`](PPSSPP/ULUS10221.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](PPSSPP/ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Undead Knights | [`ULUS10453`](PPSSPP/ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Untold Legends: The Warrior's Code | [`ULUS10086`](PPSSPP/ULUS10086.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
