@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **445**
+Total games: **446**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -436,6 +436,7 @@ Total games: **445**
 | Tiger Woods PGA Tour 09 | [`ULUS10367`](PPSSPP/ULUS10367.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 10 | [`ULUS10420`](PPSSPP/ULUS10420.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | TMNT | [`ULUS10243`](PPSSPP/ULUS10243.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| TNA Impact! Cross the Line | [`ULUS10436`](PPSSPP/ULUS10436.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tom Clancy's Ghost Recon: Advanced Warfighter 2 | [`ULUS10237`](PPSSPP/ULUS10237.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tom Clancy's Rainbow Six: Vegas | [`ULUS10206`](PPSSPP/ULUS10206.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Project 8 | [`ULUS10197`](PPSSPP/ULUS10197.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
