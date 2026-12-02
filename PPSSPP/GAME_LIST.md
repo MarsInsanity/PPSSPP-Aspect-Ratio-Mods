@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **372**
+Total games: **373**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -313,6 +313,7 @@ Total games: **372**
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
 | Smart Bomb | [`ULUS10016`](ULUS10016.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Snoopy vs. the Red Baron | [`ULUS10189`](ULUS10189.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SOCOM: U.S. Navy SEALs - Fireteam Bravo | [`UCUS98615`](UCUS98615.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SOCOM: U.S. Navy SEALs - Fireteam Bravo 3 | [`UCUS98716`](UCUS98716.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sonic Rivals | [`ULUS10195`](ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
