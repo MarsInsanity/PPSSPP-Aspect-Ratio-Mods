@@ -244,7 +244,7 @@ Total games: **411**
 | Madden NFL 08 | [`ULUS10275`](PPSSPP/ULUS10275.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 09 | [`ULUS10352`](PPSSPP/ULUS10352.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 10 | [`ULUS10441`](PPSSPP/ULUS10441.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Madden NFL 11 | [`ULUS10541`](PPSSPP/ULUS10541.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Madden NFL 11 | [`ULUS10541`](PPSSPP/ULUS10541.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus that show 3D players stay at 16:9; gameplay is corrected |
 | Madden NFL 12 | [`ULUS10581`](PPSSPP/ULUS10581.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K12 | [`ULUS10591`](PPSSPP/ULUS10591.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](PPSSPP/ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

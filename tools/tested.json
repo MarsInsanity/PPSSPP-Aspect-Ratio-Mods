@@ -1078,7 +1078,8 @@
   "status": "ok"
  },
  "ULUS10541": {
-  "status": "ok"
+  "note": "Menus that show 3D players stay at 16:9; gameplay is corrected",
+  "status": "partial"
  },
  "ULUS10542": {
   "status": "ok"
