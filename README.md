@@ -51,7 +51,7 @@ Total games: **312**
 | Ape Escape: On the Loose | [`UCUS98609`](PPSSPP/UCUS98609.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Archer Maclean's Mercury | [`ULUS10017`](PPSSPP/ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Armored Core: Formula Front Extreme Battle | [`ULUS10034`](PPSSPP/ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | — | ✅ | ✅ | — |  |  |
+| Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | — | ✅ | ✅ | — |  |  |
 | Assassin's Creed: Bloodlines | [`ULUS10455`](PPSSPP/ULUS10455.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Astro Boy: The Video Game | [`ULUS10454`](PPSSPP/ULUS10454.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
