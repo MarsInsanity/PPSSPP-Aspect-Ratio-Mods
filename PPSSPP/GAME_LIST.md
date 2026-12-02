@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **451**
+Total games: **452**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -361,6 +361,7 @@ Total games: **451**
 | Star Wars Battlefront: Elite Squadron | [`ULUS10390`](ULUS10390.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars Battlefront: Renegade Squadron | [`ULUS10292`](ULUS10292.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: Lethal Alliance | [`ULUS10188`](ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Star Wars: The Clone Wars - Republic Heroes | [`ULUS10477`](ULUS10477.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Stealth + WipEout Pure | [`ULUS10058`](ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Steambot Chronicles: Battle Tournament | [`ULUS10470`](ULUS10470.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

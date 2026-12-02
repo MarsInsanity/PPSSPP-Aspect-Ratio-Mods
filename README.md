@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **451**
+Total games: **452**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -398,6 +398,7 @@ Total games: **451**
 | Star Wars Battlefront: Elite Squadron | [`ULUS10390`](PPSSPP/ULUS10390.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars Battlefront: Renegade Squadron | [`ULUS10292`](PPSSPP/ULUS10292.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: Lethal Alliance | [`ULUS10188`](PPSSPP/ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Star Wars: The Clone Wars - Republic Heroes | [`ULUS10477`](PPSSPP/ULUS10477.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Stealth + WipEout Pure | [`ULUS10058`](PPSSPP/ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Steambot Chronicles: Battle Tournament | [`ULUS10470`](PPSSPP/ULUS10470.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
