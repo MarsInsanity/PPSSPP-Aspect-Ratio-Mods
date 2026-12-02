@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **349**
+Total games: **350**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -277,6 +277,7 @@ Total games: **349**
 | Neopets: Petpet Adventures - The Wand of Wishing | [`UCUS98622`](UCUS98622.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Pac-Man World 3 | [`ULUS10055`](ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PaRappa the Rapper | [`UCUS98702`](UCUS98702.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Phantasy Star Portable | [`ULUS10410`](ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ |  |  |

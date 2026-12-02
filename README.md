@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **349**
+Total games: **350**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -312,6 +312,7 @@ Total games: **349**
 | Neopets: Petpet Adventures - The Wand of Wishing | [`UCUS98622`](PPSSPP/UCUS98622.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](PPSSPP/ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Pac-Man World 3 | [`ULUS10055`](PPSSPP/ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PaRappa the Rapper | [`UCUS98702`](PPSSPP/UCUS98702.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
