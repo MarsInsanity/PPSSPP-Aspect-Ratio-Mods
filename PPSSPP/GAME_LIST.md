@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **346**
+Total games: **347**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -308,6 +308,7 @@ Total games: **346**
 | Soulcalibur: Broken Destiny | [`ULUS10457`](ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| SSX on Tour | [`ULUS10042`](ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Street Supremacy | [`ULUS10069`](ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **346**
+Total games: **347**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -343,6 +343,7 @@ Total games: **346**
 | Soulcalibur: Broken Destiny | [`ULUS10457`](PPSSPP/ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](PPSSPP/ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| SSX on Tour | [`ULUS10042`](PPSSPP/ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Street Supremacy | [`ULUS10069`](PPSSPP/ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](PPSSPP/UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
