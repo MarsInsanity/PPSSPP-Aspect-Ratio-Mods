@@ -312,7 +312,7 @@ Total games: **411**
 | Pursuit Force: Extreme Justice | [`UCUS98703`](UCUS98703.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | R-Type Command | [`ULUS10343`](ULUS10343.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Race Driver 2006 | [`ULUS10096`](ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Reel Fishing: The Great Outdoors | [`ULUS10166`](ULUS10166.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Resistance:Retribution | [`UCUS98668`](UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
