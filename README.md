@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **402**
+Total games: **403**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -304,6 +304,7 @@ Total games: **402**
 | NBA 08 | [`UCUS98699`](PPSSPP/UCUS98699.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 09: The Inside | [`UCUS98715`](PPSSPP/UCUS98715.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 10: The Inside | [`UCUS98738`](PPSSPP/UCUS98738.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NBA Ballers: Rebound | [`ULUS10078`](PPSSPP/ULUS10078.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 06 | [`ULUS10030`](PPSSPP/ULUS10030.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 07 | [`ULUS10113`](PPSSPP/ULUS10113.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Street Showdown | [`ULUS10010`](PPSSPP/ULUS10010.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

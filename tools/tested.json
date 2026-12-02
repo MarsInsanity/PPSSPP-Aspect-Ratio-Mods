@@ -305,6 +305,9 @@
   "note": "Only menus were reached in testing",
   "status": "partial"
  },
+ "ULUS10078": {
+  "status": "ok"
+ },
  "ULUS10079": {
   "note": "Restart the game after switching ratio",
   "status": "ok"

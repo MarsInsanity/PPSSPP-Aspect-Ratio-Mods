@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **402**
+Total games: **403**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -267,6 +267,7 @@ Total games: **402**
 | NBA 08 | [`UCUS98699`](UCUS98699.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 09: The Inside | [`UCUS98715`](UCUS98715.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 10: The Inside | [`UCUS98738`](UCUS98738.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NBA Ballers: Rebound | [`ULUS10078`](ULUS10078.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 06 | [`ULUS10030`](ULUS10030.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 07 | [`ULUS10113`](ULUS10113.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Street Showdown | [`ULUS10010`](ULUS10010.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
