@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **380**
+Total games: **381**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -355,6 +355,7 @@ Total games: **380**
 | Tiger Woods PGA Tour | [`ULUS10009`](ULUS10009.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 06 | [`ULUS10028`](ULUS10028.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 07 | [`ULUS10115`](ULUS10115.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Tom Clancy's Rainbow Six: Vegas | [`ULUS10206`](ULUS10206.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Project 8 | [`ULUS10197`](ULUS10197.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
