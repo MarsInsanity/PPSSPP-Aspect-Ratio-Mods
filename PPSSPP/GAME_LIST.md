@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **298**
+Total games: **299**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -149,6 +149,7 @@ Total games: **298**
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gurumin: A Monstrous Adventure | [`ULUS10228`](ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hammerin' Hero | [`ULUS10392`](ULUS10392.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hannah Montana: Rock Out the Show | [`ULUS10431`](ULUS10431.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hannspree Ten Kate Honda: SBK Superbike World Championship | [`ULUS10300`](ULUS10300.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hard Rock Casino | [`ULUS10181`](ULUS10181.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Harry Potter and the Half-Blood Prince | [`ULUS10381`](ULUS10381.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
