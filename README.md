@@ -388,7 +388,7 @@ Total games: **467**
 | Rush | [`ULUS10174`](PPSSPP/ULUS10174.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SBK: Superbike World Championship | [`ULUS10395`](PPSSPP/ULUS10395.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Scarface: Money. Power. Respect. | [`ULUS10148`](PPSSPP/ULUS10148.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sega Rally Revo | [`ULUS10311`](PPSSPP/ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shadow of Destiny | [`ULUS10459`](PPSSPP/ULUS10459.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
