@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **352**
+Total games: **353**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -382,6 +382,7 @@ Total games: **352**
 | White Knight Chronicles Origins | [`UCES01511`](PPSSPP/UCES01511.ini) | — | ✅ | ✅ | — |  |  |
 | WipEout Pulse | [`UCUS98712`](PPSSPP/UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pure | [`UCUS98612`](PPSSPP/UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| World Championship Poker 2 featuring Howard Lederer | [`ULUS10060`](PPSSPP/ULUS10060.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Series of Poker | [`ULUS10047`](PPSSPP/ULUS10047.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer | [`UCUS98613`](PPSSPP/UCUS98613.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer 06 | [`UCUS98631`](PPSSPP/UCUS98631.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
