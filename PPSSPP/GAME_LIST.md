@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **462**
+Total games: **463**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -334,6 +334,7 @@ Total games: **462**
 | Puzzle Scape | [`ULUS10190`](ULUS10190.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | R-Type Command | [`ULUS10343`](ULUS10343.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Race Driver 2006 | [`ULUS10096`](ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ragnarok Tactics | [`ULUS10594`](ULUS10594.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Rapala Pro Bass Fishing | [`ULUS10532`](ULUS10532.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Reel Fishing: The Great Outdoors | [`ULUS10166`](ULUS10166.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

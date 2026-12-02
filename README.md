@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **462**
+Total games: **463**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -371,6 +371,7 @@ Total games: **462**
 | Puzzle Scape | [`ULUS10190`](PPSSPP/ULUS10190.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | R-Type Command | [`ULUS10343`](PPSSPP/ULUS10343.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Race Driver 2006 | [`ULUS10096`](PPSSPP/ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Ragnarok Tactics | [`ULUS10594`](PPSSPP/ULUS10594.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Rapala Pro Bass Fishing | [`ULUS10532`](PPSSPP/ULUS10532.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Reel Fishing: The Great Outdoors | [`ULUS10166`](PPSSPP/ULUS10166.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
