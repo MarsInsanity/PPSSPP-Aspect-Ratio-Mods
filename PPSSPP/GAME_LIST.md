@@ -140,7 +140,7 @@ Total games: **312**
 | God Eater Burst [JP] | [`NPJH50352`](NPJH50352.ini) | — | ✅ | ✅ | — |  |  |
 | God of War: Chains of Olympus | [`UCUS98653`](UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | God of War: Ghost of Sparta | [`UCUS98737`](UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| GODS Eater Burst | [`ULUS10563`](ULUS10563.ini) | — | ✅ | ✅ | — |  |  |
+| GODS Eater Burst | [`ULUS10563`](ULUS10563.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Gran Turismo | [`UCUS98632`](UCUS98632.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Grand Theft Auto: Chinatown Wars | [`ULUS10490`](ULUS10490.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Grand Theft Auto: Liberty City Stories | [`ULUS10041`](ULUS10041.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
