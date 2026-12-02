@@ -313,7 +313,7 @@ Total games: **312**
 | Sonic Rivals 2 | [`ULUS10323`](PPSSPP/ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Soulcalibur: Broken Destiny | [`ULUS10457`](PPSSPP/ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](PPSSPP/ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
-| Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | — | ✅ | ✅ | — |  |  |
+| Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Street Supremacy | [`ULUS10069`](PPSSPP/ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Tales of The World Radiany Mythology | [`ULUS10271`](PPSSPP/ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
