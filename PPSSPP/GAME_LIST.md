@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **423**
+Total games: **424**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -415,6 +415,7 @@ Total games: **423**
 | World Tour Soccer 06 | [`UCUS98631`](UCUS98631.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | World Tour Soccer: Winning Eleven 9 | [`ULUS10056`](ULUS10056.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Worms: Open Warfare | [`ULUS10065`](ULUS10065.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Worms: Open Warfare 2 | [`ULUS10260`](ULUS10260.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WRC | [`ULUS10093`](ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
 | WTF: Work Time Fun | [`ULUS10172`](ULUS10172.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2006 | [`ULUS10050`](ULUS10050.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
