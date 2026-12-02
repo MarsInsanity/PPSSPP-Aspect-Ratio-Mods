@@ -329,7 +329,7 @@ Total games: **411**
 | Payout: Poker & Casino | [`ULUS10118`](PPSSPP/ULUS10118.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](PPSSPP/ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](PPSSPP/ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](PPSSPP/NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
 | Phantom Brave: The Hermuda Triangle | [`ULUS10572`](PPSSPP/ULUS10572.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
