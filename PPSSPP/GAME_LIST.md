@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **413**
+Total games: **414**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -286,6 +286,7 @@ Total games: **413**
 | Nickelodeon Avatar: The Last Airbender | [`ULUS10165`](ULUS10165.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
+| Open Season | [`ULUS10152`](ULUS10152.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pac-Man World 3 | [`ULUS10055`](ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pac-Man World Rally | [`ULUS10149`](ULUS10149.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

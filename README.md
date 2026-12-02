@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **413**
+Total games: **414**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -323,6 +323,7 @@ Total games: **413**
 | Nickelodeon Avatar: The Last Airbender | [`ULUS10165`](PPSSPP/ULUS10165.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](PPSSPP/ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
+| Open Season | [`ULUS10152`](PPSSPP/ULUS10152.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](PPSSPP/ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pac-Man World 3 | [`ULUS10055`](PPSSPP/ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pac-Man World Rally | [`ULUS10149`](PPSSPP/ULUS10149.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
