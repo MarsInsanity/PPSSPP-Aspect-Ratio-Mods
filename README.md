@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **321**
+Total games: **322**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -321,6 +321,7 @@ Total games: **321**
 | Sega Rally Revo | [`ULUS10311`](PPSSPP/ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
+| SOCOM: U.S. Navy SEALs - Fireteam Bravo | [`UCUS98615`](PPSSPP/UCUS98615.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sonic Rivals | [`ULUS10195`](PPSSPP/ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sonic Rivals 2 | [`ULUS10323`](PPSSPP/ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Soulcalibur: Broken Destiny | [`ULUS10457`](PPSSPP/ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
