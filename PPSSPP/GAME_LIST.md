@@ -264,7 +264,7 @@ Total games: **312**
 | Phantasy Star Portable | [`ULUS10410`](ULUS10410.ini) | — | ✅ | ✅ | — |  |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](ULUS10529.ini) | — | ✅ | ✅ | — |  |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
-| Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](NPUG98775.ini) | — | ✅ | ✅ | — |  |  |
+| Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
