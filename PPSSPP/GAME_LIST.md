@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **428**
+Total games: **429**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -392,6 +392,7 @@ Total games: **428**
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Transformers: Revenge of the Fallen | [`ULUS10433`](ULUS10433.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Transformers: The Game | [`ULUS10274`](ULUS10274.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Traxxpad: Portable Studio | [`ULUS10272`](ULUS10272.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Twisted Metal: Head-On | [`UCUS98601`](UCUS98601.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | UEFA Champions League 2006-2007 | [`ULUS10221`](ULUS10221.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

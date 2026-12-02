@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **428**
+Total games: **429**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -429,6 +429,7 @@ Total games: **428**
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](PPSSPP/ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Transformers: Revenge of the Fallen | [`ULUS10433`](PPSSPP/ULUS10433.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Transformers: The Game | [`ULUS10274`](PPSSPP/ULUS10274.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Traxxpad: Portable Studio | [`ULUS10272`](PPSSPP/ULUS10272.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Twisted Metal: Head-On | [`UCUS98601`](PPSSPP/UCUS98601.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | UEFA Champions League 2006-2007 | [`ULUS10221`](PPSSPP/ULUS10221.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
