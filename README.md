@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **388**
+Total games: **389**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -408,6 +408,7 @@ Total games: **388**
 | Viewtiful Joe: Red Hot Rumble | [`ULUS10087`](PPSSPP/ULUS10087.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis 3 | [`ULUS10246`](PPSSPP/ULUS10246.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis: World Tour | [`ULUS10037`](PPSSPP/ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Warriors of the Lost Empire | [`ULUS10309`](PPSSPP/ULUS10309.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | White Knight Chronicles Origins | [`UCES01511`](PPSSPP/UCES01511.ini) | — | ✅ | ✅ | — |  |  |
 | Winning Eleven: Pro Evolution Soccer 2007 | [`ULUS10169`](PPSSPP/ULUS10169.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Winx Club: Join the Club | [`ULUS10212`](PPSSPP/ULUS10212.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
