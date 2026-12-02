@@ -382,7 +382,7 @@ Total games: **411**
 | Twisted Metal: Head-On | [`UCUS98601`](UCUS98601.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | UEFA Champions League 2006-2007 | [`ULUS10221`](ULUS10221.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Undead Knights | [`ULUS10453`](ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Undead Knights | [`ULUS10453`](ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Untold Legends: Brotherhood of the Blade | [`ULUS10003`](ULUS10003.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Untold Legends: The Warrior's Code | [`ULUS10086`](ULUS10086.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Valhalla Knights | [`ULUS10230`](ULUS10230.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
