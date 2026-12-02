@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **437**
+Total games: **438**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -312,6 +312,7 @@ Total games: **437**
 | NBA Live 07 | [`ULUS10113`](PPSSPP/ULUS10113.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 08 | [`ULUS10294`](PPSSPP/ULUS10294.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Street Showdown | [`ULUS10010`](PPSSPP/ULUS10010.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NCAA Football 09 | [`ULUS10355`](PPSSPP/ULUS10355.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed Shift | [`ULUS10462`](PPSSPP/ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Carbon - Own the City | [`ULUS10114`](PPSSPP/ULUS10114.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Most Wanted - 5-1-0 | [`ULUS10036`](PPSSPP/ULUS10036.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
