@@ -414,6 +414,6 @@ Total games: **411**
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Xiaolin Showdown | [`ULUS10164`](ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Ys The Ark of Napishtim | [`ULUS10051`](ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Ys The Ark of Napishtim | [`ULUS10051`](ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys: The Oath in Felgana | [`ULUS10558`](ULUS10558.ini) | — | ✅ | ✅ | — |  |  |
 <!-- games:end -->
