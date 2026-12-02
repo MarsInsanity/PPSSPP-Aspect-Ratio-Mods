@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **411**
+Total games: **412**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -357,6 +357,7 @@ Total games: **411**
 | Ridge Racer | [`ULUS10001`](PPSSPP/ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer 2 | [`UCES00422`](PPSSPP/UCES00422.ini) | — | ✅ | ✅ | — |  |  |
 | Rocky Balboa | [`ULUS10233`](PPSSPP/ULUS10233.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Scarface: Money. Power. Respect. | [`ULUS10148`](PPSSPP/ULUS10148.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Sega Rally Revo | [`ULUS10311`](PPSSPP/ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
