@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **347**
+Total games: **348**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -348,6 +348,7 @@ Total games: **347**
 | World Tour Soccer | [`UCUS98613`](UCUS98613.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer 06 | [`UCUS98631`](UCUS98631.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | WRC | [`ULUS10093`](ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
+| WWE SmackDown vs. Raw 2006 | [`ULUS10050`](ULUS10050.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ys The Ark of Napishtim | [`ULUS10051`](ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
