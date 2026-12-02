@@ -349,7 +349,7 @@ Total games: **411**
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
 | Tekken 6 | [`ULUS10466`](ULUS10466.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tekken: Dark Resurrection | [`ULUS10139`](ULUS10139.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Tenchu: Shadow Assassins | [`ULUS10419`](ULUS10419.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Tenchu: Shadow Assassins | [`ULUS10419`](ULUS10419.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Test Drive Unlimited | [`ULUS10249`](ULUS10249.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The 3rd Birthday | [`ULUS10567`](ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs | [`ULUS10284`](ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
