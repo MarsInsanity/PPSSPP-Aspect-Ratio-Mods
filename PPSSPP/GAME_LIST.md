@@ -306,7 +306,7 @@ Total games: **312**
 | The Sims 2: Pets | [`ULUS10130`](ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Undead Knights | [`ULUS10453`](ULUS10453.ini) | — | ✅ | ✅ | — |  |  |
+| Undead Knights | [`ULUS10453`](ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Virtua Tennis 3 | [`ULUS10246`](ULUS10246.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis: World Tour | [`ULUS10037`](ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | White Knight Chronicles Origins | [`UCES01511`](UCES01511.ini) | — | ✅ | ✅ | — |  |  |
