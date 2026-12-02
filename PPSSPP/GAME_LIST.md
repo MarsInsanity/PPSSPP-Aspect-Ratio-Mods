@@ -259,7 +259,7 @@ Total games: **477**
 | Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
 | Namco Museum Battle Collection | [`ULUS10035`](ULUS10035.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Napoleon Dynamite: The Game | [`ULUS10305`](ULUS10305.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto Shippuden: Legends - Akatsuki Rising | [`ULUS10447`](ULUS10447.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto Shippuden: Ultimate Ninja Heroes 3 | [`ULUS10518`](ULUS10518.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
