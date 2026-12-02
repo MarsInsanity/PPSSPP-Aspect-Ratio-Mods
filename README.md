@@ -321,7 +321,7 @@ Total games: **312**
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](PPSSPP/NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
 | Tekken 6 | [`ULUS10466`](PPSSPP/ULUS10466.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tekken: Dark Resurrection | [`ULUS10139`](PPSSPP/ULUS10139.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Tenchu: Shadow Assassins | [`ULUS10419`](PPSSPP/ULUS10419.ini) | — | ✅ | ✅ | — |  |  |
+| Tenchu: Shadow Assassins | [`ULUS10419`](PPSSPP/ULUS10419.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | The 3rd Birthday | [`ULUS10567`](PPSSPP/ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs | [`ULUS10284`](PPSSPP/ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs 2 | [`ULUS10448`](PPSSPP/ULUS10448.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
