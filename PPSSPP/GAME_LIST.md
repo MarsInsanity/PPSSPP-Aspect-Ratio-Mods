@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **468**
+Total games: **469**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -278,6 +278,7 @@ Total games: **468**
 | NBA Live 06 | [`ULUS10030`](ULUS10030.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 07 | [`ULUS10113`](ULUS10113.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 08 | [`ULUS10294`](ULUS10294.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NBA Live 09 | [`ULUS10370`](ULUS10370.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Street Showdown | [`ULUS10010`](ULUS10010.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NCAA Football 09 | [`ULUS10355`](ULUS10355.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NCAA Football 10 | [`ULUS10440`](ULUS10440.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
