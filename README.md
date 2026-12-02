@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **316**
+Total games: **317**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -240,6 +240,7 @@ Total games: **316**
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](PPSSPP/ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 07 | [`ULUS10117`](PPSSPP/ULUS10117.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 08 | [`ULUS10275`](PPSSPP/ULUS10275.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Madden NFL 09 | [`ULUS10352`](PPSSPP/ULUS10352.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 10 | [`ULUS10441`](PPSSPP/ULUS10441.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 11 | [`ULUS10541`](PPSSPP/ULUS10541.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](PPSSPP/ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
