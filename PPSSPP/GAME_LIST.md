@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **306**
+Total games: **307**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -294,6 +294,7 @@ Total games: **306**
 | The Golden Compass | [`ULUS10315`](ULUS10315.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Hustle: Detroit Streets | [`ULUS10048`](ULUS10048.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | The Legend of Heroes III: Song of the Ocean | [`ULUS10144`](ULUS10144.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Legend of Heroes: Trails in the Sky | [`ULUS10540`](ULUS10540.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Aragorn's Quest | [`ULUS10475`](ULUS10475.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Tactics | [`ULUS10038`](ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Simpsons Game | [`ULUS10295`](ULUS10295.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
