@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **401**
+Total games: **402**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -371,6 +371,7 @@ Total games: **401**
 | Tony Hawk's Project 8 | [`ULUS10197`](ULUS10197.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
+| Twisted Metal: Head-On | [`UCUS98601`](UCUS98601.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | UEFA Champions League 2006-2007 | [`ULUS10221`](ULUS10221.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Undead Knights | [`ULUS10453`](ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
