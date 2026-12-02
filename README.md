@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **404**
+Total games: **405**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -334,6 +334,7 @@ Total games: **404**
 | Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pinball Hall of Fame: The Gottlieb Collection | [`ULUS10052`](PPSSPP/ULUS10052.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pocket Racers | [`ULUS10163`](PPSSPP/ULUS10163.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Power Stone Collection | [`ULUS10171`](PPSSPP/ULUS10171.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](PPSSPP/ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: The Forgotten Sands | [`ULUS10480`](PPSSPP/ULUS10480.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

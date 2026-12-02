@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **404**
+Total games: **405**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -297,6 +297,7 @@ Total games: **404**
 | Pimp My Ride | [`ULUS10256`](ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pinball Hall of Fame: The Gottlieb Collection | [`ULUS10052`](ULUS10052.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pocket Racers | [`ULUS10163`](ULUS10163.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Power Stone Collection | [`ULUS10171`](ULUS10171.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: The Forgotten Sands | [`ULUS10480`](ULUS10480.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
