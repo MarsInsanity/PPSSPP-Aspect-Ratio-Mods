@@ -331,7 +331,7 @@ Total games: **411**
 | Sonic Rivals | [`ULUS10195`](ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sonic Rivals 2 | [`ULUS10323`](ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Soulcalibur: Broken Destiny | [`ULUS10457`](ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
+| Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | SSX on Tour | [`ULUS10042`](ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars Battlefront: Elite Squadron | [`ULUS10390`](ULUS10390.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
