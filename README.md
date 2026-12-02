@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **467**
+Total games: **468**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -394,6 +394,7 @@ Total games: **467**
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
 | Sid Meier's Pirates! | [`ULUS10224`](PPSSPP/ULUS10224.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Silent Hill Origins | [`ULUS10285`](PPSSPP/ULUS10285.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Smart Bomb | [`ULUS10016`](PPSSPP/ULUS10016.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Smash Court Tennis 3 | [`ULUS10269`](PPSSPP/ULUS10269.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Snoopy vs. the Red Baron | [`ULUS10189`](PPSSPP/ULUS10189.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
