@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **394**
+Total games: **395**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -291,6 +291,7 @@ Total games: **394**
 | Phantasy Star Portable | [`ULUS10410`](ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
+| Phantom Brave: The Hermuda Triangle | [`ULUS10572`](ULUS10572.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pinball Hall of Fame: The Gottlieb Collection | [`ULUS10052`](ULUS10052.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
