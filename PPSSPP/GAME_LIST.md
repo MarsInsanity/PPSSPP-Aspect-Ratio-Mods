@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **377**
+Total games: **378**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -350,6 +350,7 @@ Total games: **377**
 | The Simpsons Game | [`ULUS10295`](ULUS10295.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Sims 2 | [`ULUS10031`](ULUS10031.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Sims 2: Pets | [`ULUS10130`](ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Thrillville | [`ULUS10191`](ULUS10191.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour | [`ULUS10009`](ULUS10009.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 06 | [`ULUS10028`](ULUS10028.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 07 | [`ULUS10115`](ULUS10115.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
