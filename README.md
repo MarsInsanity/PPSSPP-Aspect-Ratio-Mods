@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **366**
+Total games: **367**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -396,6 +396,7 @@ Total games: **366**
 | World Championship Poker 2 featuring Howard Lederer | [`ULUS10060`](PPSSPP/ULUS10060.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Poker Tour | [`ULUS10079`](PPSSPP/ULUS10079.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | World Series of Poker | [`ULUS10047`](PPSSPP/ULUS10047.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| World Series of Poker: Tournament of Champions - 2007 Edition | [`ULUS10162`](PPSSPP/ULUS10162.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer | [`UCUS98613`](PPSSPP/UCUS98613.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer 06 | [`UCUS98631`](PPSSPP/UCUS98631.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | World Tour Soccer: Winning Eleven 9 | [`ULUS10056`](PPSSPP/ULUS10056.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
