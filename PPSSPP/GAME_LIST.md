@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **289**
+Total games: **290**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -117,6 +117,7 @@ Total games: **289**
 | FIFA Soccer 10 | [`ULUS10464`](ULUS10464.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 11 | [`ULUS10550`](ULUS10550.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Soccer 12 | [`ULUS10583`](ULUS10583.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| FIFA Soccer 13 | [`ULUS10595`](ULUS10595.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Street 2 | [`ULUS10067`](ULUS10067.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fight Night Round 3 | [`ULUS10066`](ULUS10066.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Final Fantasy Type-0 | [`NPJH50443`](NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
