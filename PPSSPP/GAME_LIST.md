@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **348**
+Total games: **349**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -284,6 +284,7 @@ Total games: **348**
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Pinball Hall of Fame: The Gottlieb Collection | [`ULUS10052`](ULUS10052.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | PSP System Kiosk Disc 1 | [`UCUS98642`](UCUS98642.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
