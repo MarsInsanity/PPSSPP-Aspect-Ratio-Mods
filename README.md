@@ -221,7 +221,7 @@ Total games: **290**
 | Marvel Super Hero Squad | [`ULUS10485`](PPSSPP/ULUS10485.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Trading Card Game | [`ULUS10196`](PPSSPP/ULUS10196.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Ultimate Alliance | [`ULUS10167`](PPSSPP/ULUS10167.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | — | ✅ | ✅ | — |  |  |
+| Marvel Ultimate Alliance 2 | [`ULUS10421`](PPSSPP/ULUS10421.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Me & My Katamari | [`ULUS10094`](PPSSPP/ULUS10094.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Medal of Honor: Heroes | [`ULUS10141`](PPSSPP/ULUS10141.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Medal of Honor: Heroes 2 | [`ULUS10310`](PPSSPP/ULUS10310.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
