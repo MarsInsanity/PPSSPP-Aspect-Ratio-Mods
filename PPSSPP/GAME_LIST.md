@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **439**
+Total games: **440**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -296,6 +296,7 @@ Total games: **439**
 | Pac-Man World Rally | [`ULUS10149`](ULUS10149.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PaRappa the Rapper | [`UCUS98702`](UCUS98702.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Payout: Poker & Casino | [`ULUS10118`](ULUS10118.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| PDC World Championship Darts | [`ULUS10386`](ULUS10386.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2008: Pro Evolution Soccer | [`ULUS10320`](ULUS10320.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
