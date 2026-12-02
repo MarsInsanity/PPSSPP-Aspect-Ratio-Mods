@@ -276,7 +276,7 @@ Total games: **381**
 | MLB 06: The Show | [`UCUS98624`](PPSSPP/UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 07: The Show | [`UCUS98667`](PPSSPP/UCUS98667.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 08: The Show | [`UCUS98696`](PPSSPP/UCUS98696.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| MLB 09: The Show | [`UCUS98730`](PPSSPP/UCUS98730.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| MLB 09: The Show | [`UCUS98730`](PPSSPP/UCUS98730.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | PPSSPP can freeze this game after a few minutes whenever cheats are enabled, even with no code ticked |
 | MLB 10: The Show | [`UCUS98742`](PPSSPP/UCUS98742.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 11: The Show | [`UCUS98758`](PPSSPP/UCUS98758.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ModNation Racers | [`UCUS98741`](PPSSPP/UCUS98741.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
