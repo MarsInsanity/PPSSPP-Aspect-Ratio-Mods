@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **471**
+Total games: **472**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -384,6 +384,7 @@ Total games: **471**
 | Steambot Chronicles: Battle Tournament | [`ULUS10470`](ULUS10470.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Steel Horizon | [`ULUS10215`](ULUS10215.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Street Supremacy | [`ULUS10069`](ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Summon Night 5 | [`ULUS10656`](ULUS10656.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Super Monkey Ball Adventure | [`ULUS10132`](ULUS10132.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Surf's Up | [`ULUS10262`](ULUS10262.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
