@@ -359,6 +359,9 @@
  "ULUS10100": {
   "status": "ok"
  },
+ "ULUS10105": {
+  "status": "ok"
+ },
  "ULUS10106": {
   "note": "Menus are drawn in 3D, so their outer edges are cropped",
   "status": "partial"
