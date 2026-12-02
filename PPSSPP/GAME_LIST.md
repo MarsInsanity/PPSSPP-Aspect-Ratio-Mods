@@ -276,7 +276,7 @@ Total games: **312**
 | Ridge Racer 2 | [`UCES00422`](UCES00422.ini) | — | ✅ | ✅ | — |  |  |
 | Secret Agent Clank | [`UCUS98697`](UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Sega Rally Revo | [`ULUS10311`](ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](ULUS10432.ini) | — | ✅ | ✅ | — |  |  |
+| Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
 | Sonic Rivals | [`ULUS10195`](ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sonic Rivals 2 | [`ULUS10323`](ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
