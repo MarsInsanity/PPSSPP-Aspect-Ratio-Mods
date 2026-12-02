@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **308**
+Total games: **309**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -179,6 +179,7 @@ Total games: **308**
 | Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gurumin: A Monstrous Adventure | [`ULUS10228`](PPSSPP/ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hakuoki: Warriors of the Shinsengumi | [`ULUS10651`](PPSSPP/ULUS10651.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hammerin' Hero | [`ULUS10392`](PPSSPP/ULUS10392.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hannah Montana: Rock Out the Show | [`ULUS10431`](PPSSPP/ULUS10431.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hannspree Ten Kate Honda: SBK Superbike World Championship | [`ULUS10300`](PPSSPP/ULUS10300.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
