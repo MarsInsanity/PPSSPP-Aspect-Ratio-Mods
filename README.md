@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **393**
+Total games: **394**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -365,6 +365,7 @@ Total games: **393**
 | Star Wars: Lethal Alliance | [`ULUS10188`](PPSSPP/ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Stealth + WipEout Pure | [`ULUS10058`](PPSSPP/ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Steambot Chronicles: Battle Tournament | [`ULUS10470`](PPSSPP/ULUS10470.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Street Supremacy | [`ULUS10069`](PPSSPP/ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Super Monkey Ball Adventure | [`ULUS10132`](PPSSPP/ULUS10132.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](PPSSPP/UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

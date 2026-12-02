@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **393**
+Total games: **394**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -328,6 +328,7 @@ Total games: **393**
 | Star Wars: Lethal Alliance | [`ULUS10188`](ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Stealth + WipEout Pure | [`ULUS10058`](ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Steambot Chronicles: Battle Tournament | [`ULUS10470`](ULUS10470.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Street Supremacy | [`ULUS10069`](ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Super Monkey Ball Adventure | [`ULUS10132`](ULUS10132.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
