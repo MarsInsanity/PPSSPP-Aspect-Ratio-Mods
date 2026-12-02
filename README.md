@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **375**
+Total games: **376**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -410,6 +410,7 @@ Total games: **375**
 | Worms: Open Warfare | [`ULUS10065`](PPSSPP/ULUS10065.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WRC | [`ULUS10093`](PPSSPP/ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
 | WWE SmackDown vs. Raw 2006 | [`ULUS10050`](PPSSPP/ULUS10050.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
+| WWE SmackDown vs. Raw 2007 | [`ULUS10199`](PPSSPP/ULUS10199.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](PPSSPP/ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Xiaolin Showdown | [`ULUS10164`](PPSSPP/ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys Seven | [`ULUS10551`](PPSSPP/ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
