@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **433**
+Total games: **434**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -379,6 +379,7 @@ Total games: **433**
 | Sonic Rivals | [`ULUS10195`](PPSSPP/ULUS10195.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sonic Rivals 2 | [`ULUS10323`](PPSSPP/ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Soulcalibur: Broken Destiny | [`ULUS10457`](PPSSPP/ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Spider-Man 3 | [`ULUS10317`](PPSSPP/ULUS10317.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](PPSSPP/ULUS10015.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SSX on Tour | [`ULUS10042`](PPSSPP/ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
