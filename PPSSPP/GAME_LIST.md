@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **326**
+Total games: **327**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -260,6 +260,7 @@ Total games: **326**
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Nayuta no Kiseki | [`ULJM06113`](ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
+| NBA 06 | [`UCUS98626`](UCUS98626.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed Shift | [`ULUS10462`](ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Carbon - Own the City | [`ULUS10114`](ULUS10114.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Most Wanted - 5-1-0 | [`ULUS10036`](ULUS10036.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
