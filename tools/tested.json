@@ -532,6 +532,10 @@
  "ULUS10177": {
   "status": "ok"
  },
+ "ULUS10179": {
+  "note": "Restart the game after switching ratio",
+  "status": "ok"
+ },
  "ULUS10180": {
   "status": "ok"
  },
