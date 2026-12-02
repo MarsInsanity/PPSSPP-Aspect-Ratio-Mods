@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **415**
+Total games: **416**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -322,6 +322,7 @@ Total games: **415**
 | Ridge Racer | [`ULUS10001`](ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer 2 | [`UCES00422`](UCES00422.ini) | — | ✅ | ✅ | — |  |  |
 | Rocky Balboa | [`ULUS10233`](ULUS10233.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Rush | [`ULUS10174`](ULUS10174.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Scarface: Money. Power. Respect. | [`ULUS10148`](ULUS10148.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Secret Agent Clank | [`UCUS98697`](UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Sega Rally Revo | [`ULUS10311`](ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
