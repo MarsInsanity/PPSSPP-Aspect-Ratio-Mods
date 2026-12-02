@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **389**
+Total games: **390**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -405,6 +405,7 @@ Total games: **389**
 | Undead Knights | [`ULUS10453`](PPSSPP/ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Untold Legends: The Warrior's Code | [`ULUS10086`](PPSSPP/ULUS10086.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Valhalla Knights | [`ULUS10230`](PPSSPP/ULUS10230.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Valhalla Knights 2 | [`ULUS10366`](PPSSPP/ULUS10366.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Viewtiful Joe: Red Hot Rumble | [`ULUS10087`](PPSSPP/ULUS10087.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis 3 | [`ULUS10246`](PPSSPP/ULUS10246.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis: World Tour | [`ULUS10037`](PPSSPP/ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
