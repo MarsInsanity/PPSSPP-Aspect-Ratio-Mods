@@ -257,7 +257,7 @@ Total games: **320**
 | Medal of Honor: Heroes | [`ULUS10141`](PPSSPP/ULUS10141.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Medal of Honor: Heroes 2 | [`ULUS10310`](PPSSPP/ULUS10310.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MediEvil Resurrection | [`UCUS98620`](PPSSPP/UCUS98620.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Mega Man: Maverick Hunter X | [`ULUS10068`](PPSSPP/ULUS10068.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
+| Mega Man: Maverick Hunter X | [`ULUS10068`](PPSSPP/ULUS10068.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mega Man: Powered Up | [`ULUS10091`](PPSSPP/ULUS10091.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Mercury Meltdown | [`ULUS10133`](PPSSPP/ULUS10133.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Ac!d | [`ULUS10006`](PPSSPP/ULUS10006.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
