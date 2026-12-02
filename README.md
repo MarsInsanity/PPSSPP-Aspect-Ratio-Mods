@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **296**
+Total games: **297**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -181,6 +181,7 @@ Total games: **296**
 | Gurumin: A Monstrous Adventure | [`ULUS10228`](PPSSPP/ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hannspree Ten Kate Honda: SBK Superbike World Championship | [`ULUS10300`](PPSSPP/ULUS10300.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hard Rock Casino | [`ULUS10181`](PPSSPP/ULUS10181.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Harry Potter and the Half-Blood Prince | [`ULUS10381`](PPSSPP/ULUS10381.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Harry Potter and the Order of the Phoenix | [`ULUS10261`](PPSSPP/ULUS10261.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Heatseeker | [`ULUS10259`](PPSSPP/ULUS10259.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
