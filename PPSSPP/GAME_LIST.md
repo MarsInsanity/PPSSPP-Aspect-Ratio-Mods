@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **474**
+Total games: **475**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -371,6 +371,7 @@ Total games: **474**
 | Sonic Rivals 2 | [`ULUS10323`](ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Soulcalibur: Broken Destiny | [`ULUS10457`](ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Space Invaders Extreme | [`ULUS10346`](ULUS10346.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Spectral Souls: Resurrection of the Ethereal Empires | [`ULUS10076`](ULUS10076.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spider-Man 3 | [`ULUS10317`](ULUS10317.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spider-Man: Web of Shadows - Amazing Allies Edition | [`ULUS10389`](ULUS10389.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
