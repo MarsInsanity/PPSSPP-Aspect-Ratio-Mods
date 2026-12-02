@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **332**
+Total games: **333**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -316,6 +316,7 @@ Total games: **332**
 | Prince of Persia Revelations | [`ULUS10063`](PPSSPP/ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | PSP System Kiosk Disc 1 | [`UCUS98642`](PPSSPP/UCUS98642.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| PSP System Kiosk Disc 3: Yellow | [`UCUS98664`](PPSSPP/UCUS98664.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pursuit Force | [`UCUS98640`](PPSSPP/UCUS98640.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pursuit Force: Extreme Justice | [`UCUS98703`](PPSSPP/UCUS98703.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
