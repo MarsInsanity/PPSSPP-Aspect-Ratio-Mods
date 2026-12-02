@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **323**
+Total games: **324**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -323,6 +323,7 @@ Total games: **323**
 | White Knight Chronicles Origins | [`UCES01511`](UCES01511.ini) | — | ✅ | ✅ | — |  |  |
 | WipEout Pulse | [`UCUS98712`](UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pure | [`UCUS98612`](UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| World Tour Soccer | [`UCUS98613`](UCUS98613.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WRC | [`ULUS10093`](ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
