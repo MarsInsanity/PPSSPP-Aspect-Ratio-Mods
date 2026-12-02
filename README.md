@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **363**
+Total games: **364**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -354,6 +354,7 @@ Total games: **363**
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Stealth + WipEout Pure | [`ULUS10058`](PPSSPP/ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Street Supremacy | [`ULUS10069`](PPSSPP/ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Super Monkey Ball Adventure | [`ULUS10132`](PPSSPP/ULUS10132.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](PPSSPP/UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Logan's Shadow | [`UCUS98606`](PPSSPP/UCUS98606.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tales of The World Radiany Mythology | [`ULUS10271`](PPSSPP/ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
