@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **290**
+Total games: **291**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -79,6 +79,7 @@ Total games: **290**
 | DiRT 2 | [`ULUS10471`](ULUS10471.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disgaea: Afternoon of Darkness | [`ULUS10308`](ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Disney Pirates of the Caribbean: At World's End | [`ULUS10252`](ULUS10252.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney TRON: Evolution | [`ULUS10548`](ULUS10548.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars | [`ULUS10073`](ULUS10073.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars 2 | [`UCUS98766`](UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

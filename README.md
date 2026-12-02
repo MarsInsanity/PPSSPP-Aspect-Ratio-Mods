@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **290**
+Total games: **291**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -110,6 +110,7 @@ Total games: **290**
 | DiRT 2 | [`ULUS10471`](PPSSPP/ULUS10471.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](PPSSPP/ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disgaea: Afternoon of Darkness | [`ULUS10308`](PPSSPP/ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Disney Pirates of the Caribbean: At World's End | [`ULUS10252`](PPSSPP/ULUS10252.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney TRON: Evolution | [`ULUS10548`](PPSSPP/ULUS10548.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars | [`ULUS10073`](PPSSPP/ULUS10073.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disney-Pixar Cars 2 | [`UCUS98766`](PPSSPP/UCUS98766.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
