@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **459**
+Total games: **460**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -322,6 +322,7 @@ Total games: **459**
 | Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](ULUS10240.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia: The Forgotten Sands | [`ULUS10480`](ULUS10480.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Prinny 2: Dawn of Operation Panties, Dood! | [`ULUS10561`](ULUS10561.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prinny: Can I Really Be the Hero | [`ULUS10407`](ULUS10407.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ProStroke Golf: World Tour 2007 | [`ULUS10209`](ULUS10209.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PSP System Kiosk Disc 1 | [`UCUS98642`](UCUS98642.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
