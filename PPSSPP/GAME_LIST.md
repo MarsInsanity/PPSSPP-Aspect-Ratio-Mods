@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **382**
+Total games: **383**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -363,6 +363,7 @@ Total games: **382**
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Undead Knights | [`ULUS10453`](ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Untold Legends: The Warrior's Code | [`ULUS10086`](ULUS10086.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Valhalla Knights | [`ULUS10230`](ULUS10230.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Viewtiful Joe: Red Hot Rumble | [`ULUS10087`](ULUS10087.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis 3 | [`ULUS10246`](ULUS10246.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Virtua Tennis: World Tour | [`ULUS10037`](ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
