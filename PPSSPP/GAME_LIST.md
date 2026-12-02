@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **417**
+Total games: **418**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -313,6 +313,7 @@ Total games: **417**
 | PSP System Kiosk Disc 3: Yellow | [`UCUS98664`](UCUS98664.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pursuit Force | [`UCUS98640`](UCUS98640.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pursuit Force: Extreme Justice | [`UCUS98703`](UCUS98703.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Puzzle Scape | [`ULUS10190`](ULUS10190.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | R-Type Command | [`ULUS10343`](ULUS10343.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Race Driver 2006 | [`ULUS10096`](ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
