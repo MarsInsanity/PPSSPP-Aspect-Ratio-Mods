@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **320**
+Total games: **321**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -328,6 +328,7 @@ Total games: **320**
 | Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Street Supremacy | [`ULUS10069`](PPSSPP/ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Syphon Filter: Logan's Shadow | [`UCUS98606`](PPSSPP/UCUS98606.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tales of The World Radiany Mythology | [`ULUS10271`](PPSSPP/ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Tales of the World: Radiant Mythology 2 | [`ULJS00175`](PPSSPP/ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](PPSSPP/NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
