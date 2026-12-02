@@ -51,6 +51,10 @@
  "UCUS98627": {
   "status": "ok"
  },
+ "UCUS98631": {
+  "note": "Restart the game after switching ratio",
+  "status": "ok"
+ },
  "UCUS98632": {
   "status": "ok"
  },
