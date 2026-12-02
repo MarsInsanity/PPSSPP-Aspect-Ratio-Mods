@@ -268,7 +268,7 @@ Total games: **312**
 | Pimp My Ride | [`ULUS10256`](ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
-| Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | — | ✅ | ✅ | — |  |  |
+| Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](ULUS10127.ini) | — | ✅ | ✅ | — |  |  |
 | Resistance:Retribution | [`UCUS98668`](UCUS98668.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`UCES00002`](UCES00002.ini) | — | ✅ | ✅ | — |  |  |
