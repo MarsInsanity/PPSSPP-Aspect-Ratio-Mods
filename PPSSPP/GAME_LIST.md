@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **458**
+Total games: **459**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -463,4 +463,5 @@ Total games: **458**
 | Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ys The Ark of Napishtim | [`ULUS10051`](ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys: The Oath in Felgana | [`ULUS10558`](ULUS10558.ini) | — | ✅ | ✅ | — |  |  |
+| Z.H.P.: Unlosing Ranger vs. Darkdeath Evilman | [`ULUS10559`](ULUS10559.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 <!-- games:end -->
