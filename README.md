@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **397**
+Total games: **398**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -363,6 +363,7 @@ Total games: **397**
 | Spiderman 2 [USA] | [`ULUS10015`](PPSSPP/ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | SSX on Tour | [`ULUS10042`](PPSSPP/ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Star Wars Battlefront: Elite Squadron | [`ULUS10390`](PPSSPP/ULUS10390.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars Battlefront: Renegade Squadron | [`ULUS10292`](PPSSPP/ULUS10292.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: Lethal Alliance | [`ULUS10188`](PPSSPP/ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
