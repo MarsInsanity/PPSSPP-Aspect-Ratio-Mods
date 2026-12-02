@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **359**
+Total games: **360**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -340,6 +340,7 @@ Total games: **359**
 | The Sims 2: Pets | [`ULUS10130`](ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour | [`ULUS10009`](ULUS10009.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 06 | [`ULUS10028`](ULUS10028.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Tiger Woods PGA Tour 07 | [`ULUS10115`](ULUS10115.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Toukiden  Kiwami | [`NPJH50878`](NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
