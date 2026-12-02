@@ -797,6 +797,9 @@
  "ULUS10383": {
   "status": "ok"
  },
+ "ULUS10384": {
+  "status": "ok"
+ },
  "ULUS10385": {
   "note": "Pause menu is drawn in 3D, so its outer edges are cropped",
   "status": "partial"
