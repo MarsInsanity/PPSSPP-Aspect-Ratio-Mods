@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **473**
+Total games: **474**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -393,6 +393,7 @@ Total games: **473**
 | Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Sega Rally Revo | [`ULUS10311`](PPSSPP/ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shadow of Destiny | [`ULUS10459`](PPSSPP/ULUS10459.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Shaun White Snowboarding | [`ULUS10399`](PPSSPP/ULUS10399.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
 | Sid Meier's Pirates! | [`ULUS10224`](PPSSPP/ULUS10224.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
