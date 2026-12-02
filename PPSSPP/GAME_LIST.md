@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **421**
+Total games: **422**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -405,6 +405,7 @@ Total games: **421**
 | Winx Club: Join the Club | [`ULUS10212`](ULUS10212.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pulse | [`UCUS98712`](UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pure | [`UCUS98612`](UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| World Championship Cards | [`ULUS10226`](ULUS10226.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Championship Poker 2 featuring Howard Lederer | [`ULUS10060`](ULUS10060.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Poker Tour | [`ULUS10079`](ULUS10079.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | World Series of Poker | [`ULUS10047`](ULUS10047.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
