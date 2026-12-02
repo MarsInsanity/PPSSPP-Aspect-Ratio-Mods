@@ -293,7 +293,7 @@ Total games: **312**
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](PPSSPP/ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Phantasy Star Portable 2 | [`ULUS10529`](PPSSPP/ULUS10529.ini) | — | ✅ | ✅ | — |  |  |
+| Phantasy Star Portable 2 | [`ULUS10529`](PPSSPP/ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](PPSSPP/NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](PPSSPP/NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
