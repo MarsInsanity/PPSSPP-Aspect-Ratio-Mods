@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **361**
+Total games: **362**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -276,6 +276,7 @@ Total games: **361**
 | Need for Speed: Undercover | [`ULUS10376`](ULUS10376.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Underground Rivals | [`ULUS10007`](ULUS10007.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Neopets: Petpet Adventures - The Wand of Wishing | [`UCUS98622`](UCUS98622.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pac-Man World 3 | [`ULUS10055`](ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

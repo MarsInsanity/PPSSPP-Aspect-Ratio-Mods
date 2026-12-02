@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **361**
+Total games: **362**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -311,6 +311,7 @@ Total games: **361**
 | Need for Speed: Undercover | [`ULUS10376`](PPSSPP/ULUS10376.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Underground Rivals | [`ULUS10007`](PPSSPP/ULUS10007.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Neopets: Petpet Adventures - The Wand of Wishing | [`UCUS98622`](PPSSPP/UCUS98622.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](PPSSPP/ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](PPSSPP/ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pac-Man World 3 | [`ULUS10055`](PPSSPP/ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
