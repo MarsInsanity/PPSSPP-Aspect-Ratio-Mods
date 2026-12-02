@@ -650,6 +650,9 @@
   "note": "Only menus were reached in testing",
   "status": "partial"
  },
+ "ULUS10475": {
+  "status": "ok"
+ },
  "ULUS10479": {
   "status": "ok"
  },
