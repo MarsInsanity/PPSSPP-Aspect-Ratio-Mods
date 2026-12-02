@@ -340,7 +340,7 @@ Total games: **411**
 | Pocket Racers | [`ULUS10163`](PPSSPP/ULUS10163.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Power Stone Collection | [`ULUS10171`](PPSSPP/ULUS10171.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](PPSSPP/ULUS10063.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
+| Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia: The Forgotten Sands | [`ULUS10480`](PPSSPP/ULUS10480.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ProStroke Golf: World Tour 2007 | [`ULUS10209`](PPSSPP/ULUS10209.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PSP System Kiosk Disc 1 | [`UCUS98642`](PPSSPP/UCUS98642.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
