@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **325**
+Total games: **326**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -296,6 +296,7 @@ Total games: **325**
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Street Supremacy | [`ULUS10069`](ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Syphon Filter: Dark Mirror | [`UCUS98641`](UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Logan's Shadow | [`UCUS98606`](UCUS98606.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tales of The World Radiany Mythology | [`ULUS10271`](ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Tales of the World: Radiant Mythology 2 | [`ULJS00175`](ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
