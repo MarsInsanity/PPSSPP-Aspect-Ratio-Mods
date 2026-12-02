@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **319**
+Total games: **320**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -244,6 +244,7 @@ Total games: **319**
 | Madden NFL 10 | [`ULUS10441`](PPSSPP/ULUS10441.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 11 | [`ULUS10541`](PPSSPP/ULUS10541.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 12 | [`ULUS10581`](PPSSPP/ULUS10581.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Major League Baseball 2K12 | [`ULUS10591`](PPSSPP/ULUS10591.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](PPSSPP/ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K9 | [`ULUS10413`](PPSSPP/ULUS10413.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mana Khemia: Student Alliance | [`ULUS10408`](PPSSPP/ULUS10408.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
