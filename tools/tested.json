@@ -207,6 +207,9 @@
   "note": "Pause menu and HUD are drawn in 3D, so their outer edges are cropped",
   "status": "partial"
  },
+ "ULUS10028": {
+  "status": "ok"
+ },
  "ULUS10029": {
   "status": "ok"
  },
