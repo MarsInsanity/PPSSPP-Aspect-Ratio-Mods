@@ -369,7 +369,7 @@ Total games: **411**
 | Sonic Rivals 2 | [`ULUS10323`](PPSSPP/ULUS10323.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Soulcalibur: Broken Destiny | [`ULUS10457`](PPSSPP/ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](PPSSPP/ULUS10015.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SSX on Tour | [`ULUS10042`](PPSSPP/ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars Battlefront: Elite Squadron | [`ULUS10390`](PPSSPP/ULUS10390.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars Battlefront: Renegade Squadron | [`ULUS10292`](PPSSPP/ULUS10292.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
