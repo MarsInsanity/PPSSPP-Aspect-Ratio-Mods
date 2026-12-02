@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **466**
+Total games: **467**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -349,6 +349,7 @@ Total games: **466**
 | PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | PES 2014: Pro Evolution Soccer | [`ULUS10654`](PPSSPP/ULUS10654.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](PPSSPP/ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Petz: Dogz Family | [`ULUS10463`](PPSSPP/ULUS10463.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Petz: Hamsterz Bunch | [`ULUS10446`](PPSSPP/ULUS10446.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](PPSSPP/ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
