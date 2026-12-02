@@ -1192,6 +1192,9 @@
   "note": "Restart the game after switching ratio",
   "status": "ok"
  },
+ "ULUS10532": {
+  "status": "ok"
+ },
  "ULUS10533": {
   "note": "Menus are drawn in 3D, so their outer edges are cropped",
   "status": "partial"
