@@ -200,7 +200,7 @@ Total games: **290**
 | Mercury Meltdown | [`ULUS10133`](ULUS10133.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Ac!d | [`ULUS10006`](ULUS10006.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Solid Peace Walker | [`ULUS10509`](ULUS10509.ini) | — | ✅ | ✅ | — |  |  |
-| Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | — | ✅ | ✅ | — |  |  |
+| Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Solid: Digital Graphic Novel | [`ULUS10108`](ULUS10108.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Miami Vice: The Game | [`ULUS10109`](ULUS10109.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Michael Jackson: The Experience | [`ULUS10564`](ULUS10564.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
