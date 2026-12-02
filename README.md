@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **303**
+Total games: **304**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -196,6 +196,7 @@ Total games: **303**
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Innocent Life: A Futuristic Harvest Moon | [`ULUS10219`](PPSSPP/ULUS10219.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus and dialog windows are drawn in 3D, so their outer edges are cropped |
 | Iron Man | [`ULUS10347`](PPSSPP/ULUS10347.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Iron Man 2 | [`ULUS10497`](PPSSPP/ULUS10497.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jackass: The Game | [`ULUS10303`](PPSSPP/ULUS10303.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](PPSSPP/UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | James Cameron's Avatar: The Game | [`ULUS10451`](PPSSPP/ULUS10451.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
