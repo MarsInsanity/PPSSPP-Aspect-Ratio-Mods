@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **373**
+Total games: **374**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -322,6 +322,7 @@ Total games: **373**
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | SSX on Tour | [`ULUS10042`](ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Star Wars: Lethal Alliance | [`ULUS10188`](ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
 | Stealth + WipEout Pure | [`ULUS10058`](ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Street Supremacy | [`ULUS10069`](ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
