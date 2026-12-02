@@ -344,7 +344,7 @@ Total games: **411**
 | Super Monkey Ball Adventure | [`ULUS10132`](ULUS10132.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Logan's Shadow | [`UCUS98606`](UCUS98606.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Tales of The World Radiany Mythology | [`ULUS10271`](ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Tales of The World Radiany Mythology | [`ULUS10271`](ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tales of the World: Radiant Mythology 2 | [`ULJS00175`](ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
 | Tekken 6 | [`ULUS10466`](ULUS10466.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
