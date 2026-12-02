@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **410**
+Total games: **411**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -299,6 +299,7 @@ Total games: **410**
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pinball Hall of Fame: The Gottlieb Collection | [`ULUS10052`](ULUS10052.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Pocket Pool | [`ULUS10151`](ULUS10151.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pocket Racers | [`ULUS10163`](ULUS10163.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Power Stone Collection | [`ULUS10171`](ULUS10171.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
