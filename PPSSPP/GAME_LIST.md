@@ -235,7 +235,7 @@ Total games: **312**
 | MLB 10: The Show | [`UCUS98742`](UCUS98742.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 11: The Show | [`UCUS98758`](UCUS98758.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ModNation Racers | [`UCUS98741`](UCUS98741.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Monster Hunter Freedom (US) | [`ULUS10084`](ULUS10084.ini) | — | ✅ | ✅ | — |  |  |
+| Monster Hunter Freedom (US) | [`ULUS10084`](ULUS10084.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom 2 | [`ULUS10266`](ULUS10266.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom Unite | [`ULUS10391`](ULUS10391.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
