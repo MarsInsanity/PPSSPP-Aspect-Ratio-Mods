@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **300**
+Total games: **301**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -197,6 +197,7 @@ Total games: **300**
 | Iron Man | [`ULUS10347`](PPSSPP/ULUS10347.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jackass: The Game | [`ULUS10303`](PPSSPP/ULUS10303.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](PPSSPP/UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| James Cameron's Avatar: The Game | [`ULUS10451`](PPSSPP/ULUS10451.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jeanne d'Arc | [`UCUS98700`](PPSSPP/UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Juiced 2: Hot Import Nights | [`ULUS10312`](PPSSPP/ULUS10312.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Juiced: Eliminator | [`ULUS10090`](PPSSPP/ULUS10090.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
