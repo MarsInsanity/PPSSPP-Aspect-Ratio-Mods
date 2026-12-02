@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **464**
+Total games: **465**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -273,6 +273,7 @@ Total games: **464**
 | NBA 10: The Inside | [`UCUS98738`](UCUS98738.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 2K11 | [`ULUS10552`](ULUS10552.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 2K12 | [`ULUS10585`](ULUS10585.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NBA 2K13 | [`ULUS10598`](ULUS10598.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Ballers: Rebound | [`ULUS10078`](ULUS10078.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 06 | [`ULUS10030`](ULUS10030.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Live 07 | [`ULUS10113`](ULUS10113.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
