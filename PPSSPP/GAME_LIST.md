@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **315**
+Total games: **316**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -41,6 +41,7 @@ Total games: **315**
 | Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Brave Story: New Traveler | [`ULUS10279`](ULUS10279.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Brooktown High | [`ULUS10257`](ULUS10257.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brothers in Arms: D-Day | [`ULUS10193`](ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brunswick Pro Bowling | [`ULUS10283`](ULUS10283.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Plays with the device held vertically |
 | Bubble Bobble Evolution | [`ULUS10143`](ULUS10143.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
