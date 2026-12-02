@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **374**
+Total games: **375**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -313,6 +313,7 @@ Total games: **374**
 | Need for Speed: Underground Rivals | [`ULUS10007`](PPSSPP/ULUS10007.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Neopets: Petpet Adventures - The Wand of Wishing | [`UCUS98622`](PPSSPP/UCUS98622.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NFL Street 3 | [`ULUS10135`](PPSSPP/ULUS10135.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NHL 07 | [`ULUS10131`](PPSSPP/ULUS10131.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon Avatar: The Last Airbender | [`ULUS10165`](PPSSPP/ULUS10165.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](PPSSPP/ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
