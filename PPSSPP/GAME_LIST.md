@@ -468,7 +468,7 @@ Total games: **467**
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | X-Men Origins: Wolverine | [`ULUS10411`](ULUS10411.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Xiaolin Showdown | [`ULUS10164`](ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys The Ark of Napishtim | [`ULUS10051`](ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys: The Oath in Felgana | [`ULUS10558`](ULUS10558.ini) | — | ✅ | ✅ | — |  |  |
 | Z.H.P.: Unlosing Ranger vs. Darkdeath Evilman | [`ULUS10559`](ULUS10559.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
