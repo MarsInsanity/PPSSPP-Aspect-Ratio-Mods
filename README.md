@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **305**
+Total games: **306**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -187,6 +187,7 @@ Total games: **305**
 | Harry Potter and the Order of the Phoenix | [`ULUS10261`](PPSSPP/ULUS10261.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Heatseeker | [`ULUS10259`](PPSSPP/ULUS10259.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hellboy: The Science of Evil | [`ULUS10301`](PPSSPP/ULUS10301.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hexyz Force | [`ULUS10506`](PPSSPP/ULUS10506.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee | [`UCUS98614`](PPSSPP/UCUS98614.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Golf: Open Tee 2 | [`UCUS98693`](PPSSPP/UCUS98693.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hot Shots Tennis: Get a Grip | [`UCUS98701`](PPSSPP/UCUS98701.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
