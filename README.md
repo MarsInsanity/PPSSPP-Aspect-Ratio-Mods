@@ -305,7 +305,7 @@ Total games: **312**
 | Ridge Racer | [`UCES00002`](PPSSPP/UCES00002.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`ULUS10001`](PPSSPP/ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer 2 | [`UCES00422`](PPSSPP/UCES00422.ini) | — | ✅ | ✅ | — |  |  |
-| Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | — | ✅ | ✅ | — |  |  |
+| Secret Agent Clank | [`UCUS98697`](PPSSPP/UCUS98697.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Sega Rally Revo | [`ULUS10311`](PPSSPP/ULUS10311.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | — | ✅ | ✅ | — |  |  |
 | Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
