@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **284**
+Total games: **285**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -174,6 +174,7 @@ Total games: **284**
 | LittleBigPlanet | [`UCUS98744`](UCUS98744.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Lord of Apocalypse | [`NPJH50503`](NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
 | Lord of Arcana | [`ULUS10479`](ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Lunar: Silver Star Harmony | [`ULUS10482`](ULUS10482.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 07 | [`ULUS10117`](ULUS10117.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 08 | [`ULUS10275`](ULUS10275.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
