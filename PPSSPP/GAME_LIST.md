@@ -293,7 +293,7 @@ Total games: **411**
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable | [`ULUS10410`](ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Phantasy Star Portable 2 | [`ULUS10529`](ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Phantasy Star Portable 2 | [`ULUS10529`](ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
 | Phantom Brave: The Hermuda Triangle | [`ULUS10572`](ULUS10572.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
