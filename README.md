@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **425**
+Total games: **426**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -339,6 +339,7 @@ Total games: **425**
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](PPSSPP/NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pinball Hall of Fame: The Gottlieb Collection | [`ULUS10052`](PPSSPP/ULUS10052.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Pinball Hall of Fame: The Williams Collection | [`ULUS10265`](PPSSPP/ULUS10265.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pocket Pool | [`ULUS10151`](PPSSPP/ULUS10151.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pocket Racers | [`ULUS10163`](PPSSPP/ULUS10163.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Power Stone Collection | [`ULUS10171`](PPSSPP/ULUS10171.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
