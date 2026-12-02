@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **341**
+Total games: **342**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -265,6 +265,7 @@ Total games: **341**
 | NBA 08 | [`UCUS98699`](UCUS98699.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 09: The Inside | [`UCUS98715`](UCUS98715.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 10: The Inside | [`UCUS98738`](UCUS98738.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NBA Live 06 | [`ULUS10030`](ULUS10030.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Street Showdown | [`ULUS10010`](ULUS10010.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed Shift | [`ULUS10462`](ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Carbon - Own the City | [`ULUS10114`](ULUS10114.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
