@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **400**
+Total games: **401**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -400,6 +400,7 @@ Total games: **400**
 | WWE SmackDown vs. Raw 2008 | [`ULUS10281`](ULUS10281.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2009 | [`ULUS10384`](ULUS10384.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2010 | [`ULUS10452`](ULUS10452.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| WWE SmackDown vs. Raw 2011 | [`ULUS10543`](ULUS10543.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Xiaolin Showdown | [`ULUS10164`](ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys Seven | [`ULUS10551`](ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
