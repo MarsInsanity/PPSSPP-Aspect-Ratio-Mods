@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **446**
+Total games: **447**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -276,6 +276,7 @@ Total games: **446**
 | NBA Live 08 | [`ULUS10294`](ULUS10294.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA Street Showdown | [`ULUS10010`](ULUS10010.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NCAA Football 09 | [`ULUS10355`](ULUS10355.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NCAA Football 10 | [`ULUS10440`](ULUS10440.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed Shift | [`ULUS10462`](ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Carbon - Own the City | [`ULUS10114`](ULUS10114.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Need for Speed: Most Wanted - 5-1-0 | [`ULUS10036`](ULUS10036.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
