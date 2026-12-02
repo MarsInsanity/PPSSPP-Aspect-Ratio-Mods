@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **378**
+Total games: **379**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -400,6 +400,7 @@ Total games: **378**
 | Virtua Tennis: World Tour | [`ULUS10037`](PPSSPP/ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | White Knight Chronicles Origins | [`UCES01511`](PPSSPP/UCES01511.ini) | — | ✅ | ✅ | — |  |  |
 | Winning Eleven: Pro Evolution Soccer 2007 | [`ULUS10169`](PPSSPP/ULUS10169.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Winx Club: Join the Club | [`ULUS10212`](PPSSPP/ULUS10212.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pulse | [`UCUS98712`](PPSSPP/UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pure | [`UCUS98612`](PPSSPP/UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Championship Poker 2 featuring Howard Lederer | [`ULUS10060`](PPSSPP/ULUS10060.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
