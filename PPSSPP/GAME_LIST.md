@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **392**
+Total games: **393**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -349,6 +349,7 @@ Total games: **392**
 | The Legend of Heroes: Trails in the Sky | [`ULUS10540`](ULUS10540.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Aragorn's Quest | [`ULUS10475`](ULUS10475.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Tactics | [`ULUS10038`](ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Secret Saturdays: Beasts of the 5th Sun | [`ULUS10443`](ULUS10443.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Simpsons Game | [`ULUS10295`](ULUS10295.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Sims 2 | [`ULUS10031`](ULUS10031.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Sims 2: Castaway | [`ULUS10296`](ULUS10296.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
