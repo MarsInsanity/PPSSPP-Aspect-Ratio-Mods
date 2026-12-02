@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **453**
+Total games: **454**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -292,6 +292,7 @@ Total games: **453**
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob's Truth or Square | [`ULUS10478`](ULUS10478.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
+| ObsCure: The Aftermath | [`ULUS10484`](ULUS10484.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Online Chess Kingdoms | [`ULUS10179`](ULUS10179.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Open Season | [`ULUS10152`](ULUS10152.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |

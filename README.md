@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **453**
+Total games: **454**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -329,6 +329,7 @@ Total games: **453**
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](PPSSPP/ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob's Truth or Square | [`ULUS10478`](PPSSPP/ULUS10478.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
+| ObsCure: The Aftermath | [`ULUS10484`](PPSSPP/ULUS10484.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Online Chess Kingdoms | [`ULUS10179`](PPSSPP/ULUS10179.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Open Season | [`ULUS10152`](PPSSPP/ULUS10152.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Outrun 2006 Coast 2 Coast | [`ULUS10064`](PPSSPP/ULUS10064.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
