@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **285**
+Total games: **286**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -41,6 +41,7 @@ Total games: **285**
 | Brave Story: New Traveler | [`ULUS10279`](ULUS10279.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brothers in Arms: D-Day | [`ULUS10193`](ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brunswick Pro Bowling | [`ULUS10283`](ULUS10283.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Plays with the device held vertically |
+| Bubble Bobble Evolution | [`ULUS10143`](ULUS10143.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Burnout Dominator | [`ULUS10236`](ULUS10236.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Burnout Legends | [`ULUS10025`](ULUS10025.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Buzz! Master Quiz | [`UCUS98729`](UCUS98729.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
