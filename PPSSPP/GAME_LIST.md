@@ -39,7 +39,7 @@ Total games: **312**
 | Bomberman | [`ULUS10121`](ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bomberman Land | [`ULUS10319`](ULUS10319.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bounty Hounds | [`ULUS10161`](ULUS10161.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | — | ✅ | ✅ | — |  |  |
+| Brandish The Dark Revenant | [`NPUH10195`](NPUH10195.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Brave Story: New Traveler | [`ULUS10279`](ULUS10279.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brothers in Arms: D-Day | [`ULUS10193`](ULUS10193.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Brunswick Pro Bowling | [`ULUS10283`](ULUS10283.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Plays with the device held vertically |
