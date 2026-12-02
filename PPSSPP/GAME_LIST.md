@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **395**
+Total games: **396**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -340,6 +340,7 @@ Total games: **395**
 | Tekken 6 | [`ULUS10466`](ULUS10466.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tekken: Dark Resurrection | [`ULUS10139`](ULUS10139.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tenchu: Shadow Assassins | [`ULUS10419`](ULUS10419.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Test Drive Unlimited | [`ULUS10249`](ULUS10249.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The 3rd Birthday | [`ULUS10567`](ULUS10567.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs | [`ULUS10284`](ULUS10284.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Bigs 2 | [`ULUS10448`](ULUS10448.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
