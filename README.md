@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **312**
+Total games: **313**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -137,6 +137,7 @@ Total games: **312**
 | Dungeon Explorer Warriors of Ancient Arts | [`ULUS10289`](PPSSPP/ULUS10289.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeon Siege: Throne of Agony | [`ULUS10177`](PPSSPP/ULUS10177.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dungeons & Dragons: Tactics | [`ULUS10232`](PPSSPP/ULUS10232.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Dynasty Warriors | [`ULUS10004`](PPSSPP/ULUS10004.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Dynasty Warriors: Strikeforce | [`ULUS10416`](PPSSPP/ULUS10416.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Exit | [`ULUS10074`](PPSSPP/ULUS10074.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | EyePet | [`UCUS98759`](PPSSPP/UCUS98759.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only the intro was reached (the game needs the PSP camera) |
