@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **317**
+Total games: **318**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -208,6 +208,7 @@ Total games: **317**
 | Madden NFL 09 | [`ULUS10352`](ULUS10352.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 10 | [`ULUS10441`](ULUS10441.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Madden NFL 11 | [`ULUS10541`](ULUS10541.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Madden NFL 12 | [`ULUS10581`](ULUS10581.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Major League Baseball 2K7 | [`ULUS10229`](ULUS10229.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mana Khemia: Student Alliance | [`ULUS10408`](ULUS10408.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Marvel Nemesis: Rise of the Imperfects | [`ULUS10033`](ULUS10033.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
