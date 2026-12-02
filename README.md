@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **345**
+Total games: **346**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -365,6 +365,7 @@ Total games: **345**
 | The Lord of the Rings: Aragorn's Quest | [`ULUS10475`](PPSSPP/ULUS10475.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Lord of the Rings: Tactics | [`ULUS10038`](PPSSPP/ULUS10038.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Simpsons Game | [`ULUS10295`](PPSSPP/ULUS10295.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| The Sims 2 | [`ULUS10031`](PPSSPP/ULUS10031.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Sims 2: Pets | [`ULUS10130`](PPSSPP/ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour | [`ULUS10009`](PPSSPP/ULUS10009.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 06 | [`ULUS10028`](PPSSPP/ULUS10028.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
