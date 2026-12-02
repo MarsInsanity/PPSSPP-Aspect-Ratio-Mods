@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **324**
+Total games: **325**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -312,6 +312,7 @@ Total games: **324**
 | Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia Revelations | [`ULUS10063`](PPSSPP/ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
+| Pursuit Force | [`UCUS98640`](PPSSPP/UCUS98640.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](PPSSPP/ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Resistance:Retribution | [`UCUS98668`](PPSSPP/UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
