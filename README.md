@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **430**
+Total games: **431**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -295,6 +295,7 @@ Total games: **430**
 | MX vs. ATV Untamed | [`ULUS10330`](PPSSPP/ULUS10330.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](PPSSPP/ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
 | Namco Museum Battle Collection | [`ULUS10035`](PPSSPP/ULUS10035.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Napoleon Dynamite: The Game | [`ULUS10305`](PPSSPP/ULUS10305.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Naruto: Ultimate Ninja Heroes | [`ULUS10299`](PPSSPP/ULUS10299.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **430**
+Total games: **431**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -258,6 +258,7 @@ Total games: **430**
 | MX vs. ATV Untamed | [`ULUS10330`](ULUS10330.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
 | Namco Museum Battle Collection | [`ULUS10035`](ULUS10035.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Napoleon Dynamite: The Game | [`ULUS10305`](ULUS10305.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Naruto: Ultimate Ninja Heroes | [`ULUS10299`](ULUS10299.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
