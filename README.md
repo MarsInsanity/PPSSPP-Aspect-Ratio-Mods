@@ -300,7 +300,7 @@ Total games: **312**
 | Prince of Persia Revelations | [`ULUS10063`](PPSSPP/ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](PPSSPP/ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Rengoku II: The Stairway to Heaven | [`ULUS10127`](PPSSPP/ULUS10127.ini) | — | ✅ | ✅ | — |  |  |
+| Rengoku II: The Stairway to Heaven | [`ULUS10127`](PPSSPP/ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Resistance:Retribution | [`UCUS98668`](PPSSPP/UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ridge Racer | [`UCES00002`](PPSSPP/UCES00002.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`ULUS10001`](PPSSPP/ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
