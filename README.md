@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **360**
+Total games: **361**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -329,6 +329,7 @@ Total games: **360**
 | PSP System Kiosk Disc 3: Yellow | [`UCUS98664`](PPSSPP/UCUS98664.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pursuit Force | [`UCUS98640`](PPSSPP/UCUS98640.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pursuit Force: Extreme Justice | [`UCUS98703`](PPSSPP/UCUS98703.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Race Driver 2006 | [`ULUS10096`](PPSSPP/ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](PPSSPP/ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Resistance:Retribution | [`UCUS98668`](PPSSPP/UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
