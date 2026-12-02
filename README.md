@@ -28,7 +28,9 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 - Menus, videos and the HUD are 2D and will still look stretched. Only the 3D is corrected.
 - The vertical view is kept and the sides are cropped, so nothing pops in at the edges of the screen. In side-scrollers you see less of the level to the left and right.
 - Games whose HUD or menus are themselves drawn in 3D get those cropped at the sides too. Where the HUD has its own camera, the cheat leaves it alone; otherwise the game is marked ⚠️.
-- Many cheats are a small code hook instead of a single value. It rescales the game's 3D projection where the game builds it, and stores its code in memory PPSSPP keeps free (`0x08801000`). Each hook first checks that the game's original instruction is there, so it does nothing on a different version of the game.
+- Many cheats are a small code hook instead of a single value. It rescales the game's 3D projection where the game builds it, and stores its code in memory PPSSPP keeps free (`0x08801000`). Each hook first checks that the game's original instruction is fully in place, so it does nothing on a different version of the game or while the game is still loading that code.
+- Hooks mark a matrix once they have rescaled it, so a game that passes the same matrix through two hooked paths is never squeezed twice.
+- Cheats that change a single aspect value only write it while the game is still using its original value (or one of these ratios), so they never overwrite memory the game has reused for something else.
 - Markers that a game draws over 3D objects (arrows, name tags) can sit slightly off to the side in games that use a hook.
 - Tested with PPSSPP 1.20.4 on Windows. The hooks are written for PPSSPP and are not meant for a real PSP.
 - **Tested** ✅ means the real cheat file was run in PPSSPP and the projection matrix the game sent to the GPU was measured at each ratio. ⚠️ means it works with a limitation, see the note. Blank means the values are calculated from the original 16:9/21:9 codes and have not been run yet.
