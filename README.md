@@ -280,7 +280,7 @@ Total games: **312**
 | MX vs. ATV Reflex | [`ULUS10429`](PPSSPP/ULUS10429.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MX vs. ATV Untamed | [`ULUS10330`](PPSSPP/ULUS10330.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](PPSSPP/ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
-| NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | — | ✅ | ✅ | — |  |  |
+| NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Nayuta no Kiseki | [`ULJM06113`](PPSSPP/ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
 | Need for Speed Shift | [`ULUS10462`](PPSSPP/ULUS10462.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
