@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **434**
+Total games: **435**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -332,6 +332,7 @@ Total games: **434**
 | Pac-Man World Rally | [`ULUS10149`](PPSSPP/ULUS10149.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PaRappa the Rapper | [`UCUS98702`](PPSSPP/UCUS98702.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Payout: Poker & Casino | [`ULUS10118`](PPSSPP/ULUS10118.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| PES 2008: Pro Evolution Soccer | [`ULUS10320`](PPSSPP/ULUS10320.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](PPSSPP/ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
