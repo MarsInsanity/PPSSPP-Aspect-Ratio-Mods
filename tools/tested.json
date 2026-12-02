@@ -139,6 +139,9 @@
  "ULUS10025": {
   "status": "ok"
  },
+ "ULUS10026": {
+  "status": "ok"
+ },
  "ULUS10027": {
   "note": "Pause menu and HUD are drawn in 3D, so their outer edges are cropped",
   "status": "partial"

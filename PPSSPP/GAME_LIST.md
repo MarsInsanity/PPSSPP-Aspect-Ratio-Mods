@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **314**
+Total games: **315**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -129,6 +129,7 @@ Total games: **314**
 | Ford Bold Moves Street Racing | [`ULUS10159`](ULUS10159.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ford Racing: Off Road | [`ULUS10326`](ULUS10326.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Frantix | [`ULUS10039`](ULUS10039.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Frogger: Helmet Chaos | [`ULUS10026`](ULUS10026.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Full Auto 2: Battlelines | [`ULUS10220`](ULUS10220.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | G-Force | [`ULUS10439`](ULUS10439.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | G.I. Joe: The Rise of Cobra | [`ULUS10435`](ULUS10435.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
