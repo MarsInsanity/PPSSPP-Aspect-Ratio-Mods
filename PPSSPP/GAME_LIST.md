@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **457**
+Total games: **458**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -304,6 +304,7 @@ Total games: **457**
 | PDC World Championship Darts | [`ULUS10386`](ULUS10386.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2008: Pro Evolution Soccer | [`ULUS10320`](ULUS10320.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2009: Pro Evolution Soccer | [`ULUS10388`](ULUS10388.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| PES 2011: Pro Evolution Soccer | [`ULUS10554`](ULUS10554.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Petz: Hamsterz Bunch | [`ULUS10446`](ULUS10446.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
