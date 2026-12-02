@@ -380,7 +380,7 @@ Total games: **474**
 | Star Wars Battlefront: Renegade Squadron | [`ULUS10292`](ULUS10292.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: Lethal Alliance | [`ULUS10188`](ULUS10188.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Clone Wars - Republic Heroes | [`ULUS10477`](ULUS10477.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
+| Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | PPSSPP can freeze this game after a few minutes whenever cheats are enabled, even with no code ticked |
 | Stealth + WipEout Pure | [`ULUS10058`](ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Steambot Chronicles: Battle Tournament | [`ULUS10470`](ULUS10470.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Steel Horizon | [`ULUS10215`](ULUS10215.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

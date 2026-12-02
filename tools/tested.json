@@ -893,6 +893,10 @@
  "ULUS10344": {
   "status": "ok"
  },
+ "ULUS10345": {
+  "note": "PPSSPP can freeze this game after a few minutes whenever cheats are enabled, even with no code ticked",
+  "status": "partial"
+ },
  "ULUS10346": {
   "status": "ok"
  },
