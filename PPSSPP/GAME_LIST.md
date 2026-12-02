@@ -226,7 +226,7 @@ Total games: **478**
 | Mega Man: Powered Up | [`ULUS10091`](ULUS10091.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Side-scroller: less of the level is visible to the left and right |
 | Mercury Meltdown | [`ULUS10133`](ULUS10133.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Ac!d | [`ULUS10006`](ULUS10006.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Metal Gear Solid Peace Walker | [`ULUS10509`](ULUS10509.ini) | — | ✅ | ✅ | — |  |  |
+| Metal Gear Solid Peace Walker | [`ULUS10509`](ULUS10509.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | The older 16:9, 21:9 and 32:9 codes in this file are from the original repo and were not tested |
 | Metal Gear Solid Portable OPS | [`ULUS10202`](ULUS10202.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Metal Gear Solid: Digital Graphic Novel | [`ULUS10108`](ULUS10108.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Miami Vice: The Game | [`ULUS10109`](ULUS10109.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

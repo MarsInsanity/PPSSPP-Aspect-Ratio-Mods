@@ -1201,6 +1201,10 @@
  "ULUS10508": {
   "status": "ok"
  },
+ "ULUS10509": {
+  "note": "The older 16:9, 21:9 and 32:9 codes in this file are from the original repo and were not tested",
+  "status": "ok"
+ },
  "ULUS10511": {
   "status": "ok"
  },
