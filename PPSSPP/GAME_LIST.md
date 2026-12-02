@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **354**
+Total games: **355**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -280,6 +280,7 @@ Total games: **354**
 | Pac-Man World 3 | [`ULUS10055`](ULUS10055.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PaRappa the Rapper | [`UCUS98702`](UCUS98702.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
+| Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable | [`ULUS10410`](ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
