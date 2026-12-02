@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **311**
+Total games: **312**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -231,6 +231,7 @@ Total games: **311**
 | MLB 06: The Show | [`UCUS98624`](UCUS98624.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 07: The Show | [`UCUS98667`](UCUS98667.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 08: The Show | [`UCUS98696`](UCUS98696.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| MLB 09: The Show | [`UCUS98730`](UCUS98730.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 10: The Show | [`UCUS98742`](UCUS98742.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MLB 11: The Show | [`UCUS98758`](UCUS98758.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ModNation Racers | [`UCUS98741`](UCUS98741.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
