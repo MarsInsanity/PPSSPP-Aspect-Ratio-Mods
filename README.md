@@ -20,6 +20,7 @@ Based on the [PPSSPP forum thread](https://forums.ppsspp.org/showthread.php?tid=
 3. Start the game, open the pause menu, choose **Cheats** and tick **one** ratio only.
 4. In **Settings > Graphics > Display layout & effects**, turn on **Stretch**.
 5. If nothing changes, restart the game. Some games read the value only while booting or loading a level, and save states made without the cheat can keep the old value.
+6. If you use RetroAchievements with **Hardcore mode** on, PPSSPP blocks all cheats in games that have achievements. Turn Hardcore mode off for those games.
 
 To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the game.
 
