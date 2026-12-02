@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **444**
+Total games: **445**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -482,6 +482,7 @@ Total games: **444**
 | WWE SmackDown vs. Raw 2010 | [`ULUS10452`](PPSSPP/ULUS10452.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2011 | [`ULUS10543`](PPSSPP/ULUS10543.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](PPSSPP/ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
+| X-Men Origins: Wolverine | [`ULUS10411`](PPSSPP/ULUS10411.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Xiaolin Showdown | [`ULUS10164`](PPSSPP/ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys Seven | [`ULUS10551`](PPSSPP/ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ys The Ark of Napishtim | [`ULUS10051`](PPSSPP/ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
