@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **414**
+Total games: **415**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -445,6 +445,7 @@ Total games: **414**
 | World Tour Soccer: Winning Eleven 9 | [`ULUS10056`](PPSSPP/ULUS10056.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Worms: Open Warfare | [`ULUS10065`](PPSSPP/ULUS10065.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WRC | [`ULUS10093`](PPSSPP/ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
+| WTF: Work Time Fun | [`ULUS10172`](PPSSPP/ULUS10172.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2006 | [`ULUS10050`](PPSSPP/ULUS10050.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | WWE SmackDown vs. Raw 2007 | [`ULUS10199`](PPSSPP/ULUS10199.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2008 | [`ULUS10281`](PPSSPP/ULUS10281.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
