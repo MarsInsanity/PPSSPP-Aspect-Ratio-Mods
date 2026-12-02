@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **472**
+Total games: **473**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -434,6 +434,7 @@ Total games: **472**
 | Traxxpad: Portable Studio | [`ULUS10272`](ULUS10272.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Twisted Metal: Head-On | [`UCUS98601`](UCUS98601.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | UEFA Champions League 2006-2007 | [`ULUS10221`](ULUS10221.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| UFC Undisputed 2010 | [`ULUS10508`](ULUS10508.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ultimate Ghosts'n Goblins | [`ULUS10105`](ULUS10105.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Undead Knights | [`ULUS10453`](ULUS10453.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Untold Legends: Brotherhood of the Blade | [`ULUS10003`](ULUS10003.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
