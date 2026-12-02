@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **344**
+Total games: **345**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -342,6 +342,7 @@ Total games: **344**
 | White Knight Chronicles Origins | [`UCES01511`](UCES01511.ini) | — | ✅ | ✅ | — |  |  |
 | WipEout Pulse | [`UCUS98712`](UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pure | [`UCUS98612`](UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| World Series of Poker | [`ULUS10047`](ULUS10047.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer | [`UCUS98613`](UCUS98613.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer 06 | [`UCUS98631`](UCUS98631.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | WRC | [`ULUS10093`](ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
