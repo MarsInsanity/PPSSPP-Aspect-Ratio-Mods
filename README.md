@@ -32,7 +32,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **295**
+Total games: **296**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -191,6 +191,7 @@ Total games: **295**
 | Indiana Jones and the Staff of Kings | [`ULUS10316`](PPSSPP/ULUS10316.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Initial D Street Stage | [`ULJM05093`](PPSSPP/ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
 | Innocent Life: A Futuristic Harvest Moon | [`ULUS10219`](PPSSPP/ULUS10219.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus and dialog windows are drawn in 3D, so their outer edges are cropped |
+| Iron Man | [`ULUS10347`](PPSSPP/ULUS10347.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jackass: The Game | [`ULUS10303`](PPSSPP/ULUS10303.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jak and Daxter: The Lost Frontier | [`UCUS98634`](PPSSPP/UCUS98634.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Jeanne d'Arc | [`UCUS98700`](PPSSPP/UCUS98700.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
