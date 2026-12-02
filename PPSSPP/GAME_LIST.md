@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **448**
+Total games: **449**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -302,6 +302,7 @@ Total games: **448**
 | PES 2009: Pro Evolution Soccer | [`ULUS10388`](ULUS10388.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2014 [EUR] | [`ULES01597`](ULES01597.ini) | — | ✅ | ✅ | — |  |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Petz: Hamsterz Bunch | [`ULUS10446`](ULUS10446.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable | [`ULUS10410`](ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable 2 Infinity | [`NPJH50332`](NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
