@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **470**
+Total games: **471**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -261,6 +261,7 @@ Total games: **470**
 | Napoleon Dynamite: The Game | [`ULUS10305`](ULUS10305.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Naruto Shippuden: Legends - Akatsuki Rising | [`ULUS10447`](ULUS10447.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Naruto Shippuden: Ultimate Ninja Heroes 3 | [`ULUS10518`](ULUS10518.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
 | Naruto: Ultimate Ninja Heroes | [`ULUS10299`](ULUS10299.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto: Ultimate Ninja Heroes 2 - The Phantom Fortress | [`ULUS10349`](ULUS10349.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
