@@ -352,7 +352,7 @@ Total games: **411**
 | Ratchet & Clank: Size Matters | [`UCUS98633`](PPSSPP/UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Reel Fishing: The Great Outdoors | [`ULUS10166`](PPSSPP/ULUS10166.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](PPSSPP/ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Resistance:Retribution | [`UCUS98668`](PPSSPP/UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Resistance:Retribution | [`UCUS98668`](PPSSPP/UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer | [`UCES00002`](PPSSPP/UCES00002.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`ULUS10001`](PPSSPP/ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer 2 | [`UCES00422`](PPSSPP/UCES00422.ini) | — | ✅ | ✅ | — |  |  |
