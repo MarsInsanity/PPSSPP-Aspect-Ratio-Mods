@@ -314,7 +314,7 @@ Total games: **411**
 | Race Driver 2006 | [`ULUS10096`](ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Reel Fishing: The Great Outdoors | [`ULUS10166`](ULUS10166.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Rengoku II: The Stairway to Heaven | [`ULUS10127`](ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Rengoku II: The Stairway to Heaven | [`ULUS10127`](ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Resistance:Retribution | [`UCUS98668`](UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer | [`UCES00002`](UCES00002.ini) | — | ✅ | ✅ | — |  |  |
 | Ridge Racer | [`ULUS10001`](ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
