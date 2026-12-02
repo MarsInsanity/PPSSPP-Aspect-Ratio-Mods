@@ -302,7 +302,7 @@ Total games: **411**
 | Pocket Pool | [`ULUS10151`](ULUS10151.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Pocket Racers | [`ULUS10163`](ULUS10163.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Power Stone Collection | [`ULUS10171`](ULUS10171.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | — | ✅ | ✅ | — |  |  |
+| Prince of Persia Revelations | [`ULUS10063`](ULUS10063.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Prince of Persia: Rival Swords | [`ULUS10240`](ULUS10240.ini) | — | ✅ | ✅ | — |  |  |
 | Prince of Persia: The Forgotten Sands | [`ULUS10480`](ULUS10480.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | ProStroke Golf: World Tour 2007 | [`ULUS10209`](ULUS10209.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
