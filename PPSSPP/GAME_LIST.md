@@ -284,7 +284,7 @@ Total games: **312**
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | — | ✅ | ✅ | — |  |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | — | ✅ | ✅ | — |  |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
-| Street Supremacy | [`ULUS10069`](ULUS10069.ini) | — | ✅ | ✅ | — |  |  |
+| Street Supremacy | [`ULUS10069`](ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Tales of The World Radiany Mythology | [`ULUS10271`](ULUS10271.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 2 | [`ULJS00175`](ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
