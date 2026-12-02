@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **299**
+Total games: **300**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -171,6 +171,7 @@ Total games: **299**
 | Juiced: Eliminator | [`ULUS10090`](ULUS10090.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Justice League Heroes | [`ULUS10214`](ULUS10214.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kao Challengers | [`ULUS10085`](ULUS10085.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Kenka Bancho: Badass Rumble | [`ULUS10442`](ULUS10442.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Killzone: Liberation | [`UCUS98646`](UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
 | Kingdom Hearts: Birth by Sleep | [`ULUS10505`](ULUS10505.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
