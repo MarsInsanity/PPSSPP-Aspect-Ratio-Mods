@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **441**
+Total games: **442**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -348,6 +348,7 @@ Total games: **441**
 | Soulcalibur: Broken Destiny | [`ULUS10457`](ULUS10457.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Space Invaders Extreme | [`ULUS10346`](ULUS10346.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spider-Man 3 | [`ULUS10317`](ULUS10317.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Spider-Man: Web of Shadows - Amazing Allies Edition | [`ULUS10389`](ULUS10389.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Spiderman 2 [USA] | [`ULUS10015`](ULUS10015.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Split/Second | [`ULUS10513`](ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SSX on Tour | [`ULUS10042`](ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
