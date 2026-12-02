@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **362**
+Total games: **363**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -295,6 +295,7 @@ Total games: **362**
 | Namco Museum Battle Collection | [`ULUS10035`](PPSSPP/ULUS10035.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
+| NASCAR | [`ULUS10122`](PPSSPP/ULUS10122.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nayuta no Kiseki | [`ULJM06113`](PPSSPP/ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
 | NBA 06 | [`UCUS98626`](PPSSPP/UCUS98626.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 07 | [`UCUS98644`](PPSSPP/UCUS98644.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
