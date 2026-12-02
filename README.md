@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **431**
+Total games: **432**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -419,6 +419,7 @@ Total games: **431**
 | The Sims 2: Pets | [`ULUS10130`](PPSSPP/ULUS10130.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | The Warriors | [`ULUS10213`](PPSSPP/ULUS10213.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Thrillville | [`ULUS10191`](PPSSPP/ULUS10191.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Thrillville: Off the Rails | [`ULUS10306`](PPSSPP/ULUS10306.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour | [`ULUS10009`](PPSSPP/ULUS10009.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 06 | [`ULUS10028`](PPSSPP/ULUS10028.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tiger Woods PGA Tour 07 | [`ULUS10115`](PPSSPP/ULUS10115.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
