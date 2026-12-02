@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **292**
+Total games: **293**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -148,6 +148,7 @@ Total games: **292**
 | Gun | [`ULES00484`](ULES00484.ini) | — | ✅ | ✅ | — |  |  |
 | GUN | [`ULUS10158`](ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gurumin: A Monstrous Adventure | [`ULUS10228`](ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Hannspree Ten Kate Honda: SBK Superbike World Championship | [`ULUS10300`](ULUS10300.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hard Rock Casino | [`ULUS10181`](ULUS10181.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Harry Potter and the Order of the Phoenix | [`ULUS10261`](ULUS10261.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Heatseeker | [`ULUS10259`](ULUS10259.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
