@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **452**
+Total games: **453**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -290,6 +290,7 @@ Total games: **452**
 | NHRA Drag Racing: Countdown to the Championship | [`ULUS10278`](ULUS10278.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Nickelodeon Avatar: The Last Airbender | [`ULUS10165`](ULUS10165.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Nickelodeon SpongeBob's Truth or Square | [`ULUS10478`](ULUS10478.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Online Chess Kingdoms | [`ULUS10179`](ULUS10179.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Open Season | [`ULUS10152`](ULUS10152.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

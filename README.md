@@ -38,7 +38,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **452**
+Total games: **453**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -327,6 +327,7 @@ Total games: **452**
 | NHRA Drag Racing: Countdown to the Championship | [`ULUS10278`](PPSSPP/ULUS10278.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Nickelodeon Avatar: The Last Airbender | [`ULUS10165`](PPSSPP/ULUS10165.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](PPSSPP/ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Nickelodeon SpongeBob's Truth or Square | [`ULUS10478`](PPSSPP/ULUS10478.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](PPSSPP/ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
 | Online Chess Kingdoms | [`ULUS10179`](PPSSPP/ULUS10179.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Open Season | [`ULUS10152`](PPSSPP/ULUS10152.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
