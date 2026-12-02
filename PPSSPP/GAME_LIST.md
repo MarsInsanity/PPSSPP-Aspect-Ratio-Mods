@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **355**
+Total games: **356**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -349,6 +349,7 @@ Total games: **355**
 | WipEout Pulse | [`UCUS98712`](UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pure | [`UCUS98612`](UCUS98612.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Championship Poker 2 featuring Howard Lederer | [`ULUS10060`](ULUS10060.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| World Poker Tour | [`ULUS10079`](ULUS10079.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | World Series of Poker | [`ULUS10047`](ULUS10047.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer | [`UCUS98613`](UCUS98613.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | World Tour Soccer 06 | [`UCUS98631`](UCUS98631.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
