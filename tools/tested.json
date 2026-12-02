@@ -269,6 +269,9 @@
  "ULUS10055": {
   "status": "ok"
  },
+ "ULUS10058": {
+  "status": "ok"
+ },
  "ULUS10066": {
   "note": "Only menus were reached in testing",
   "status": "partial"

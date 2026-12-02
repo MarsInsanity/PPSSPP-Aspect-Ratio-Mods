@@ -36,7 +36,7 @@ To go back, tick the **PSP 16:9** entry, or disable the cheat and restart the ga
 ## Games
 
 <!-- games:begin -->
-Total games: **350**
+Total games: **351**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -347,6 +347,7 @@ Total games: **350**
 | Split/Second | [`ULUS10513`](PPSSPP/ULUS10513.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | SSX on Tour | [`ULUS10042`](PPSSPP/ULUS10042.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Star Wars: The Force Unleashed | [`ULUS10345`](PPSSPP/ULUS10345.ini) | — | ✅ | ✅ | — |  |  |
+| Stealth + WipEout Pure | [`ULUS10058`](PPSSPP/ULUS10058.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Street Supremacy | [`ULUS10069`](PPSSPP/ULUS10069.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Syphon Filter: Dark Mirror | [`UCUS98641`](PPSSPP/UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Logan's Shadow | [`UCUS98606`](PPSSPP/UCUS98606.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
