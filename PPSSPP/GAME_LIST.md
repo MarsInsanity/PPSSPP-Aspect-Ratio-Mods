@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **370**
+Total games: **371**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -302,6 +302,7 @@ Total games: **370**
 | Pursuit Force: Extreme Justice | [`UCUS98703`](UCUS98703.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Race Driver 2006 | [`ULUS10096`](ULUS10096.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ratchet & Clank: Size Matters | [`UCUS98633`](UCUS98633.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
+| Reel Fishing: The Great Outdoors | [`ULUS10166`](ULUS10166.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Rengoku II: The Stairway to Heaven | [`ULUS10127`](ULUS10127.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Resistance:Retribution | [`UCUS98668`](UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ridge Racer | [`UCES00002`](UCES00002.ini) | — | ✅ | ✅ | — |  |  |
