@@ -1,7 +1,7 @@
 # PPSSPP Cheat File List
 
 <!-- games:begin -->
-Total games: **429**
+Total games: **430**
 
 | Game | Game ID | 5:3 | 3:2 | 4:3 | 8:7 | Tested | Notes |
 |---|---|:-:|:-:|:-:|:-:|:-:|---|
@@ -283,6 +283,7 @@ Total games: **429**
 | Neopets: Petpet Adventures - The Wand of Wishing | [`UCUS98622`](UCUS98622.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NFL Street 3 | [`ULUS10135`](ULUS10135.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NHL 07 | [`ULUS10131`](ULUS10131.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| NHRA Drag Racing: Countdown to the Championship | [`ULUS10278`](ULUS10278.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Nickelodeon Avatar: The Last Airbender | [`ULUS10165`](ULUS10165.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Nickelodeon SpongeBob SquarePants: The Yellow Avenger | [`ULUS10092`](ULUS10092.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ninja Katsugeki - Tenchu San Portable | [`ULJM05505`](ULJM05505.ini) | — | ✅ | ✅ | — |  |  |
