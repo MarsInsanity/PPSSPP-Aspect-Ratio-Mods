@@ -346,6 +346,6 @@ Total games: **312**
 | WRC | [`ULUS10093`](PPSSPP/ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
 | X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](PPSSPP/ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
 | Ys Seven | [`ULUS10551`](PPSSPP/ULUS10551.ini) | — | ✅ | ✅ | — |  |  |
-| Ys The Ark of Napishtim | [`ULUS10051`](PPSSPP/ULUS10051.ini) | — | ✅ | ✅ | — |  |  |
+| Ys The Ark of Napishtim | [`ULUS10051`](PPSSPP/ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ys: The Oath in Felgana | [`ULUS10558`](PPSSPP/ULUS10558.ini) | — | ✅ | ✅ | — |  |  |
 <!-- games:end -->
