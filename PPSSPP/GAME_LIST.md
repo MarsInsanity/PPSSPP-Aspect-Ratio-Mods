@@ -349,7 +349,7 @@ Total games: **478**
 | Resistance:Retribution | [`UCUS98668`](UCUS98668.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ridge Racer | [`UCES00002`](UCES00002.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ridge Racer | [`ULUS10001`](ULUS10001.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Ridge Racer 2 | [`UCES00422`](UCES00422.ini) | — | ✅ | ✅ | — |  |  |
+| Ridge Racer 2 | [`UCES00422`](UCES00422.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Rocky Balboa | [`ULUS10233`](ULUS10233.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Rush | [`ULUS10174`](ULUS10174.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | SBK: Superbike World Championship | [`ULUS10395`](ULUS10395.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
