@@ -470,7 +470,7 @@ Total games: **478**
 | Tom Clancy's Rainbow Six: Vegas | [`ULUS10206`](PPSSPP/ULUS10206.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Project 8 | [`ULUS10197`](PPSSPP/ULUS10197.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tony Hawk's Underground 2 Remix | [`ULUS10014`](PPSSPP/ULUS10014.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | — | ✅ | ✅ | — |  |  |
+| Toukiden  Kiwami | [`NPJH50878`](PPSSPP/NPJH50878.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Transformers: Revenge of the Fallen | [`ULUS10433`](PPSSPP/ULUS10433.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Transformers: The Game | [`ULUS10274`](PPSSPP/ULUS10274.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Traxxpad: Portable Studio | [`ULUS10272`](PPSSPP/ULUS10272.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
