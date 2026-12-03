@@ -163,7 +163,7 @@ Total games: **478**
 | FIFA Soccer 13 | [`ULUS10595`](PPSSPP/ULUS10595.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | FIFA Street 2 | [`ULUS10067`](PPSSPP/ULUS10067.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Fight Night Round 3 | [`ULUS10066`](PPSSPP/ULUS10066.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
-| Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | — | ✅ | ✅ | — |  |  |
+| Final Fantasy Type-0 | [`NPJH50443`](PPSSPP/NPJH50443.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | FlatOut: Head On | [`ULUS10328`](PPSSPP/ULUS10328.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ford Bold Moves Street Racing | [`ULUS10159`](PPSSPP/ULUS10159.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ford Racing: Off Road | [`ULUS10326`](PPSSPP/ULUS10326.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
