@@ -188,7 +188,7 @@ Total games: **478**
 | Grand Theft Auto: Liberty City Stories | [`ULUS10041`](PPSSPP/ULUS10041.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Grand Theft Auto: Vice City Stories | [`ULUS10160`](PPSSPP/ULUS10160.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gretzky NHL 06 | [`UCUS98627`](PPSSPP/UCUS98627.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | — | ✅ | ✅ | — |  |  |
+| Gun | [`ULES00484`](PPSSPP/ULES00484.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | GUN | [`ULUS10158`](PPSSPP/ULUS10158.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Gurumin: A Monstrous Adventure | [`ULUS10228`](PPSSPP/ULUS10228.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Hakuoki: Warriors of the Shinsengumi | [`ULUS10651`](PPSSPP/ULUS10651.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
