@@ -514,7 +514,7 @@ Total games: **478**
 | WWE SmackDown vs. Raw 2009 | [`ULUS10384`](PPSSPP/ULUS10384.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2010 | [`ULUS10452`](PPSSPP/ULUS10452.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2011 | [`ULUS10543`](PPSSPP/ULUS10543.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](PPSSPP/ULUS10045.ini) | — | ✅ | ✅ | — |  |  |
+| X-Men Legends 2: Rise of Apocalypse | [`ULUS10045`](PPSSPP/ULUS10045.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | X-Men Origins: Wolverine | [`ULUS10411`](PPSSPP/ULUS10411.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Xiaolin Showdown | [`ULUS10164`](PPSSPP/ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys Seven | [`ULUS10551`](PPSSPP/ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
