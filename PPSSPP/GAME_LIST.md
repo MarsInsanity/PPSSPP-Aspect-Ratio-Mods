@@ -60,7 +60,7 @@ Total games: **478**
 | Coded Arms | [`ULUS10019`](ULUS10019.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Coded Arms: Contagion | [`ULUS10184`](ULUS10184.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Colin McRae Rally 2005 Plus | [`ULES00111`](ULES00111.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | — | ✅ | ✅ | — |  |  |
+| Crash of The Titans | [`ULUS10304`](ULUS10304.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crash Tag Team Racing | [`ULUS10044`](ULUS10044.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crash: Mind over Mutant | [`ULUS10377`](ULUS10377.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Crazy Taxi: Fare Wars | [`ULUS10273`](ULUS10273.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
