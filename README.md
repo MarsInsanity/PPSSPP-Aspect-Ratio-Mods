@@ -432,7 +432,7 @@ Total games: **478**
 | Syphon Filter: Dark Mirror | [`UCUS98641`](PPSSPP/UCUS98641.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Syphon Filter: Logan's Shadow | [`UCUS98606`](PPSSPP/UCUS98606.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tales of The World Radiany Mythology | [`ULUS10271`](PPSSPP/ULUS10271.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Tales of the World: Radiant Mythology 2 | [`ULJS00175`](PPSSPP/ULJS00175.ini) | — | ✅ | ✅ | — |  |  |
+| Tales of the World: Radiant Mythology 2 | [`ULJS00175`](PPSSPP/ULJS00175.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Tales of the World: Radiant Mythology 3 | [`NPJH50353`](PPSSPP/NPJH50353.ini) | — | ✅ | ✅ | — |  |  |
 | Tekken 6 | [`ULUS10466`](PPSSPP/ULUS10466.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Tekken: Dark Resurrection | [`ULUS10139`](PPSSPP/ULUS10139.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
