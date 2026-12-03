@@ -72,7 +72,7 @@ Total games: **478**
 | Ben 10: Alien Force | [`ULUS10387`](PPSSPP/ULUS10387.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | BEN 10: Protector of Earth | [`ULUS10307`](PPSSPP/ULUS10307.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ben 10: Ultimate Alien - Cosmic Destruction | [`ULUS10542`](PPSSPP/ULUS10542.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Beowulf | [`ULUS10329`](PPSSPP/ULUS10329.ini) | — | ✅ | ✅ | — |  |  |
+| Beowulf | [`ULUS10329`](PPSSPP/ULUS10329.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | code scales the whole viewport, HUD included; side HUD icons crop at narrow ratios |
 | Blitz: Overtime | [`ULUS10200`](PPSSPP/ULUS10200.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bomberman | [`ULUS10121`](PPSSPP/ULUS10121.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Bomberman Land | [`ULUS10319`](PPSSPP/ULUS10319.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |

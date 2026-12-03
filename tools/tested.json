@@ -893,6 +893,10 @@
  "ULUS10328": {
   "status": "ok"
  },
+ "ULUS10329": {
+  "note": "code scales the whole viewport, HUD included; side HUD icons crop at narrow ratios",
+  "status": "ok"
+ },
  "ULUS10330": {
   "status": "ok"
  },
