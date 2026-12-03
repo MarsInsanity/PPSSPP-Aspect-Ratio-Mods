@@ -286,7 +286,7 @@ Total games: **478**
 | Monster Hunter Freedom Unite | [`ULUS10391`](PPSSPP/ULUS10391.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](PPSSPP/ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](PPSSPP/ULJM05800.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Monster Hunter Portable 3rd HD | [`NPJB40001`](PPSSPP/NPJB40001.ini) | — | ✅ | ✅ | — |  |  |
+| Monster Hunter Portable 3rd HD | [`NPJB40001`](PPSSPP/NPJB40001.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Monster Jam: Path of Destruction | [`ULUS10530`](PPSSPP/ULUS10530.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Jam: Urban Assault | [`ULUS10379`](PPSSPP/ULUS10379.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mortal Kombat: Unchained | [`ULUS10102`](PPSSPP/ULUS10102.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
