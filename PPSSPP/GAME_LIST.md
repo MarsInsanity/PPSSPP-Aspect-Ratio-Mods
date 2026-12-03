@@ -246,7 +246,7 @@ Total games: **478**
 | Monster Hunter Freedom (US) | [`ULUS10084`](ULUS10084.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom 2 | [`ULUS10266`](ULUS10266.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Monster Hunter Freedom Unite | [`ULUS10391`](ULUS10391.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](ULJM05500.ini) | — | ✅ | ✅ | — |  |  |
+| Monster Hunter Portable 2nd G [JP] | [`ULJM05500`](ULJM05500.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Monster Hunter Portable 3rd [PSP] | [`ULJM05800`](ULJM05800.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Monster Hunter Portable 3rd HD | [`NPJB40001`](NPJB40001.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Monster Jam: Path of Destruction | [`ULUS10530`](ULUS10530.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
