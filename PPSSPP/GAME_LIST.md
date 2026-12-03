@@ -451,7 +451,7 @@ Total games: **478**
 | Virtua Tennis: World Tour | [`ULUS10037`](ULUS10037.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Warhammer 40,000: Squad Command | [`ULUS10313`](ULUS10313.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Warriors of the Lost Empire | [`ULUS10309`](ULUS10309.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| White Knight Chronicles Origins | [`UCES01511`](UCES01511.ini) | — | ✅ | ✅ | — |  |  |
+| White Knight Chronicles Origins | [`UCES01511`](UCES01511.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Winning Eleven: Pro Evolution Soccer 2007 | [`ULUS10169`](ULUS10169.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Winx Club: Join the Club | [`ULUS10212`](ULUS10212.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WipEout Pulse | [`UCUS98712`](UCUS98712.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
