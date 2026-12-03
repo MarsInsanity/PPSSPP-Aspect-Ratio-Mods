@@ -183,7 +183,7 @@ Total games: **478**
 | Kao Challengers | [`ULUS10085`](ULUS10085.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kenka Bancho: Badass Rumble | [`ULUS10442`](ULUS10442.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Killzone: Liberation | [`UCUS98646`](UCUS98646.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](ULJM05775.ini) | — | ✅ | ✅ | — |  |  |
+| Kingdom Hearts Birth by Sleep Final Mix | [`ULJM05775`](ULJM05775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Kingdom Hearts: Birth by Sleep | [`ULUS10505`](ULUS10505.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Kingdom of Paradise | [`UCUS98623`](UCUS98623.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Lara Croft Tomb Raider: Anniversary | [`ULUS10253`](ULUS10253.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
