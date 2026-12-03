@@ -397,7 +397,7 @@ Total games: **478**
 | Shadow of Destiny | [`ULUS10459`](PPSSPP/ULUS10459.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shaun White Snowboarding | [`ULUS10399`](PPSSPP/ULUS10399.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Shin Megami Tensei: Persona 1 [US] | [`ULUS10432`](PPSSPP/ULUS10432.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | — | ✅ | ✅ | — |  |  |
+| Shin Megami Tensei: Persona 3 Portable [US] | [`ULUS10512`](PPSSPP/ULUS10512.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Sid Meier's Pirates! | [`ULUS10224`](PPSSPP/ULUS10224.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Silent Hill Origins | [`ULUS10285`](PPSSPP/ULUS10285.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Silent Hill: Shattered Memories | [`ULUS10450`](PPSSPP/ULUS10450.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
