@@ -59,7 +59,7 @@ Total games: **478**
 | Archer Maclean's Mercury | [`ULUS10017`](PPSSPP/ULUS10017.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Armored Core: Formula Front Extreme Battle | [`ULUS10034`](PPSSPP/ULUS10034.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Army of Two: The 40th Day | [`ULUS10472`](PPSSPP/ULUS10472.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | — | ✅ | ✅ | — |  |  |
+| Assassin's Creed: Bloodlines | [`ULES01367`](PPSSPP/ULES01367.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Assassin's Creed: Bloodlines | [`ULUS10455`](PPSSPP/ULUS10455.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Astro Boy: The Video Game | [`ULUS10454`](PPSSPP/ULUS10454.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Atari Classics Evolved | [`ULUS10325`](PPSSPP/ULUS10325.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only the 3D menus were reached in testing |
