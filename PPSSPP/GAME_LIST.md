@@ -141,7 +141,7 @@ Total games: **478**
 | Gitaroo Man Lives! | [`ULUS10207`](ULUS10207.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Gladiator Begins | [`ULUS10528`](ULUS10528.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GOD Eater 2 | [`NPJH50832`](NPJH50832.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
-| God Eater Burst [JP] | [`NPJH50352`](NPJH50352.ini) | — | ✅ | ✅ | — |  |  |
+| God Eater Burst [JP] | [`NPJH50352`](NPJH50352.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | God of War: Chains of Olympus | [`UCUS98653`](UCUS98653.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | God of War: Ghost of Sparta | [`UCUS98737`](UCUS98737.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GODS Eater Burst | [`ULUS10563`](ULUS10563.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
