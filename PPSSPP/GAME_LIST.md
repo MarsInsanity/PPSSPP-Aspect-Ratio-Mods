@@ -267,7 +267,7 @@ Total games: **478**
 | Naruto: Ultimate Ninja Heroes | [`ULUS10299`](ULUS10299.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto: Ultimate Ninja Heroes 2 - The Phantom Fortress | [`ULUS10349`](ULUS10349.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NASCAR | [`ULUS10122`](ULUS10122.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Nayuta no Kiseki | [`ULJM06113`](ULJM06113.ini) | — | ✅ | ✅ | — |  |  |
+| Nayuta no Kiseki | [`ULJM06113`](ULJM06113.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | NBA 06 | [`UCUS98626`](UCUS98626.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 07 | [`UCUS98644`](UCUS98644.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NBA 08 | [`UCUS98699`](UCUS98699.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
