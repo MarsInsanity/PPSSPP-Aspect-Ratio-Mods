@@ -519,6 +519,6 @@ Total games: **478**
 | Xiaolin Showdown | [`ULUS10164`](PPSSPP/ULUS10164.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys Seven | [`ULUS10551`](PPSSPP/ULUS10551.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ys The Ark of Napishtim | [`ULUS10051`](PPSSPP/ULUS10051.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Ys: The Oath in Felgana | [`ULUS10558`](PPSSPP/ULUS10558.ini) | — | ✅ | ✅ | — |  |  |
+| Ys: The Oath in Felgana | [`ULUS10558`](PPSSPP/ULUS10558.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Z.H.P.: Unlosing Ranger vs. Darkdeath Evilman | [`ULUS10559`](PPSSPP/ULUS10559.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 <!-- games:end -->
