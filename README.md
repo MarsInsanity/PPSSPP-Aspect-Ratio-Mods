@@ -237,7 +237,7 @@ Total games: **478**
 | LEGO Star Wars III The Clone Wars | [`ULUS10531`](PPSSPP/ULUS10531.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
 | Lemmings | [`UCUS98647`](PPSSPP/UCUS98647.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | LittleBigPlanet | [`UCUS98744`](PPSSPP/UCUS98744.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | — | ✅ | ✅ | — |  |  |
+| Lord of Apocalypse | [`NPJH50503`](PPSSPP/NPJH50503.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Lord of Arcana | [`ULUS10479`](PPSSPP/ULUS10479.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Lunar: Silver Star Harmony | [`ULUS10482`](PPSSPP/ULUS10482.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | M.A.C.H.: Modified Air Combat Heroes | [`ULUS10180`](PPSSPP/ULUS10180.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
