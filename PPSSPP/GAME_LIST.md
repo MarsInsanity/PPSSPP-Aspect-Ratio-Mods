@@ -77,7 +77,7 @@ Total games: **478**
 | Death Jr. 2: Root of Evil | [`ULUS10157`](ULUS10157.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Def Jam: Fight for NY - The Takeover | [`ULUS10100`](ULUS10100.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Despicable Me: The Game | [`ULUS10534`](ULUS10534.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Digimon World Re:Digitize | [`NPJH50588`](NPJH50588.ini) | — | ✅ | ✅ | — |  |  |
+| Digimon World Re:Digitize | [`NPJH50588`](NPJH50588.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | DiRT 2 | [`ULUS10471`](ULUS10471.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Only menus were reached in testing |
 | Disgaea 2: Dark Hero Days | [`ULUS10461`](ULUS10461.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Disgaea: Afternoon of Darkness | [`ULUS10308`](ULUS10308.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
