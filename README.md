@@ -301,7 +301,7 @@ Total games: **478**
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto Shippuden: Legends - Akatsuki Rising | [`ULUS10447`](PPSSPP/ULUS10447.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto Shippuden: Ultimate Ninja Heroes 3 | [`ULUS10518`](PPSSPP/ULUS10518.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | — | ✅ | ✅ | — |  |  |
+| Naruto Shippuden: Ultimate Ninja Impact. | [`ULUS10582`](PPSSPP/ULUS10582.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto: Ultimate Ninja Heroes | [`ULUS10299`](PPSSPP/ULUS10299.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Naruto: Ultimate Ninja Heroes 2 - The Phantom Fortress | [`ULUS10349`](PPSSPP/ULUS10349.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NASCAR | [`ULUS10122`](PPSSPP/ULUS10122.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
