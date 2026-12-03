@@ -295,7 +295,7 @@ Total games: **478**
 | MVP Baseball | [`ULUS10012`](PPSSPP/ULUS10012.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MX vs. ATV Reflex | [`ULUS10429`](PPSSPP/ULUS10429.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | MX vs. ATV Untamed | [`ULUS10330`](PPSSPP/ULUS10330.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](PPSSPP/ULJS00239.ini) | — | ✅ | ✅ | — |  |  |
+| Mystery Dungeon: Shiren The Wanderer 3 Portable | [`ULJS00239`](PPSSPP/ULJS00239.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Namco Museum Battle Collection | [`ULUS10035`](PPSSPP/ULUS10035.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Napoleon Dynamite: The Game | [`ULUS10305`](PPSSPP/ULUS10305.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | NARUTO Shippuden: Kizuna Drive | [`ULUS10571`](PPSSPP/ULUS10571.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
