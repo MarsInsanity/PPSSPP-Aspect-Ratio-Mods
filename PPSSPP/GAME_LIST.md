@@ -9,7 +9,7 @@ Total games: **478**
 | 2010 FIFA World Cup South Africa | [`ULUS10504`](ULUS10504.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 300: March to Glory | [`ULUS10241`](ULUS10241.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | 50 Cent: Bulletproof - G-Unit Edition | [`ULUS10128`](ULUS10128.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| 7th Dragon 2020 | [`NPJH50459`](NPJH50459.ini) | — | ✅ | ✅ | — |  |  |
+| 7th Dragon 2020 | [`NPJH50459`](NPJH50459.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Ace Combat X: Skies of Deception | [`ULUS10176`](ULUS10176.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Ace Combat: Joint Assault | [`ULUS10511`](ULUS10511.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Aedis Eclipse: Generation of Chaos | [`ULUS10242`](ULUS10242.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
