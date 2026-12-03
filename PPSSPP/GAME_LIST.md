@@ -169,7 +169,7 @@ Total games: **478**
 | Hot Wheels: Ultimate Racing | [`ULUS10239`](ULUS10239.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | IL-2 Sturmovik: Birds of Prey | [`ULUS10476`](ULUS10476.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Indiana Jones and the Staff of Kings | [`ULUS10316`](ULUS10316.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | — | ✅ | ✅ | — |  |  |
+| Initial D Street Stage | [`ULJM05093`](ULJM05093.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Innocent Life: A Futuristic Harvest Moon | [`ULUS10219`](ULUS10219.ini) | ✅ | ✅ | ✅ | ✅ | ⚠️ | Menus and dialog windows are drawn in 3D, so their outer edges are cropped |
 | Iron Man | [`ULUS10347`](ULUS10347.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Iron Man 2 | [`ULUS10497`](ULUS10497.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
