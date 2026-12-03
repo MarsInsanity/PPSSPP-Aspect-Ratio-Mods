@@ -357,7 +357,7 @@ Total games: **478**
 | Petz: Hamsterz Bunch | [`ULUS10446`](PPSSPP/ULUS10446.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable | [`ULUS10410`](PPSSPP/ULUS10410.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phantasy Star Portable 2 | [`ULUS10529`](PPSSPP/ULUS10529.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| Phantasy Star Portable 2 Infinity | [`NPJH50332`](PPSSPP/NPJH50332.ini) | — | ✅ | ✅ | — |  |  |
+| Phantasy Star Portable 2 Infinity | [`NPJH50332`](PPSSPP/NPJH50332.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Phantom Brave: The Hermuda Triangle | [`ULUS10572`](PPSSPP/ULUS10572.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Phineas and Ferb Across the 2nd Dimension | [`NPUG98775`](PPSSPP/NPUG98775.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | Pimp My Ride | [`ULUS10256`](PPSSPP/ULUS10256.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
