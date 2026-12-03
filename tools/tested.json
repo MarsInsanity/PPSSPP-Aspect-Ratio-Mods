@@ -367,6 +367,10 @@
  "ULUS10092": {
   "status": "ok"
  },
+ "ULUS10093": {
+  "note": "first code scales camera Y (the aspect), second moves the chase camera; native view is 1.905 so values are T/(480/272)",
+  "status": "ok"
+ },
  "ULUS10094": {
   "status": "ok"
  },

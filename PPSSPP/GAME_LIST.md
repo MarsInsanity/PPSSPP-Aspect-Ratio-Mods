@@ -467,7 +467,7 @@ Total games: **478**
 | World Tour Soccer: Winning Eleven 9 | [`ULUS10056`](ULUS10056.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Worms: Open Warfare | [`ULUS10065`](ULUS10065.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Worms: Open Warfare 2 | [`ULUS10260`](ULUS10260.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| WRC | [`ULUS10093`](ULUS10093.ini) | — | ✅ | ✅ | — |  |  |
+| WRC | [`ULUS10093`](ULUS10093.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | first code scales camera Y (the aspect), second moves the chase camera; native view is 1.905 so values are T/(480/272) |
 | WTF: Work Time Fun | [`ULUS10172`](ULUS10172.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE All Stars | [`ULUS10544`](ULUS10544.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | WWE SmackDown vs. Raw 2006 | [`ULUS10050`](ULUS10050.ini) | ✅ | ✅ | ✅ | ✅ | ✅ | Restart the game after switching ratio |
