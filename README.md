@@ -350,7 +350,7 @@ Total games: **478**
 | PES 2011: Pro Evolution Soccer | [`ULUS10554`](PPSSPP/ULUS10554.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2012: Pro Evolution Soccer | [`ULUS10586`](PPSSPP/ULUS10586.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | PES 2013: Pro Evolution Soccer | [`ULUS10597`](PPSSPP/ULUS10597.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
-| PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | — | ✅ | ✅ | — |  |  |
+| PES 2014 [EUR] | [`ULES01597`](PPSSPP/ULES01597.ini) | ✅ | ✅ | ✅ | ✅ |  |  |
 | PES 2014: Pro Evolution Soccer | [`ULUS10654`](PPSSPP/ULUS10654.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Peter Jackson's King Kong: The Official Game of the Movie | [`ULUS10072`](PPSSPP/ULUS10072.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Petz: Dogz Family | [`ULUS10463`](PPSSPP/ULUS10463.ini) | ✅ | ✅ | ✅ | ✅ | ✅ |  |
